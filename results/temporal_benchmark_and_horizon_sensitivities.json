@@ -1,0 +1,347 @@
+{
+  "n_at_risk": {
+    "overall_first_exit": {
+      "0": 40372,
+      "1": 37772,
+      "3": 28397,
+      "5": 19379,
+      "10": 2823
+    },
+    "overall_ever_def": {
+      "0": 40372,
+      "1": 38796,
+      "3": 31756,
+      "5": 23442,
+      "10": 6049
+    },
+    "high_first_exit": {
+      "0": 23416,
+      "5": 10456,
+      "10": 1488
+    },
+    "high_ever_def": {
+      "0": 23416,
+      "5": 13812,
+      "10": 4129
+    },
+    "moderate_first_exit": {
+      "0": 16956,
+      "5": 8923,
+      "10": 1335
+    },
+    "moderate_ever_def": {
+      "0": 16956,
+      "5": 9630,
+      "10": 1920
+    }
+  },
+  "ten_yr_potential_fu_cohort": {
+    "all_t0_le_2016_12": {
+      "n": 6916,
+      "n_prevalent": 3223,
+      "n_incident": 3693,
+      "fe_10yr": {
+        "LPP_pct": 0.9,
+        "LBB_pct": 5.78,
+        "Conf_pct": 54.03,
+        "Resolved_pct": 6.68
+      },
+      "ed_10yr": {
+        "LPP_pct": 2.82,
+        "LBB_pct": 9.85,
+        "Conf_pct": 0.0,
+        "Resolved_pct": 12.67
+      }
+    },
+    "incident_2015_06_to_2016_12": {
+      "n": 3693,
+      "fe_10yr": {
+        "LPP_pct": 0.65,
+        "LBB_pct": 3.09,
+        "Conf_pct": 48.93,
+        "Resolved_pct": 3.74
+      },
+      "ed_10yr": {
+        "LPP_pct": 1.84,
+        "LBB_pct": 4.36,
+        "Conf_pct": 0.0,
+        "Resolved_pct": 6.2
+      }
+    }
+  },
+  "pre_june_2023_censor_sensitivity": {
+    "n_eligible": 27204,
+    "overall_5yr_fe": {
+      "LPP_pct": 0.51,
+      "LBB_pct": 2.01,
+      "Conf_pct": 11.65,
+      "Resolved_pct": 2.52
+    },
+    "high_n": 16123,
+    "high_5yr_fe": {
+      "LPP_pct": 0.66,
+      "LBB_pct": 2.87,
+      "Conf_pct": 13.41,
+      "Resolved_pct": 3.53
+    },
+    "moderate_n": 11081,
+    "moderate_5yr_fe": {
+      "LPP_pct": 0.26,
+      "LBB_pct": 0.64,
+      "Conf_pct": 8.92,
+      "Resolved_pct": 0.9
+    }
+  },
+  "r_verified_cis_and_policy": {
+    "ever_def_combined_ci": {
+      "yr5": {
+        "n_risk": 23442,
+        "cif_pct": 4.48,
+        "ci_low_pct": 4.25,
+        "ci_high_pct": 4.7
+      },
+      "yr10": {
+        "n_risk": 6049,
+        "cif_pct": 9.11,
+        "ci_low_pct": 8.69,
+        "ci_high_pct": 9.53
+      }
+    },
+    "ge2star_at_transition_ci": {
+      "yr10_combined": {
+        "n_risk": 6268,
+        "cif_pct": 5.73,
+        "ci_low_pct": 5.37,
+        "ci_high_pct": 6.09
+      },
+      "yr10_lpp": {
+        "cif_pct": 2.15,
+        "ci_low_pct": 1.91,
+        "ci_high_pct": 2.41
+      },
+      "yr10_lbb": {
+        "cif_pct": 3.58,
+        "ci_low_pct": 3.33,
+        "ci_high_pct": 3.86
+      }
+    },
+    "lag_trunc_2026_06": {
+      "twfe_all": {
+        "n": 1366,
+        "vcep": {
+          "est": -1.325,
+          "ci_low": -5.001,
+          "ci_high": 2.351,
+          "p": 0.4361
+        },
+        "mave": {
+          "est": 11.069,
+          "ci_low": 7.719,
+          "ci_high": 14.418,
+          "p": 0
+        }
+      },
+      "twfe_nospike": {
+        "n": 1318,
+        "vcep": {
+          "est": 4.24,
+          "ci_low": 0.828,
+          "ci_high": 7.651,
+          "p": 0.0203
+        },
+        "mave": {
+          "est": 5.016,
+          "ci_low": 0.821,
+          "ci_high": 9.212,
+          "p": 0.0242
+        }
+      },
+      "sa_nospike": {
+        "n": 1318,
+        "vcep": {
+          "est": 4.241,
+          "ci_low": 2.658,
+          "ci_high": 5.823,
+          "p": 0.0002
+        },
+        "mave": {
+          "est": 5.16,
+          "ci_low": -0.146,
+          "ci_high": 10.466,
+          "p": 0.0554
+        }
+      }
+    },
+    "controlled_its_slope_diff": {
+      "BRCA1_2018": {
+        "est": 0.304,
+        "ci_low": 0.037,
+        "ci_high": 0.571,
+        "p": 0.0262
+      },
+      "CDH1_2018": {
+        "est": 0.145,
+        "ci_low": 0.004,
+        "ci_high": 0.286,
+        "p": 0.0445
+      },
+      "TP53_2021": {
+        "est": -0.068,
+        "ci_low": -0.268,
+        "ci_high": 0.132,
+        "p": 0.5005
+      },
+      "BRCA2_2023": {
+        "est": -0.537,
+        "ci_low": -1.337,
+        "ci_high": 0.263,
+        "p": 0.1863
+      }
+    }
+  },
+  "erepo_temporal_precedence": {
+    "star_2": {
+      "concordant": 106,
+      "total": 107,
+      "strictly_post_2021_approval": 107,
+      "min_approval_date": "2022-03-09",
+      "max_approval_date": "2026-09-21",
+      "min_published_date": "2023-08-02"
+    },
+    "star_1": {
+      "concordant": 20,
+      "total": 21,
+      "strictly_post_2021_approval": 21,
+      "min_approval_date": "2022-03-09",
+      "max_approval_date": "2026-11-20",
+      "min_published_date": "2023-08-02"
+    },
+    "vus_resolved_from_2021": {
+      "n": 114,
+      "strictly_post_2021_approval": 114,
+      "min_approval_date": "2022-03-09"
+    }
+  },
+  "external_validation_cis": {
+    "enigma_jun2016_2star_strict_pre": {
+      "k": 256,
+      "n": 256,
+      "pct": 100.0,
+      "ci_low_pct": 98.57,
+      "ci_high_pct": 100.0
+    },
+    "enigma_jun2016_2star_all": {
+      "k": 325,
+      "n": 325,
+      "pct": 100.0,
+      "ci_low_pct": 98.87,
+      "ci_high_pct": 100.0
+    },
+    "enigma_feb2015_1star_strict_pre": {
+      "k": 814,
+      "n": 814,
+      "pct": 100.0,
+      "ci_low_pct": 99.55,
+      "ci_high_pct": 100.0
+    },
+    "enigma_feb2015_1star_all": {
+      "k": 817,
+      "n": 817,
+      "pct": 100.0,
+      "ci_low_pct": 99.55,
+      "ci_high_pct": 100.0
+    },
+    "erepo_dec2021_2star_overall": {
+      "k": 106,
+      "n": 107,
+      "pct": 99.07,
+      "ci_low_pct": 94.9,
+      "ci_high_pct": 99.98
+    },
+    "erepo_dec2021_2star_ppv": {
+      "k": 89,
+      "n": 89,
+      "pct": 100.0,
+      "ci_low_pct": 95.94,
+      "ci_high_pct": 100.0
+    },
+    "erepo_dec2021_2star_npv": {
+      "k": 17,
+      "n": 18,
+      "pct": 94.44,
+      "ci_low_pct": 72.71,
+      "ci_high_pct": 99.86
+    },
+    "erepo_dec2021_1star_overall": {
+      "k": 20,
+      "n": 21,
+      "pct": 95.24,
+      "ci_low_pct": 76.18,
+      "ci_high_pct": 99.88
+    },
+    "erepo_2star_vs_1star_fisher_p": 0.3023
+  },
+  "gnomad_ancestry_coverage": {
+    "nfe": {
+      "max_an": 1180062,
+      "approx_n_indiv": 590031,
+      "median_an": 1111326
+    },
+    "eas": {
+      "max_an": 44908,
+      "approx_n_indiv": 22454,
+      "median_an": 39664
+    },
+    "afr": {
+      "max_an": 75080,
+      "approx_n_indiv": 37540,
+      "median_an": 33474
+    },
+    "sas": {
+      "max_an": 91096,
+      "approx_n_indiv": 45548,
+      "median_an": 86192
+    },
+    "amr": {
+      "max_an": 60034,
+      "approx_n_indiv": 30017,
+      "median_an": 44712
+    },
+    "fin": {
+      "max_an": 64052,
+      "approx_n_indiv": 32026,
+      "median_an": 53374
+    },
+    "asj": {
+      "max_an": 29608,
+      "approx_n_indiv": 14804,
+      "median_an": 26122
+    },
+    "mid": {
+      "max_an": 6084,
+      "approx_n_indiv": 3042,
+      "median_an": 5758
+    }
+  },
+  "cdh1_c48_63_nfe_audit": {
+    "variant_id": "16-68737526-T-C",
+    "hgvs": "NM_004360.5(CDH1):c.48+63T>C",
+    "afr_ac": 12,
+    "afr_an": 3492,
+    "afr_af_pct": 0.3436,
+    "afr_faf95_pct": 0.1983,
+    "nfe_ac": 272,
+    "nfe_an": 132780,
+    "nfe_af_pct": 0.2049,
+    "nfe_faf95_pct": 0.1849,
+    "cdh1_bs1_pct": 0.1
+  },
+  "pure_vus_7162_to_6711_reconciliation": {
+    "mapped_qc_pass_pure_vus": 7162,
+    "valid_c5_popmax": 6711,
+    "excluded_from_c5": 451,
+    "founder_only_fin_asj_mid": 217,
+    "other_remaining_or_c5_an_lt_200": 234,
+    "c5_af_ties": 0
+  }
+}

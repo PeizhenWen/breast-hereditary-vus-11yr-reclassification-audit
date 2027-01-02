@@ -1,0 +1,117 @@
+{
+  "n_cohort": 40372,
+  "n_matched_snapshots": 40372,
+  "ge2star_at_transition_10yr_cif": {
+    "LPP_pct": 2.15,
+    "LBB_pct": 3.58,
+    "Resolved_pct": 5.73,
+    "n_ever_def_total": 2300,
+    "n_ever_def_ge2star": 974,
+    "n_ever_def_01star": 1326,
+    "pct_ever_def_01star": 57.7
+  },
+  "baseline_t0_ge2star_subset": {
+    "n_t0_ge2star": 1562,
+    "n_future_max_ge2star": 20105,
+    "first_exit_10yr": {
+      "1": 0.31,
+      "2": 1.07,
+      "3": 54.2
+    },
+    "ever_def_10yr": {
+      "1": 1.59,
+      "2": 2.1,
+      "3": 0.0,
+      "Resolved_pct": 3.69
+    }
+  },
+  "last_observation_censoring_10yr": {
+    "first_exit_Conf_pct": 52.35,
+    "ever_def_Resolved_pct": 9.14
+  },
+  "june_2023_conflict_wave": {
+    "n_june2023_first_conf": 5704,
+    "n_total_first_conf": 12277,
+    "pct_of_first_conf": 46.5,
+    "by_gene": {
+      "BRCA1": 1893,
+      "BRCA2": 3658,
+      "BARD1": 18,
+      "CDH1": 13,
+      "CHEK2": 5,
+      "ATM": 71,
+      "PALB2": 15,
+      "TP53": 18,
+      "RAD51D": 8,
+      "RAD51C": 5
+    }
+  },
+  "oscillation_decomposition": {
+    "n_multistep_transitions_ge2_changes": 1236,
+    "n_true_state_reversals": 331
+  },
+  "monthly_submission_activity_audit": {
+    "panel_sum_variant_months": 24544,
+    "unique_cohort_variants_with_def_sub": 13615,
+    "reconstructed_variant_months": 24547,
+    "pct_vmonths_not_aggregate_definitive": 69.3
+  },
+  "ba1_bs1_399_breakdown": {
+    "total": 399,
+    "pure_vus": 18,
+    "conflicting": 381,
+    "ba1_total": 46,
+    "bs1_total": 353,
+    "vcep_6genes_count": 350,
+    "moderate_4genes_exploratory_count": 49,
+    "pure18_popmax_non_nfe": 18,
+    "pure18_exclusively_non_nfe": 17,
+    "pure18_nfe_also_exceeds_bs1": [
+      {
+        "gene": "CDH1",
+        "hgvs_name": "NM_004360.5(CDH1):c.48+63T>C",
+        "popmax_ancestry": "afr",
+        "popmax_af": 0.003436,
+        "nfe_af": 0.002049,
+        "bs1_threshold": 0.001
+      }
+    ]
+  },
+  "quadratic_af_ancestry_sensitivity": {
+    "afr": {
+      "HR": 0.68,
+      "p": 0.0004287160364434071
+    },
+    "eas": {
+      "HR": 0.72,
+      "p": 0.010500955192610345
+    },
+    "sas": {
+      "HR": 0.75,
+      "p": 0.010535095875711586
+    },
+    "amr": {
+      "HR": 0.75,
+      "p": 0.016631687337211792
+    }
+  },
+  "brca2_its": {
+    "n_months": 143,
+    "pre_mean": 13.3,
+    "post_mean": 21.41,
+    "level_change": {
+      "est": -4.017,
+      "se": 25.759,
+      "ci_low": -54.503,
+      "ci_high": 46.47,
+      "p": 0.876314
+    },
+    "slope_change": {
+      "est": -0.784,
+      "se": 0.424,
+      "ci_low": -1.614,
+      "ci_high": 0.046,
+      "p": 0.066308
+    }
+  }
+}

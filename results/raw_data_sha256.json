@@ -1,0 +1,282 @@
+{
+  "ancillary_sources_manifest.json": {
+    "sha256": "c1ba75b4851c96dece53ceb35f8b6cdc117db44c7cc6705d9e482d2cc1a11696",
+    "bytes": 3043
+  },
+  "brca_exchange/enigma_variants_all.json.gz": {
+    "sha256": "f4c1f12449da729717f0dfa978a53843f16db656c9ec39ba70e2339e82c015e2",
+    "bytes": 25068029
+  },
+  "civic/civic_10genes_evidence.json.gz": {
+    "sha256": "4e862e3bc750d890a986ad13a200d147c51a8062957d57587937f5ebb7b1d4cf",
+    "bytes": 46051
+  },
+  "civic/civic_nightly_ClinicalEvidenceSummaries.tsv.gz": {
+    "sha256": "68eeb02ee3d11d6e630743b1c0ea55168c2fa12b9f130108ddc279223bc7e2db",
+    "bytes": 897342
+  },
+  "clingen_erepo/clingen_erepo_10genes.tsv": {
+    "sha256": "7f46d4df9ffba7eb715e57a5807224fbc09aad5f179c92ff01753cac13f403fb",
+    "bytes": 2586376
+  },
+  "clingen_erepo/clingen_erepo_all.tsv.gz": {
+    "sha256": "e6c0513ac05c4ae459b5ab002c4a535fd2a618b73e395ce115f55e5f0e92cee7",
+    "bytes": 5939927
+  },
+  "clinvar_longitudinal_manifest.json": {
+    "sha256": "9050527b0d378a2356985a98aa5c22ea7e5e177c472bd9d46f7c7a4dac8dac73",
+    "bytes": 17368
+  },
+  "clinvar_rad51d_eutils_audit.json": {
+    "sha256": "a475ed4617d21c279d4301ae38328160c440c6695e0176d06d941e25c44e8f23",
+    "bytes": 146
+  },
+  "clinvar_snapshots/clinvar_10genes_2015-02.meta.json": {
+    "sha256": "d378bde354c147fd6710c84de3435d508e259a6ad2646862c1723345b8129427",
+    "bytes": 602
+  },
+  "clinvar_snapshots/clinvar_10genes_2015-02.tsv.gz": {
+    "sha256": "fc8deeed94019f9919010bf7287af4102941781129906bae51c460a90f465256",
+    "bytes": 567021
+  },
+  "clinvar_snapshots/clinvar_10genes_2015-06.meta.json": {
+    "sha256": "9359cbe69c2d4cf303b0457e1f5ae14b1553507c73529f56d8490b77646d2d59",
+    "bytes": 602
+  },
+  "clinvar_snapshots/clinvar_10genes_2015-06.tsv.gz": {
+    "sha256": "824c3d207813e13289c397d4981e942ecd023c80488445616ed6dc58f63a241d",
+    "bytes": 669061
+  },
+  "clinvar_snapshots/clinvar_10genes_2015-12.meta.json": {
+    "sha256": "322df4f44a746ab0743ab8603818ff5b14c6d2780fece45403fa462953ec3902",
+    "bytes": 602
+  },
+  "clinvar_snapshots/clinvar_10genes_2015-12.tsv.gz": {
+    "sha256": "fa6887b3471c0e8a8338667e2274424f1681c99fa3638fdb559b139b9d4bc199",
+    "bytes": 784975
+  },
+  "clinvar_snapshots/clinvar_10genes_2016-06.meta.json": {
+    "sha256": "426c821337012d1ad15c9c90f1b8648a0b03b7c1c89050eb0bb64a2388be508f",
+    "bytes": 603
+  },
+  "clinvar_snapshots/clinvar_10genes_2016-06.tsv.gz": {
+    "sha256": "bb6d2c3596f1486cd1bd9209c15d7ac6d0e9419e2ec564d6db48d7a7b052b104",
+    "bytes": 964585
+  },
+  "clinvar_snapshots/clinvar_10genes_2016-12.meta.json": {
+    "sha256": "3e3091c2a1ef59b6060e2455c02be1aa8306c38dfdfed5f6440effe6059c02a1",
+    "bytes": 604
+  },
+  "clinvar_snapshots/clinvar_10genes_2016-12.tsv.gz": {
+    "sha256": "e2af79e53a996cd7a59e62a9463cec1e94a373df1d76eb8bfe28118e20a11736",
+    "bytes": 1017994
+  },
+  "clinvar_snapshots/clinvar_10genes_2017-06.meta.json": {
+    "sha256": "c034fe8fe9e0c14c78908ec47a058dfbe9823836272b8b34806e0d221605c9e4",
+    "bytes": 606
+  },
+  "clinvar_snapshots/clinvar_10genes_2017-06.tsv.gz": {
+    "sha256": "3c4a061dea395166eff65b6a28dd6f5a56ff28f36b9fdea40d87e13148dc66e6",
+    "bytes": 1297794
+  },
+  "clinvar_snapshots/clinvar_10genes_2017-12.meta.json": {
+    "sha256": "7a07703dd4fe6566268348204be7c08a2cee62391a4b371f9534d2d49cbc5f8c",
+    "bytes": 606
+  },
+  "clinvar_snapshots/clinvar_10genes_2017-12.tsv.gz": {
+    "sha256": "ed9c49f27b3d2dbcdf8b6743d181e961a10044d4ab00c55eeed52a4a00fa711f",
+    "bytes": 1373334
+  },
+  "clinvar_snapshots/clinvar_10genes_2018-06.meta.json": {
+    "sha256": "5490046ad617f4b0341caf912ef5aa7653ac7f0b70b078a6c7851ef4839d0c44",
+    "bytes": 608
+  },
+  "clinvar_snapshots/clinvar_10genes_2018-06.tsv.gz": {
+    "sha256": "367651a201a5397d9e982183f4a3c3f25c75cac9785f6092d101f5eb515b3d15",
+    "bytes": 1894918
+  },
+  "clinvar_snapshots/clinvar_10genes_2018-12.meta.json": {
+    "sha256": "e9a526b128b56f69f6353be450a769caabe391f3c01e171bfb13ba341b6b924a",
+    "bytes": 608
+  },
+  "clinvar_snapshots/clinvar_10genes_2018-12.tsv.gz": {
+    "sha256": "076c65e9fc1ae40c72e621d31a5a7ad0f785dff9cfa1dafc15a370d8498084e9",
+    "bytes": 2039623
+  },
+  "clinvar_snapshots/clinvar_10genes_2019-06.meta.json": {
+    "sha256": "608f36de7cb33e6bb48f8841db1ecb49b97ee56910d20ba69957f36065e8c542",
+    "bytes": 608
+  },
+  "clinvar_snapshots/clinvar_10genes_2019-06.tsv.gz": {
+    "sha256": "b5c5a85452dde0880cf2585d63e26fe1ba2caadc25ceaf66bf626c7cbdcf5d42",
+    "bytes": 2205870
+  },
+  "clinvar_snapshots/clinvar_10genes_2019-12.meta.json": {
+    "sha256": "e501546513007dcff56be90b7663f26ec428580f4e427fa0062b672c62c0f797",
+    "bytes": 610
+  },
+  "clinvar_snapshots/clinvar_10genes_2019-12.tsv.gz": {
+    "sha256": "1060448d6b9a455f31907bce49b9c990e54d5adeb8d3b9b0f2be754a44207ace",
+    "bytes": 2343705
+  },
+  "clinvar_snapshots/clinvar_10genes_2020-06.meta.json": {
+    "sha256": "cf514e1c36f4d2c71da15516353296dd3a72305a09f74567f66c2743276a786b",
+    "bytes": 609
+  },
+  "clinvar_snapshots/clinvar_10genes_2020-06.tsv.gz": {
+    "sha256": "9023beb98cca4de07cdbb6988cca5dff232cb37e48a23c37bca94a67cb0c0cb5",
+    "bytes": 2820964
+  },
+  "clinvar_snapshots/clinvar_10genes_2020-12.meta.json": {
+    "sha256": "4d7217d4966028116018e830dc7a7a6d2056b6bdb5f5d3faf0d496ec17419576",
+    "bytes": 610
+  },
+  "clinvar_snapshots/clinvar_10genes_2020-12.tsv.gz": {
+    "sha256": "8192f94d7ac88302fdcf194b973a4db82304d0de799a52126199d16c372e852f",
+    "bytes": 3512870
+  },
+  "clinvar_snapshots/clinvar_10genes_2021-06.meta.json": {
+    "sha256": "502ed27fff8f72557a6d46947f0eb733a20096a5a0a93186d8196c57c99ad903",
+    "bytes": 611
+  },
+  "clinvar_snapshots/clinvar_10genes_2021-06.tsv.gz": {
+    "sha256": "4672e66ef26c86293dee5fefe796e2cf0625443502aad84c0c10a4d164a1ba1c",
+    "bytes": 3865352
+  },
+  "clinvar_snapshots/clinvar_10genes_2021-12.meta.json": {
+    "sha256": "cd5bad1209cdff4fccb6c5e4636c4452a0c040b8120cf27b1a8c6d4c123f0175",
+    "bytes": 611
+  },
+  "clinvar_snapshots/clinvar_10genes_2021-12.tsv.gz": {
+    "sha256": "c3a6dd874764aced292ca6473a7f69b365f7522705a858d4a032862be03dfb9f",
+    "bytes": 4083761
+  },
+  "clinvar_snapshots/clinvar_10genes_2022-06.meta.json": {
+    "sha256": "9b203b265c4fecdf0c419eeab098eafcdd70fd3288c49aca14fce2b969f8e7fa",
+    "bytes": 612
+  },
+  "clinvar_snapshots/clinvar_10genes_2022-06.tsv.gz": {
+    "sha256": "c54f69fab32baf580d340a56364e2862d29703cd52b79461bbcb53b16e7731ca",
+    "bytes": 4488516
+  },
+  "clinvar_snapshots/clinvar_10genes_2022-12.meta.json": {
+    "sha256": "1822da0080f834a2522a206adec23d76b420d39b691e73ae74865648cec897da",
+    "bytes": 612
+  },
+  "clinvar_snapshots/clinvar_10genes_2022-12.tsv.gz": {
+    "sha256": "94f4e7e3bf2fd9a86731a55b40bec69318966edb83e02fbd06af31927ca5c8ff",
+    "bytes": 4986398
+  },
+  "clinvar_snapshots/clinvar_10genes_2023-06.meta.json": {
+    "sha256": "d337c3fde4d75f1471e3b557036f8824bb00460d6be737786dbf873f2afa5da7",
+    "bytes": 612
+  },
+  "clinvar_snapshots/clinvar_10genes_2023-06.tsv.gz": {
+    "sha256": "292561b1d484afb81773e676247970796b04444c02d0a144f1bcd3050e4ea0a6",
+    "bytes": 5340741
+  },
+  "clinvar_snapshots/clinvar_10genes_2023-12.meta.json": {
+    "sha256": "9f4fef063f6c308111403e1921d2327c3c2d94173c5dae11f5e564e05eb016db",
+    "bytes": 612
+  },
+  "clinvar_snapshots/clinvar_10genes_2023-12.tsv.gz": {
+    "sha256": "1e867aa0594433d04e0759e490c927ea944a7a2c7f62db7bccb4dfbaea5551fe",
+    "bytes": 5492728
+  },
+  "clinvar_snapshots/clinvar_10genes_2024-06.meta.json": {
+    "sha256": "241d6e3518db33c5a4277fc84381a84ab4b5ca14afd04ba921fb03308b6d6887",
+    "bytes": 612
+  },
+  "clinvar_snapshots/clinvar_10genes_2024-06.tsv.gz": {
+    "sha256": "5d21bbfde0f992045440ff1e3ca4d80d05887c05dc52cf47aad42bd4efdca822",
+    "bytes": 6194527
+  },
+  "clinvar_snapshots/clinvar_10genes_2024-12.meta.json": {
+    "sha256": "ca82acd4724ed454f58c35c130c28f07bb5b5c2ad1f889aa844b3aa5998193d4",
+    "bytes": 612
+  },
+  "clinvar_snapshots/clinvar_10genes_2024-12.tsv.gz": {
+    "sha256": "57325697c39c640ccedb396223442e23a72c1cba9fab79d32ce4c73012b27636",
+    "bytes": 6418794
+  },
+  "clinvar_snapshots/clinvar_10genes_2025-06.meta.json": {
+    "sha256": "65dbb5799e3ba821374e8f6328af5af6d64fd6008c03d0785cb3364331de39b3",
+    "bytes": 608
+  },
+  "clinvar_snapshots/clinvar_10genes_2025-06.tsv.gz": {
+    "sha256": "6583f46d58896f9823580b91d6d2da4d7075d77d0b2dab8f136e667769b4bc71",
+    "bytes": 8026333
+  },
+  "clinvar_snapshots/clinvar_10genes_2025-12.meta.json": {
+    "sha256": "e37550d2d7e0715554a4c4e7ffdf8e881d82033fd5c7dd7bcfd85604a210435e",
+    "bytes": 608
+  },
+  "clinvar_snapshots/clinvar_10genes_2025-12.tsv.gz": {
+    "sha256": "0445d1d87a0099384a5db0ddd36985aaf1d998139ded69c272a9bef71d9331fc",
+    "bytes": 8271051
+  },
+  "clinvar_snapshots/clinvar_10genes_2026-06.meta.json": {
+    "sha256": "ded4b65fe8a2ed3d4454344e26e019bca436cd5f9cf3304339d8cfce606bc97e",
+    "bytes": 608
+  },
+  "clinvar_snapshots/clinvar_10genes_2026-06.tsv.gz": {
+    "sha256": "e6baaf57390afe3ea238055bdf5baa6b1b8411e976f833cc7daa5b639bb62f5a",
+    "bytes": 8551394
+  },
+  "clinvar_snapshots/clinvar_10genes_2026-12.meta.json": {
+    "sha256": "18ba506f5ec8b2a07dee26343e7fcba189c23fb7f1a4a190b1bd0bc2ecf4dc85",
+    "bytes": 608
+  },
+  "clinvar_snapshots/clinvar_10genes_2026-12.tsv.gz": {
+    "sha256": "3b0cf39ce070c32eb71355d36149acefc6167b1f732561f5832612118f055c8d",
+    "bytes": 8773531
+  },
+  "clinvar_snapshots/submission_summary_10genes.meta.json": {
+    "sha256": "39f9b4e115f78d5b436c9a72db73fc2df03dcf820f36784d01e62cd585203282",
+    "bytes": 538
+  },
+  "clinvar_snapshots/submission_summary_10genes.tsv.gz": {
+    "sha256": "3c370bd9f3395405b7d65hbcaf7092ed69521cf10f2cc0281b9e26bdef0afc156",
+    "bytes": 20569547
+  },
+  "gnomad_v41/gnomad_v41_ATM.json.gz": {
+    "sha256": "c6df06310ddae4b26f11300b07359bf9738bfe6afc3950b62732ad9f90c835f8",
+    "bytes": 1021053
+  },
+  "gnomad_v41/gnomad_v41_BARD1.json.gz": {
+    "sha256": "60009ba1aba67708597617dda77cd3dc5759eb36bc9702711f169604da8d1cba",
+    "bytes": 259019
+  },
+  "gnomad_v41/gnomad_v41_BRCA1.json.gz": {
+    "sha256": "f484394c9a7c48b5d3d561ade6d6d5ebfc6debf34d1fb934642c7bf1940e2fa8",
+    "bytes": 496900
+  },
+  "gnomad_v41/gnomad_v41_BRCA2.json.gz": {
+    "sha256": "ebfabb1b5ec4935a4929e05eac277ed93d162b28ece7b2ab0e8110d990730cae",
+    "bytes": 774750
+  },
+  "gnomad_v41/gnomad_v41_CDH1.json.gz": {
+    "sha256": "e351e13071b91544370a4e22b5a3bdd7947625f289731bcf6650c8c0fa3fef83",
+    "bytes": 279348
+  },
+  "gnomad_v41/gnomad_v41_CHEK2.json.gz": {
+    "sha256": "7203a638fa8d1567ddb516e011bd2d9044efb7d78d469c8e2bc3cbebe1e460d8",
+    "bytes": 311951
+  },
+  "gnomad_v41/gnomad_v41_PALB2.json.gz": {
+    "sha256": "34f595c0cc307a2d8d3bc26fbbcb0b9207fb0224e4f3e4aaf0ed1ae33a95cfce",
+    "bytes": 284858
+  },
+  "gnomad_v41/gnomad_v41_RAD51C.json.gz": {
+    "sha256": "a6cb5f0cc30fa44ffb6f3ababce6264ff1d68a04073e6dd5dd1f447169a369a5",
+    "bytes": 169060
+  },
+  "gnomad_v41/gnomad_v41_RAD51D.json.gz": {
+    "sha256": "f6d872b0c51ec4003965d3e5baba2524b25da14ac73ba99548c54852115b5536",
+    "bytes": 189459
+  },
+  "gnomad_v41/gnomad_v41_TP53.json.gz": {
+    "sha256": "22b555daef6b02a6c7293417a4c3aa377c267b601f89459db89fb5c35d725238",
+    "bytes": 210182
+  }
+}

@@ -1,0 +1,1431 @@
+gene,penetrance,ym,t_idx,at_risk_vus,n_vus_resolved_sub,n_definitive_evals,res_rate_per_1000_vus_mo,top_submitter,top_submitter_share,is_bulk_spike_month,post_vcep_rule,post_mave_sge,lead12_vcep,lead12_mave
+BRCA1,High,2015-02,1,896.0,3,62,3.348,"Institute of Human Genetics, Medical University Innsbruck",0.323,0,0,0,0,0
+BRCA1,High,2015-03,2,927.5,8,78,8.625,GeneDx,0.452,0,0,0,0,0
+BRCA1,High,2015-04,3,959.0,4,52,4.171,"Color Diagnostics, LLC DBA Color Health",0.404,0,0,0,0,0
+BRCA1,High,2015-05,4,990.5,1,37,1.01,Ambry Genetics,0.297,0,0,0,0,0
+BRCA1,High,2015-06,5,1022.0,5,42,4.892,Ambry Genetics,0.31,0,0,0,0,0
+BRCA1,High,2015-07,6,1021.3,15,135,14.687,"Department of Medical Genetics, Oslo University Hospital",0.515,0,0,0,0,0
+BRCA1,High,2015-08,7,1020.7,37,158,36.251,Evidence-based Network for the Interpretation of Germline Mutant Alleles (ENIGMA),0.717,0,0,0,0,0
+BRCA1,High,2015-09,8,1020.0,8,124,7.843,"Clinical Genetics DNA and cytogenetics Diagnostics Lab, Erasmus MC, Erasmus Medical Center",0.598,0,0,0,0,0
+BRCA1,High,2015-10,9,1019.3,29,1677,28.45,"Consortium of Investigators of Modifiers of BRCA1/2 (CIMBA), c/o University of Cambridge",0.962,0,0,0,0,0
+BRCA1,High,2015-11,10,1018.7,1,85,0.982,"Laboratory of Molecular Diagnosis of Cancer, West China Hospital, Sichuan University",0.23,0,0,0,0,0
+BRCA1,High,2015-12,11,1018.0,7,109,6.876,"University of Washington Department of Laboratory Medicine, University of Washington",0.367,0,0,0,0,0
+BRCA1,High,2016-01,12,1047.3,8,63,7.638,GeneDx,0.203,0,0,0,0,0
+BRCA1,High,2016-02,13,1076.7,10,70,9.288,Ambry Genetics,0.257,0,0,0,0,0
+BRCA1,High,2016-03,14,1106.0,12,97,10.85,"Women's Health and Genetics/Laboratory Corporation of America, LabCorp",0.237,0,0,0,0,0
+BRCA1,High,2016-04,15,1135.3,12,222,10.57,Evidence-based Network for the Interpretation of Germline Mutant Alleles (ENIGMA),0.444,0,0,0,0,0
+BRCA1,High,2016-05,16,1164.7,11,94,9.445,"Color Diagnostics, LLC DBA Color Health",0.247,0,0,0,0,0
+BRCA1,High,2016-06,17,1194.0,14,79,11.725,Ambry Genetics,0.235,0,0,0,0,0
+BRCA1,High,2016-07,18,1206.3,6,72,4.974,GeneKor MSA,0.203,0,0,0,0,0
+BRCA1,High,2016-08,19,1218.7,11,72,9.026,GeneDx,0.208,0,0,0,0,0
+BRCA1,High,2016-09,20,1231.0,16,1044,12.998,Evidence-based Network for the Interpretation of Germline Mutant Alleles (ENIGMA),0.931,0,0,0,0,0
+BRCA1,High,2016-10,21,1243.3,8,723,6.434,Evidence-based Network for the Interpretation of Germline Mutant Alleles (ENIGMA),0.881,0,0,0,0,0
+BRCA1,High,2016-11,22,1255.7,12,93,9.557,"Color Diagnostics, LLC DBA Color Health",0.269,0,0,0,0,0
+BRCA1,High,2016-12,23,1268.0,13,96,10.252,"Color Diagnostics, LLC DBA Color Health",0.222,0,0,0,0,0
+BRCA1,High,2017-01,24,1290.8,14,142,10.846,Genologica Medica,0.19,0,0,0,0,0
+BRCA1,High,2017-02,25,1313.7,9,127,6.851,Baylor Genetics,0.459,0,0,0,0,0
+BRCA1,High,2017-03,26,1336.5,15,97,11.223,"Color Diagnostics, LLC DBA Color Health",0.247,0,0,0,0,0
+BRCA1,High,2017-04,27,1359.3,10,159,7.357,"Cancer Genetics and Genomics Laboratory, British Columbia Cancer Agency",0.268,0,0,0,0,0
+BRCA1,High,2017-05,28,1382.2,8,116,5.788,"Color Diagnostics, LLC DBA Color Health",0.172,0,0,0,0,0
+BRCA1,High,2017-06,29,1405.0,53,522,37.722,Evidence-based Network for the Interpretation of Germline Mutant Alleles (ENIGMA),0.85,0,0,0,0,0
+BRCA1,High,2017-07,30,1424.3,17,115,11.935,GeneDx,0.153,0,0,0,0,0
+BRCA1,High,2017-08,31,1443.7,13,88,9.005,"Color Diagnostics, LLC DBA Color Health",0.344,0,0,0,0,0
+BRCA1,High,2017-09,32,1463.0,9,82,6.152,"Color Diagnostics, LLC DBA Color Health",0.373,0,0,0,0,0
+BRCA1,High,2017-10,33,1482.3,5,86,3.373,"Color Diagnostics, LLC DBA Color Health",0.302,0,0,0,0,1
+BRCA1,High,2017-11,34,1501.7,10,133,6.659,"Color Diagnostics, LLC DBA Color Health",0.277,0,0,0,0,1
+BRCA1,High,2017-12,35,1521.0,10,623,6.575,Evidence-based Network for the Interpretation of Germline Mutant Alleles (ENIGMA),0.839,0,0,0,0,1
+BRCA1,High,2018-01,36,1591.3,10,95,6.284,GeneDx,0.198,0,0,0,0,1
+BRCA1,High,2018-02,37,1661.7,10,85,6.018,"Color Diagnostics, LLC DBA Color Health",0.235,0,0,0,0,1
+BRCA1,High,2018-03,38,1732.0,6,86,3.464,"Color Diagnostics, LLC DBA Color Health",0.225,0,0,0,0,1
+BRCA1,High,2018-04,39,1802.3,7,77,3.884,"Color Diagnostics, LLC DBA Color Health",0.321,0,0,0,0,1
+BRCA1,High,2018-05,40,1872.7,15,98,8.01,"Color Diagnostics, LLC DBA Color Health",0.32,0,0,0,0,1
+BRCA1,High,2018-06,41,1943.0,14,97,7.205,GeneDx,0.52,0,0,0,0,1
+BRCA1,High,2018-07,42,1959.3,6,103,3.062,Mendelics,0.314,0,0,0,0,1
+BRCA1,High,2018-08,43,1975.7,9,59,4.555,Ambry Genetics,0.22,0,0,0,0,1
+BRCA1,High,2018-09,44,1992.0,3,63,1.506,Ambry Genetics,0.246,0,0,0,0,1
+BRCA1,High,2018-10,45,2008.3,13,96,6.473,"Fulgent Genetics, Fulgent Genetics",0.204,0,0,1,0,0
+BRCA1,High,2018-11,46,2024.7,10,75,4.939,Ambry Genetics,0.267,0,0,1,0,0
+BRCA1,High,2018-12,47,2041.0,7,128,3.43,"German Consortium for Hereditary Breast and Ovarian Cancer, University Hospital Cologne",0.477,0,0,1,0,0
+BRCA1,High,2019-01,48,2062.8,7,89,3.393,Ambry Genetics,0.244,0,0,1,0,0
+BRCA1,High,2019-02,49,2084.7,9,68,4.317,Ambry Genetics,0.324,0,0,1,0,0
+BRCA1,High,2019-03,50,2106.5,17,117,8.07,Ambry Genetics,0.277,0,0,1,0,0
+BRCA1,High,2019-04,51,2128.3,17,105,7.987,Ambry Genetics,0.231,0,0,1,0,0
+BRCA1,High,2019-05,52,2150.2,23,225,10.697,Mendelics,0.641,0,0,1,0,0
+BRCA1,High,2019-06,53,2172.0,44,223,20.258,Evidence-based Network for the Interpretation of Germline Mutant Alleles (ENIGMA),0.398,0,0,1,0,0
+BRCA1,High,2019-07,54,2191.8,10,100,4.562,Ambry Genetics,0.314,0,0,1,0,0
+BRCA1,High,2019-08,55,2211.7,23,171,10.399,"Women's Health and Genetics/Laboratory Corporation of America, LabCorp",0.429,0,0,1,0,0
+BRCA1,High,2019-09,56,2231.5,15,109,6.722,Ambry Genetics,0.227,0,0,1,0,0
+BRCA1,High,2019-10,57,2251.3,11,140,4.886,"Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine",0.19,0,0,1,0,0
+BRCA1,High,2019-11,58,2271.2,9,91,3.963,"Labcorp Genetics (formerly Invitae), Labcorp",0.272,0,0,1,0,0
+BRCA1,High,2019-12,59,2291.0,14,97,6.111,Ambry Genetics,0.235,0,0,1,0,0
+BRCA1,High,2020-01,60,2336.7,10,262,4.28,"Color Diagnostics, LLC DBA Color Health",0.348,0,0,1,0,0
+BRCA1,High,2020-02,61,2382.3,10,84,4.198,Ambry Genetics,0.25,0,0,1,0,0
+BRCA1,High,2020-03,62,2428.0,31,299,12.768,"BRCAlab, Lund University",0.735,0,0,1,0,0
+BRCA1,High,2020-04,63,2473.7,6,102,2.426,"Department of Molecular Diagnostics, Institute of Oncology Ljubljana",0.385,0,0,1,0,0
+BRCA1,High,2020-05,64,2519.3,13,109,5.16,"Color Diagnostics, LLC DBA Color Health",0.273,0,0,1,0,0
+BRCA1,High,2020-06,65,2565.0,9,69,3.509,"Labcorp Genetics (formerly Invitae), Labcorp",0.232,0,0,1,0,0
+BRCA1,High,2020-07,66,2612.5,13,77,4.976,"Women's Health and Genetics/Laboratory Corporation of America, LabCorp",0.205,0,0,1,0,0
+BRCA1,High,2020-08,67,2660.0,15,88,5.639,"Labcorp Genetics (formerly Invitae), Labcorp",0.178,0,0,1,0,0
+BRCA1,High,2020-09,68,2707.5,18,86,6.648,Ambry Genetics,0.279,0,0,1,0,0
+BRCA1,High,2020-10,69,2755.0,12,155,4.356,"Institute of Medical Genetics and Applied Genomics, University Hospital Tübingen",0.273,0,0,1,0,0
+BRCA1,High,2020-11,70,2802.5,16,112,5.709,Ambry Genetics,0.202,0,0,1,0,0
+BRCA1,High,2020-12,71,2850.0,11,131,3.86,"Color Diagnostics, LLC DBA Color Health",0.2,0,0,1,0,0
+BRCA1,High,2021-01,72,2886.3,11,112,3.811,Ambry Genetics,0.217,0,0,1,0,0
+BRCA1,High,2021-02,73,2922.7,15,98,5.132,"Labcorp Genetics (formerly Invitae), Labcorp",0.248,0,0,1,0,0
+BRCA1,High,2021-03,74,2959.0,17,138,5.745,Ambry Genetics,0.236,0,0,1,0,0
+BRCA1,High,2021-04,75,2995.3,18,151,6.009,"Color Diagnostics, LLC DBA Color Health",0.178,0,0,1,0,0
+BRCA1,High,2021-05,76,3031.7,51,184,16.822,Ambry Genetics,0.305,0,0,1,0,0
+BRCA1,High,2021-06,77,3068.0,15,128,4.889,"Labcorp Genetics (formerly Invitae), Labcorp",0.24,0,0,1,0,0
+BRCA1,High,2021-07,78,3073.3,29,186,9.436,"Laboratory for Genotyping Development, RIKEN",0.205,0,0,1,0,0
+BRCA1,High,2021-08,79,3078.7,26,167,8.445,"Labcorp Genetics (formerly Invitae), Labcorp",0.235,0,0,1,0,0
+BRCA1,High,2021-09,80,3084.0,9,105,2.918,"Labcorp Genetics (formerly Invitae), Labcorp",0.198,0,0,1,0,0
+BRCA1,High,2021-10,81,3089.3,20,167,6.474,Ambry Genetics,0.437,0,0,1,0,0
+BRCA1,High,2021-11,82,3094.7,29,270,9.371,"National Health Laboratory Service, Universitas Academic Hospital and University of the Free State",0.232,0,0,1,0,0
+BRCA1,High,2021-12,83,3100.0,13,112,4.194,Ambry Genetics,0.228,0,0,1,0,0
+BRCA1,High,2022-01,84,3142.2,22,149,7.002,"Labcorp Genetics (formerly Invitae), Labcorp",0.239,0,0,1,0,0
+BRCA1,High,2022-02,85,3184.3,15,140,4.711,"Labcorp Genetics (formerly Invitae), Labcorp",0.331,0,0,1,0,0
+BRCA1,High,2022-03,86,3226.5,21,173,6.509,"Labcorp Genetics (formerly Invitae), Labcorp",0.254,0,0,1,0,0
+BRCA1,High,2022-04,87,3268.7,31,212,9.484,"National Health Laboratory Service, Universitas Academic Hospital and University of the Free State",0.356,0,0,1,0,0
+BRCA1,High,2022-05,88,3310.8,22,180,6.645,"Clinical Genetics Laboratory, Skane University Hospital Lund",0.196,0,0,1,0,0
+BRCA1,High,2022-06,89,3353.0,16,102,4.772,"Labcorp Genetics (formerly Invitae), Labcorp",0.324,0,0,1,0,0
+BRCA1,High,2022-07,90,3386.0,10,124,2.953,"Labcorp Genetics (formerly Invitae), Labcorp",0.349,0,0,1,0,0
+BRCA1,High,2022-08,91,3419.0,24,237,7.02,"BRCAlab, Lund University",0.362,0,0,1,0,0
+BRCA1,High,2022-09,92,3452.0,9,147,2.607,"Labcorp Genetics (formerly Invitae), Labcorp",0.347,0,0,1,0,0
+BRCA1,High,2022-10,93,3485.0,13,159,3.73,"Labcorp Genetics (formerly Invitae), Labcorp",0.416,0,0,1,0,0
+BRCA1,High,2022-11,94,3518.0,15,159,4.264,"Labcorp Genetics (formerly Invitae), Labcorp",0.346,0,0,1,1,0
+BRCA1,High,2022-12,95,3551.0,19,150,5.351,"Labcorp Genetics (formerly Invitae), Labcorp",0.216,0,0,1,1,0
+BRCA1,High,2023-01,96,3242.5,13,147,4.009,"Labcorp Genetics (formerly Invitae), Labcorp",0.224,0,0,1,1,0
+BRCA1,High,2023-02,97,2934.0,19,166,6.476,"Labcorp Genetics (formerly Invitae), Labcorp",0.206,0,0,1,1,0
+BRCA1,High,2023-03,98,2625.5,2098,2474,799.086,"University of Washington Department of Laboratory Medicine, University of Washington",0.917,1,0,1,1,0
+BRCA1,High,2023-04,99,2317.0,24,167,10.358,"Labcorp Genetics (formerly Invitae), Labcorp",0.271,0,0,1,1,0
+BRCA1,High,2023-05,100,2008.5,34,236,16.928,"KCCC/NGS Laboratory, Kuwait Cancer Control Center",0.165,0,0,1,1,0
+BRCA1,High,2023-06,101,1700.0,39,221,22.941,Ambry Genetics,0.147,0,0,1,1,0
+BRCA1,High,2023-07,102,1707.0,28,259,16.403,"KCCC/NGS Laboratory, Kuwait Cancer Control Center",0.233,0,0,1,1,0
+BRCA1,High,2023-08,103,1714.0,46,228,26.838,"Labcorp Genetics (formerly Invitae), Labcorp",0.217,0,0,1,1,0
+BRCA1,High,2023-09,104,1721.0,60,228,34.863,"Labcorp Genetics (formerly Invitae), Labcorp",0.238,0,0,1,1,0
+BRCA1,High,2023-10,105,1728.0,27,219,15.625,"Labcorp Genetics (formerly Invitae), Labcorp",0.262,0,0,1,1,0
+BRCA1,High,2023-11,106,1735.0,43,237,24.784,"Labcorp Genetics (formerly Invitae), Labcorp",0.201,0,1,1,0,0
+BRCA1,High,2023-12,107,1742.0,31,254,17.796,"All of Us Research Program, National Institutes of Health",0.266,0,1,1,0,0
+BRCA1,High,2024-01,108,1803.5,34,254,18.852,"Labcorp Genetics (formerly Invitae), Labcorp",0.242,0,1,1,0,0
+BRCA1,High,2024-02,109,1865.0,69,251,36.997,"Labcorp Genetics (formerly Invitae), Labcorp",0.254,0,1,1,0,0
+BRCA1,High,2024-03,110,1926.5,35,248,18.168,Baylor Genetics,0.186,0,1,1,0,0
+BRCA1,High,2024-04,111,1988.0,158,343,79.477,"Lupski Lab, Baylor-Hopkins CMG, Baylor College of Medicine",0.321,0,1,1,0,0
+BRCA1,High,2024-05,112,2049.5,53,303,25.86,"Labcorp Genetics (formerly Invitae), Labcorp",0.245,0,1,1,0,0
+BRCA1,High,2024-06,113,2111.0,43,216,20.369,"Labcorp Genetics (formerly Invitae), Labcorp",0.238,0,1,1,0,0
+BRCA1,High,2024-07,114,2111.3,44,241,20.84,"Labcorp Genetics (formerly Invitae), Labcorp",0.26,0,1,1,0,0
+BRCA1,High,2024-08,115,2111.7,45,224,21.31,"Labcorp Genetics (formerly Invitae), Labcorp",0.287,0,1,1,0,0
+BRCA1,High,2024-09,116,2112.0,43,260,20.36,"All of Us Research Program, National Institutes of Health",0.212,0,1,1,0,0
+BRCA1,High,2024-10,117,2112.3,53,244,25.091,"Labcorp Genetics (formerly Invitae), Labcorp",0.249,0,1,1,0,0
+BRCA1,High,2024-11,118,2112.7,35,261,16.567,Blueprint Genetics,0.25,0,1,1,0,0
+BRCA1,High,2024-12,119,2113.0,56,251,26.503,"Women's Health and Genetics/Laboratory Corporation of America, LabCorp",0.267,0,1,1,0,0
+BRCA1,High,2025-01,120,2149.2,25,185,11.632,Ambry Genetics,0.323,0,1,1,0,0
+BRCA1,High,2025-02,121,2185.3,55,249,25.168,"Labcorp Genetics (formerly Invitae), Labcorp",0.26,0,1,1,0,0
+BRCA1,High,2025-03,122,2221.5,105,535,47.265,"Center for Genomic Medicine, Rigshospitalet, Copenhagen University Hospital",0.541,1,1,1,0,0
+BRCA1,High,2025-04,123,2257.7,55,263,24.361,"Labcorp Genetics (formerly Invitae), Labcorp",0.281,0,1,1,0,0
+BRCA1,High,2025-05,124,2293.8,48,264,20.926,"Labcorp Genetics (formerly Invitae), Labcorp",0.342,0,1,1,0,0
+BRCA1,High,2025-06,125,2330.0,35,204,15.021,"Labcorp Genetics (formerly Invitae), Labcorp",0.341,0,1,1,0,0
+BRCA1,High,2025-07,126,2338.8,58,320,24.799,"Labcorp Genetics (formerly Invitae), Labcorp",0.31,0,1,1,0,0
+BRCA1,High,2025-08,127,2347.7,61,275,25.983,"Labcorp Genetics (formerly Invitae), Labcorp",0.368,0,1,1,0,0
+BRCA1,High,2025-09,128,2356.5,55,265,23.34,"Labcorp Genetics (formerly Invitae), Labcorp",0.387,0,1,1,0,0
+BRCA1,High,2025-10,129,2365.3,66,256,27.903,"Labcorp Genetics (formerly Invitae), Labcorp",0.485,0,1,1,0,0
+BRCA1,High,2025-11,130,2374.2,59,321,24.851,"Labcorp Genetics (formerly Invitae), Labcorp",0.593,0,1,1,0,0
+BRCA1,High,2025-12,131,2383.0,104,408,43.642,"Labcorp Genetics (formerly Invitae), Labcorp",0.474,0,1,1,0,0
+BRCA1,High,2026-01,132,2410.5,119,498,49.367,"Labcorp Genetics (formerly Invitae), Labcorp",0.793,1,1,1,0,0
+BRCA1,High,2026-02,133,2438.0,42,215,17.227,"Labcorp Genetics (formerly Invitae), Labcorp",0.564,0,1,1,0,0
+BRCA1,High,2026-03,134,2465.5,21,107,8.518,Ambry Genetics,0.309,0,1,1,0,0
+BRCA1,High,2026-04,135,2493.0,18,98,7.22,Ambry Genetics,0.293,0,1,1,0,0
+BRCA1,High,2026-05,136,2520.5,11,154,4.364,"Cancer Bioinformatics and Tumour Evolution Laboratory, Monash University",0.565,0,1,1,0,0
+BRCA1,High,2026-06,137,2548.0,25,94,9.812,Ambry Genetics,0.286,0,1,1,0,0
+BRCA1,High,2026-07,138,2562.0,18,84,7.026,Ambry Genetics,0.247,0,1,1,0,0
+BRCA1,High,2026-08,139,2576.0,26,92,10.093,Ambry Genetics,0.316,0,1,1,0,0
+BRCA1,High,2026-09,140,2590.0,15,72,5.792,CeGaT Center for Human Genetics Tuebingen,0.286,0,1,1,0,0
+BRCA1,High,2026-10,141,2604.0,3,13,1.152,"St. Jude Molecular Pathology, St. Jude Children's Research Hospital",0.154,0,1,1,0,0
+BRCA1,High,2026-11,142,2618.0,0,2,0.0,"Cambridge Genomics Laboratory, East Genomic Laboratory Hub, NHS Genomic Medicine Service",1.0,0,1,1,0,0
+BRCA1,High,2026-12,143,2632.0,0,0,0.0,,0.0,0,1,1,0,0
+BRCA2,High,2015-02,1,1434.0,2,82,1.395,Ambry Genetics,0.317,0,0,0,0,0
+BRCA2,High,2015-03,2,1503.5,15,152,9.977,GeneDx,0.452,0,0,0,0,0
+BRCA2,High,2015-04,3,1573.0,3,110,1.907,"Color Diagnostics, LLC DBA Color Health",0.448,0,0,0,0,0
+BRCA2,High,2015-05,4,1642.5,3,56,1.826,Ambry Genetics,0.483,0,0,0,0,0
+BRCA2,High,2015-06,5,1712.0,6,75,3.505,Ambry Genetics,0.461,0,0,0,0,0
+BRCA2,High,2015-07,6,1715.3,7,141,4.081,"Department of Medical Genetics, Oslo University Hospital",0.441,0,0,0,0,0
+BRCA2,High,2015-08,7,1718.7,22,152,12.801,Evidence-based Network for the Interpretation of Germline Mutant Alleles (ENIGMA),0.5,0,0,0,0,0
+BRCA2,High,2015-09,8,1722.0,15,246,8.711,"Clinical Genetics DNA and cytogenetics Diagnostics Lab, Erasmus MC, Erasmus Medical Center",0.685,0,0,0,0,0
+BRCA2,High,2015-10,9,1725.3,23,1783,13.331,"Consortium of Investigators of Modifiers of BRCA1/2 (CIMBA), c/o University of Cambridge",0.948,0,0,0,0,0
+BRCA2,High,2015-11,10,1728.7,11,126,6.363,Ambry Genetics,0.206,0,0,0,0,0
+BRCA2,High,2015-12,11,1732.0,12,118,6.928,"Color Diagnostics, LLC DBA Color Health",0.212,0,0,0,0,0
+BRCA2,High,2016-01,12,1793.7,9,114,5.018,Ambry Genetics,0.226,0,0,0,0,0
+BRCA2,High,2016-02,13,1855.3,10,96,5.39,GeneDx,0.245,0,0,0,0,0
+BRCA2,High,2016-03,14,1917.0,8,102,4.173,Ambry Genetics,0.275,0,0,0,0,0
+BRCA2,High,2016-04,15,1978.7,18,320,9.097,Evidence-based Network for the Interpretation of Germline Mutant Alleles (ENIGMA),0.37,0,0,0,0,0
+BRCA2,High,2016-05,16,2040.3,12,133,5.881,"Color Diagnostics, LLC DBA Color Health",0.239,0,0,0,0,0
+BRCA2,High,2016-06,17,2102.0,9,112,4.282,"Color Diagnostics, LLC DBA Color Health",0.246,0,0,0,0,0
+BRCA2,High,2016-07,18,2116.3,15,101,7.088,"Color Diagnostics, LLC DBA Color Health",0.229,0,0,0,0,0
+BRCA2,High,2016-08,19,2130.7,6,94,2.816,Ambry Genetics,0.188,0,0,0,0,0
+BRCA2,High,2016-09,20,2145.0,10,1328,4.662,Evidence-based Network for the Interpretation of Germline Mutant Alleles (ENIGMA),0.935,0,0,0,0,0
+BRCA2,High,2016-10,21,2159.3,13,911,6.02,Evidence-based Network for the Interpretation of Germline Mutant Alleles (ENIGMA),0.868,0,0,0,0,0
+BRCA2,High,2016-11,22,2173.7,9,129,4.14,"Color Diagnostics, LLC DBA Color Health",0.185,0,0,0,0,0
+BRCA2,High,2016-12,23,2188.0,13,125,5.941,"Color Diagnostics, LLC DBA Color Health",0.238,0,0,0,0,0
+BRCA2,High,2017-01,24,2231.5,10,164,4.481,Genologica Medica,0.216,0,0,0,0,0
+BRCA2,High,2017-02,25,2275.0,25,199,10.989,Baylor Genetics,0.312,0,0,0,0,0
+BRCA2,High,2017-03,26,2318.5,13,136,5.607,"Color Diagnostics, LLC DBA Color Health",0.288,0,0,0,0,0
+BRCA2,High,2017-04,27,2362.0,8,198,3.387,"Cancer Genetics and Genomics Laboratory, British Columbia Cancer Agency",0.262,0,0,0,0,0
+BRCA2,High,2017-05,28,2405.5,14,161,5.82,"Color Diagnostics, LLC DBA Color Health",0.199,0,0,0,0,0
+BRCA2,High,2017-06,29,2449.0,73,872,29.808,Evidence-based Network for the Interpretation of Germline Mutant Alleles (ENIGMA),0.855,0,0,0,0,0
+BRCA2,High,2017-07,30,2484.3,17,183,6.843,"Genome Diagnostics Laboratory, University Medical Center Utrecht",0.227,0,0,0,0,0
+BRCA2,High,2017-08,31,2519.7,14,132,5.556,Ambry Genetics,0.218,0,0,0,0,0
+BRCA2,High,2017-09,32,2555.0,10,117,3.914,"Color Diagnostics, LLC DBA Color Health",0.333,0,0,0,0,0
+BRCA2,High,2017-10,33,2590.3,14,141,5.405,"Color Diagnostics, LLC DBA Color Health",0.234,0,0,0,0,0
+BRCA2,High,2017-11,34,2625.7,18,173,6.855,"Color Diagnostics, LLC DBA Color Health",0.202,0,0,0,0,0
+BRCA2,High,2017-12,35,2661.0,15,691,5.637,Evidence-based Network for the Interpretation of Germline Mutant Alleles (ENIGMA),0.83,0,0,0,0,0
+BRCA2,High,2018-01,36,2799.7,14,178,5.001,"Illumina Laboratory Services, Illumina",0.324,0,0,0,0,0
+BRCA2,High,2018-02,37,2938.3,14,120,4.765,GeneDx,0.183,0,0,0,0,0
+BRCA2,High,2018-03,38,3077.0,10,139,3.25,Ambry Genetics,0.196,0,0,0,0,0
+BRCA2,High,2018-04,39,3215.7,12,133,3.732,GeneDx,0.176,0,0,0,0,0
+BRCA2,High,2018-05,40,3354.3,16,134,4.77,Ambry Genetics,0.197,0,0,0,0,0
+BRCA2,High,2018-06,41,3493.0,12,137,3.435,GeneDx,0.333,0,0,0,0,0
+BRCA2,High,2018-07,42,3525.2,7,143,1.986,Mendelics,0.306,0,0,0,0,0
+BRCA2,High,2018-08,43,3557.3,7,93,1.968,Ambry Genetics,0.309,0,0,0,0,0
+BRCA2,High,2018-09,44,3589.5,16,103,4.457,Ambry Genetics,0.365,0,0,0,0,0
+BRCA2,High,2018-10,45,3621.7,24,157,6.627,Ambry Genetics,0.253,0,0,0,0,0
+BRCA2,High,2018-11,46,3653.8,22,133,6.021,Ambry Genetics,0.294,0,0,0,0,0
+BRCA2,High,2018-12,47,3686.0,12,128,3.256,Ambry Genetics,0.252,0,0,0,0,0
+BRCA2,High,2019-01,48,3729.8,13,127,3.485,Ambry Genetics,0.305,0,0,0,0,0
+BRCA2,High,2019-02,49,3773.7,22,140,5.83,Ambry Genetics,0.34,0,0,0,0,0
+BRCA2,High,2019-03,50,3817.5,18,137,4.715,Ambry Genetics,0.275,0,0,0,0,0
+BRCA2,High,2019-04,51,3861.3,21,134,5.439,Ambry Genetics,0.265,0,0,0,0,0
+BRCA2,High,2019-05,52,3905.2,41,327,10.499,Mendelics,0.599,0,0,0,0,0
+BRCA2,High,2019-06,53,3949.0,25,252,6.331,Evidence-based Network for the Interpretation of Germline Mutant Alleles (ENIGMA),0.318,0,0,0,0,0
+BRCA2,High,2019-07,54,3984.3,11,135,2.761,Ambry Genetics,0.239,0,0,0,0,0
+BRCA2,High,2019-08,55,4019.7,44,265,10.946,"Women's Health and Genetics/Laboratory Corporation of America, LabCorp",0.566,0,0,0,0,0
+BRCA2,High,2019-09,56,4055.0,24,179,5.919,Ambry Genetics,0.215,0,0,0,0,0
+BRCA2,High,2019-10,57,4090.3,19,229,4.645,"Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine",0.281,0,0,0,0,0
+BRCA2,High,2019-11,58,4125.7,13,138,3.151,Ambry Genetics,0.307,0,0,0,0,0
+BRCA2,High,2019-12,59,4161.0,36,163,8.652,Ambry Genetics,0.333,0,0,0,0,0
+BRCA2,High,2020-01,60,4241.5,29,373,6.837,"Color Diagnostics, LLC DBA Color Health",0.433,0,0,0,0,0
+BRCA2,High,2020-02,61,4322.0,41,161,9.486,Ambry Genetics,0.362,0,0,0,0,0
+BRCA2,High,2020-03,62,4402.5,41,380,9.313,"BRCAlab, Lund University",0.624,0,0,0,0,0
+BRCA2,High,2020-04,63,4483.0,10,161,2.231,"Department of Molecular Diagnostics, Institute of Oncology Ljubljana",0.38,0,0,0,0,0
+BRCA2,High,2020-05,64,4563.5,5,120,1.096,"Color Diagnostics, LLC DBA Color Health",0.413,0,0,0,0,0
+BRCA2,High,2020-06,65,4644.0,19,131,4.091,Ambry Genetics,0.229,0,0,0,0,0
+BRCA2,High,2020-07,66,4725.7,15,111,3.174,"Labcorp Genetics (formerly Invitae), Labcorp",0.306,0,0,0,0,0
+BRCA2,High,2020-08,67,4807.3,19,114,3.952,Ambry Genetics,0.209,0,0,0,0,0
+BRCA2,High,2020-09,68,4889.0,14,152,2.864,Ambry Genetics,0.231,0,0,0,0,0
+BRCA2,High,2020-10,69,4970.7,17,220,3.42,"Institute of Medical Genetics and Applied Genomics, University Hospital Tübingen",0.204,0,0,0,0,0
+BRCA2,High,2020-11,70,5052.3,13,156,2.573,"Women's Health and Genetics/Laboratory Corporation of America, LabCorp",0.19,0,0,0,0,0
+BRCA2,High,2020-12,71,5134.0,16,137,3.116,"Labcorp Genetics (formerly Invitae), Labcorp",0.176,0,0,0,0,0
+BRCA2,High,2021-01,72,5190.3,13,172,2.505,"Labcorp Genetics (formerly Invitae), Labcorp",0.171,0,0,0,0,0
+BRCA2,High,2021-02,73,5246.7,12,130,2.287,"Labcorp Genetics (formerly Invitae), Labcorp",0.211,0,0,0,0,0
+BRCA2,High,2021-03,74,5303.0,25,185,4.714,Ambry Genetics,0.251,0,0,0,0,0
+BRCA2,High,2021-04,75,5359.3,24,191,4.478,"Labcorp Genetics (formerly Invitae), Labcorp",0.212,0,0,0,0,0
+BRCA2,High,2021-05,76,5415.7,22,228,4.062,"Molecular Oncology, Hospital Universitario Central de Asturias (HUCA)",0.176,0,0,0,0,0
+BRCA2,High,2021-06,77,5472.0,26,201,4.751,Ambry Genetics,0.266,0,0,0,0,0
+BRCA2,High,2021-07,78,5482.2,20,277,3.648,"Laboratory for Genotyping Development, RIKEN",0.309,0,0,0,0,0
+BRCA2,High,2021-08,79,5492.3,14,206,2.549,"Labcorp Genetics (formerly Invitae), Labcorp",0.224,0,0,0,0,0
+BRCA2,High,2021-09,80,5502.5,17,189,3.09,Ambry Genetics,0.209,0,0,0,0,0
+BRCA2,High,2021-10,81,5512.7,18,241,3.265,Ambry Genetics,0.403,0,0,0,0,0
+BRCA2,High,2021-11,82,5522.8,36,395,6.518,"National Health Laboratory Service, Universitas Academic Hospital and University of the Free State",0.197,0,0,0,0,0
+BRCA2,High,2021-12,83,5533.0,14,190,2.53,Ambry Genetics,0.221,0,0,0,0,0
+BRCA2,High,2022-01,84,5631.8,99,320,17.579,Ambry Genetics,0.321,0,0,0,0,0
+BRCA2,High,2022-02,85,5730.7,14,224,2.443,"Labcorp Genetics (formerly Invitae), Labcorp",0.25,0,0,0,0,0
+BRCA2,High,2022-03,86,5829.5,16,241,2.745,"Labcorp Genetics (formerly Invitae), Labcorp",0.177,0,0,0,0,0
+BRCA2,High,2022-04,87,5928.3,24,295,4.048,"National Health Laboratory Service, Universitas Academic Hospital and University of the Free State",0.346,0,0,0,0,0
+BRCA2,High,2022-05,88,6027.2,18,261,2.986,"Clinical Genetics Laboratory, Skane University Hospital Lund",0.175,0,0,0,0,0
+BRCA2,High,2022-06,89,6126.0,17,189,2.775,"Labcorp Genetics (formerly Invitae), Labcorp",0.305,0,0,0,0,0
+BRCA2,High,2022-07,90,6217.7,18,184,2.895,"Labcorp Genetics (formerly Invitae), Labcorp",0.346,0,0,0,0,0
+BRCA2,High,2022-08,91,6309.3,14,270,2.219,"BRCAlab, Lund University",0.333,0,0,0,0,0
+BRCA2,High,2022-09,92,6401.0,21,204,3.281,"Labcorp Genetics (formerly Invitae), Labcorp",0.322,0,0,0,0,0
+BRCA2,High,2022-10,93,6492.7,17,219,2.618,"Labcorp Genetics (formerly Invitae), Labcorp",0.35,0,0,0,0,0
+BRCA2,High,2022-11,94,6584.3,17,230,2.582,"Labcorp Genetics (formerly Invitae), Labcorp",0.254,0,0,0,1,0
+BRCA2,High,2022-12,95,6676.0,19,226,2.846,"Labcorp Genetics (formerly Invitae), Labcorp",0.262,0,0,0,1,0
+BRCA2,High,2023-01,96,6094.7,16,239,2.625,"Labcorp Genetics (formerly Invitae), Labcorp",0.198,0,0,0,1,0
+BRCA2,High,2023-02,97,5513.3,19,216,3.446,"Labcorp Genetics (formerly Invitae), Labcorp",0.204,0,0,0,1,0
+BRCA2,High,2023-03,98,4932.0,4007,4582,812.449,"University of Washington Department of Laboratory Medicine, University of Washington",0.941,1,0,0,1,0
+BRCA2,High,2023-04,99,4350.7,28,269,6.436,"Labcorp Genetics (formerly Invitae), Labcorp",0.212,0,0,0,1,0
+BRCA2,High,2023-05,100,3769.3,22,299,5.837,Ambry Genetics,0.21,0,0,0,1,0
+BRCA2,High,2023-06,101,3188.0,32,364,10.038,"Labcorp Genetics (formerly Invitae), Labcorp",0.159,0,0,0,1,0
+BRCA2,High,2023-07,102,3206.2,34,387,10.605,"KCCC/NGS Laboratory, Kuwait Cancer Control Center",0.235,0,0,0,1,0
+BRCA2,High,2023-08,103,3224.3,47,338,14.577,"Labcorp Genetics (formerly Invitae), Labcorp",0.21,0,0,0,1,0
+BRCA2,High,2023-09,104,3242.5,81,377,24.981,"Department of Medical and Surgical Sciences, University of Bologna",0.23,0,0,0,1,0
+BRCA2,High,2023-10,105,3260.7,28,311,8.587,"Labcorp Genetics (formerly Invitae), Labcorp",0.211,0,0,0,1,0
+BRCA2,High,2023-11,106,3278.8,66,416,20.129,"Labcorp Genetics (formerly Invitae), Labcorp",0.217,0,1,0,0,0
+BRCA2,High,2023-12,107,3297.0,54,388,16.379,"All of Us Research Program, National Institutes of Health",0.285,0,1,0,0,0
+BRCA2,High,2024-01,108,3404.8,79,419,23.202,"Labcorp Genetics (formerly Invitae), Labcorp",0.185,0,1,0,0,1
+BRCA2,High,2024-02,109,3512.7,131,464,37.294,"Labcorp Genetics (formerly Invitae), Labcorp",0.235,0,1,0,0,1
+BRCA2,High,2024-03,110,3620.5,80,414,22.096,Baylor Genetics,0.197,0,1,0,0,1
+BRCA2,High,2024-04,111,3728.3,55,422,14.752,"Labcorp Genetics (formerly Invitae), Labcorp",0.345,0,1,0,0,1
+BRCA2,High,2024-05,112,3836.2,61,450,15.901,"Labcorp Genetics (formerly Invitae), Labcorp",0.202,0,1,0,0,1
+BRCA2,High,2024-06,113,3944.0,75,347,19.016,"Labcorp Genetics (formerly Invitae), Labcorp",0.271,0,1,0,0,1
+BRCA2,High,2024-07,114,3956.7,59,371,14.912,"Labcorp Genetics (formerly Invitae), Labcorp",0.274,0,1,0,0,1
+BRCA2,High,2024-08,115,3969.3,66,382,16.627,"Labcorp Genetics (formerly Invitae), Labcorp",0.238,0,1,0,0,1
+BRCA2,High,2024-09,116,3982.0,76,452,19.086,"Labcorp Genetics (formerly Invitae), Labcorp",0.201,0,1,0,0,1
+BRCA2,High,2024-10,117,3994.7,79,403,19.776,"Labcorp Genetics (formerly Invitae), Labcorp",0.232,0,1,0,0,1
+BRCA2,High,2024-11,118,4007.3,73,444,18.217,Blueprint Genetics,0.278,0,1,0,0,1
+BRCA2,High,2024-12,119,4020.0,80,429,19.9,Ambry Genetics,0.243,0,1,0,0,1
+BRCA2,High,2025-01,120,4089.0,62,319,15.163,Ambry Genetics,0.274,0,1,1,0,0
+BRCA2,High,2025-02,121,4158.0,83,454,19.962,"Labcorp Genetics (formerly Invitae), Labcorp",0.2,0,1,1,0,0
+BRCA2,High,2025-03,122,4227.0,214,871,50.627,"Center for Genomic Medicine, Rigshospitalet, Copenhagen University Hospital",0.537,1,1,1,0,0
+BRCA2,High,2025-04,123,4296.0,135,506,31.425,Ambry Genetics,0.37,0,1,1,0,0
+BRCA2,High,2025-05,124,4365.0,526,943,120.504,Ambry Genetics,0.605,1,1,1,0,0
+BRCA2,High,2025-06,125,4434.0,103,1173,23.23,Ambry Genetics,0.676,0,1,1,0,0
+BRCA2,High,2025-07,126,4366.3,116,573,26.567,"Labcorp Genetics (formerly Invitae), Labcorp",0.331,0,1,1,0,0
+BRCA2,High,2025-08,127,4298.7,87,455,20.239,"Labcorp Genetics (formerly Invitae), Labcorp",0.422,0,1,1,0,0
+BRCA2,High,2025-09,128,4231.0,89,457,21.035,"Labcorp Genetics (formerly Invitae), Labcorp",0.376,0,1,1,0,0
+BRCA2,High,2025-10,129,4163.3,79,455,18.975,"Labcorp Genetics (formerly Invitae), Labcorp",0.45,0,1,1,0,0
+BRCA2,High,2025-11,130,4095.7,89,476,21.73,"Labcorp Genetics (formerly Invitae), Labcorp",0.591,0,1,1,0,0
+BRCA2,High,2025-12,131,4028.0,179,701,44.439,"Labcorp Genetics (formerly Invitae), Labcorp",0.522,1,1,1,0,0
+BRCA2,High,2026-01,132,4074.7,178,789,43.685,"Labcorp Genetics (formerly Invitae), Labcorp",0.767,1,1,1,0,0
+BRCA2,High,2026-02,133,4121.3,73,411,17.713,"Labcorp Genetics (formerly Invitae), Labcorp",0.617,0,1,1,0,0
+BRCA2,High,2026-03,134,4168.0,45,187,10.797,Ambry Genetics,0.389,0,1,1,0,0
+BRCA2,High,2026-04,135,4214.7,43,177,10.202,Ambry Genetics,0.348,0,1,1,0,0
+BRCA2,High,2026-05,136,4261.3,37,258,8.683,"Cancer Bioinformatics and Tumour Evolution Laboratory, Monash University",0.363,0,1,1,0,0
+BRCA2,High,2026-06,137,4308.0,27,150,6.267,Ambry Genetics,0.351,0,1,1,0,0
+BRCA2,High,2026-07,138,4325.8,43,151,9.94,Ambry Genetics,0.408,0,1,1,0,0
+BRCA2,High,2026-08,139,4343.7,29,149,6.676,Ambry Genetics,0.346,0,1,1,0,0
+BRCA2,High,2026-09,140,4361.5,28,127,6.42,CeGaT Center for Human Genetics Tuebingen,0.283,0,1,1,0,0
+BRCA2,High,2026-10,141,4379.3,0,18,0.0,GeneDx,0.333,0,1,1,0,0
+BRCA2,High,2026-11,142,4397.2,9,16,2.047,"ClinGen ENIGMA BRCA1 and BRCA2 Variant Curation Expert Panel, ClinGen",0.75,0,1,1,0,0
+BRCA2,High,2026-12,143,4415.0,0,0,0.0,,0.0,0,1,1,0,0
+PALB2,High,2015-02,1,163.0,1,6,6.135,Ambry Genetics,0.667,0,0,0,0,0
+PALB2,High,2015-03,2,191.2,1,36,5.229,Ambry Genetics,0.513,0,0,0,0,0
+PALB2,High,2015-04,3,219.5,0,25,0.0,"Color Diagnostics, LLC DBA Color Health",0.6,0,0,0,0,0
+PALB2,High,2015-05,4,247.8,0,16,0.0,Ambry Genetics,0.471,0,0,0,0,0
+PALB2,High,2015-06,5,276.0,8,77,28.986,"Cancer Genetics Laboratory, Peter MacCallum Cancer Centre",0.692,0,0,0,0,0
+PALB2,High,2015-07,6,279.5,3,20,10.733,Ambry Genetics,0.381,0,0,0,0,0
+PALB2,High,2015-08,7,283.0,2,19,7.067,Ambry Genetics,0.632,0,0,0,0,0
+PALB2,High,2015-09,8,286.5,1,15,3.49,Ambry Genetics,0.533,0,0,0,0,0
+PALB2,High,2015-10,9,290.0,3,27,10.345,Ambry Genetics,0.481,0,0,0,0,0
+PALB2,High,2015-11,10,293.5,3,41,10.221,"University of Washington Department of Laboratory Medicine, University of Washington",0.357,0,0,0,0,0
+PALB2,High,2015-12,11,297.0,4,44,13.468,Counsyl,0.311,0,0,0,0,0
+PALB2,High,2016-01,12,318.0,1,23,3.145,Ambry Genetics,0.348,0,0,0,0,0
+PALB2,High,2016-02,13,339.0,1,18,2.95,Ambry Genetics,0.444,0,0,0,0,0
+PALB2,High,2016-03,14,360.0,3,24,8.333,Ambry Genetics,0.4,0,0,0,0,0
+PALB2,High,2016-04,15,381.0,2,33,5.249,"Color Diagnostics, LLC DBA Color Health",0.333,0,0,0,0,0
+PALB2,High,2016-05,16,402.0,3,28,7.463,GeneDx,0.357,0,0,0,0,0
+PALB2,High,2016-06,17,423.0,0,28,0.0,Ambry Genetics,0.321,0,0,0,0,0
+PALB2,High,2016-07,18,432.5,4,23,9.249,Ambry Genetics,0.391,0,0,0,0,0
+PALB2,High,2016-08,19,442.0,3,23,6.787,Ambry Genetics,0.478,0,0,0,0,0
+PALB2,High,2016-09,20,451.5,0,33,0.0,GeneDx,0.273,0,0,0,0,0
+PALB2,High,2016-10,21,461.0,1,37,2.169,Counsyl,0.289,0,0,0,0,0
+PALB2,High,2016-11,22,470.5,2,41,4.251,"Color Diagnostics, LLC DBA Color Health",0.244,0,0,0,0,0
+PALB2,High,2016-12,23,480.0,0,30,0.0,"Color Diagnostics, LLC DBA Color Health",0.29,0,0,0,0,0
+PALB2,High,2017-01,24,505.5,3,34,5.935,"Color Diagnostics, LLC DBA Color Health",0.294,0,0,0,0,0
+PALB2,High,2017-02,25,531.0,1,30,1.883,"Color Diagnostics, LLC DBA Color Health",0.258,0,0,0,0,0
+PALB2,High,2017-03,26,556.5,1,36,1.797,GeneDx,0.306,0,0,0,0,0
+PALB2,High,2017-04,27,582.0,3,51,5.155,"Illumina Laboratory Services, Illumina",0.283,0,0,0,0,0
+PALB2,High,2017-05,28,607.5,1,28,1.646,"Color Diagnostics, LLC DBA Color Health",0.321,0,0,0,0,0
+PALB2,High,2017-06,29,633.0,0,33,0.0,"Color Diagnostics, LLC DBA Color Health",0.242,0,0,0,0,0
+PALB2,High,2017-07,30,633.5,1,26,1.579,GeneDx,0.231,0,0,0,0,0
+PALB2,High,2017-08,31,634.0,3,41,4.732,"Color Diagnostics, LLC DBA Color Health",0.381,0,0,0,0,0
+PALB2,High,2017-09,32,634.5,1,31,1.576,"Color Diagnostics, LLC DBA Color Health",0.419,0,0,0,0,0
+PALB2,High,2017-10,33,635.0,0,40,0.0,"Color Diagnostics, LLC DBA Color Health",0.3,0,0,0,0,0
+PALB2,High,2017-11,34,635.5,2,34,3.147,"Color Diagnostics, LLC DBA Color Health",0.382,0,0,0,0,0
+PALB2,High,2017-12,35,636.0,2,19,3.145,GeneDx,0.316,0,0,0,0,0
+PALB2,High,2018-01,36,699.5,2,35,2.859,Counsyl,0.167,0,0,0,0,0
+PALB2,High,2018-02,37,763.0,1,31,1.311,Ambry Genetics,0.258,0,0,0,0,0
+PALB2,High,2018-03,38,826.5,2,43,2.42,Ambry Genetics,0.222,0,0,0,0,0
+PALB2,High,2018-04,39,890.0,2,47,2.247,Ambry Genetics,0.234,0,0,0,0,0
+PALB2,High,2018-05,40,953.5,4,45,4.195,GeneDx,0.289,0,0,0,0,0
+PALB2,High,2018-06,41,1017.0,2,42,1.967,GeneDx,0.5,0,0,0,0,0
+PALB2,High,2018-07,42,1034.0,2,24,1.934,Mendelics,0.28,0,0,0,0,0
+PALB2,High,2018-08,43,1051.0,3,22,2.854,Ambry Genetics,0.273,0,0,0,0,0
+PALB2,High,2018-09,44,1068.0,4,30,3.745,"Color Diagnostics, LLC DBA Color Health",0.333,0,0,0,0,0
+PALB2,High,2018-10,45,1085.0,8,69,7.373,Leiden Open Variation Database,0.457,0,0,0,0,0
+PALB2,High,2018-11,46,1102.0,3,27,2.722,Ambry Genetics,0.259,0,0,0,0,0
+PALB2,High,2018-12,47,1119.0,7,26,6.256,Ambry Genetics,0.5,0,0,0,0,0
+PALB2,High,2019-01,48,1132.2,2,33,1.767,Ambry Genetics,0.182,0,0,0,0,0
+PALB2,High,2019-02,49,1145.3,5,26,4.366,Ambry Genetics,0.346,0,0,0,0,0
+PALB2,High,2019-03,50,1158.5,4,31,3.453,"Color Diagnostics, LLC DBA Color Health",0.258,0,0,0,0,0
+PALB2,High,2019-04,51,1171.7,2,41,1.707,Ambry Genetics,0.39,0,0,0,0,0
+PALB2,High,2019-05,52,1184.8,16,296,13.504,Leiden Open Variation Database,0.723,0,0,0,0,0
+PALB2,High,2019-06,53,1198.0,2,42,1.669,Ambry Genetics,0.326,0,0,0,0,0
+PALB2,High,2019-07,54,1213.7,1,31,0.824,Ambry Genetics,0.29,0,0,0,0,0
+PALB2,High,2019-08,55,1229.3,5,64,4.067,"Women's Health and Genetics/Laboratory Corporation of America, LabCorp",0.328,0,0,0,0,0
+PALB2,High,2019-09,56,1245.0,7,59,5.622,Ambry Genetics,0.41,0,0,0,0,0
+PALB2,High,2019-10,57,1260.7,3,40,2.38,"Color Diagnostics, LLC DBA Color Health",0.275,0,0,0,0,0
+PALB2,High,2019-11,58,1276.3,1,33,0.783,Ambry Genetics,0.294,0,0,0,0,0
+PALB2,High,2019-12,59,1292.0,4,38,3.096,Ambry Genetics,0.282,0,0,0,0,0
+PALB2,High,2020-01,60,1344.5,3,89,2.231,"Color Diagnostics, LLC DBA Color Health",0.549,0,0,0,0,0
+PALB2,High,2020-02,61,1397.0,3,38,2.147,Leiden Open Variation Database,0.184,0,0,0,0,0
+PALB2,High,2020-03,62,1449.5,5,49,3.449,"Color Diagnostics, LLC DBA Color Health",0.265,0,0,0,0,0
+PALB2,High,2020-04,63,1502.0,5,40,3.329,"Department of Molecular Diagnostics, Institute of Oncology Ljubljana",0.214,0,0,0,0,0
+PALB2,High,2020-05,64,1554.5,1,16,0.643,"Labcorp Genetics (formerly Invitae), Labcorp",0.312,0,0,0,0,0
+PALB2,High,2020-06,65,1607.0,2,24,1.245,Ambry Genetics,0.5,0,0,0,0,0
+PALB2,High,2020-07,66,1638.3,3,25,1.831,Ambry Genetics,0.32,0,0,0,0,0
+PALB2,High,2020-08,67,1669.7,6,38,3.594,Ambry Genetics,0.263,0,0,0,0,0
+PALB2,High,2020-09,68,1701.0,5,48,2.939,"Labcorp Genetics (formerly Invitae), Labcorp",0.292,0,0,0,0,0
+PALB2,High,2020-10,69,1732.3,4,51,2.309,"Institute of Medical Genetics and Applied Genomics, University Hospital Tübingen",0.283,0,0,0,0,0
+PALB2,High,2020-11,70,1763.7,6,32,3.402,Ambry Genetics,0.281,0,0,0,0,0
+PALB2,High,2020-12,71,1795.0,9,33,5.014,"Color Diagnostics, LLC DBA Color Health",0.206,0,0,0,0,0
+PALB2,High,2021-01,72,1820.0,9,40,4.945,Ambry Genetics,0.341,0,0,0,0,0
+PALB2,High,2021-02,73,1845.0,4,34,2.168,"Labcorp Genetics (formerly Invitae), Labcorp",0.286,0,0,0,0,0
+PALB2,High,2021-03,74,1870.0,1,41,0.535,"Sema4, Sema4",0.256,0,0,0,0,0
+PALB2,High,2021-04,75,1895.0,7,48,3.694,"Labcorp Genetics (formerly Invitae), Labcorp",0.271,0,0,0,0,0
+PALB2,High,2021-05,76,1920.0,7,58,3.646,"Sema4, Sema4",0.241,0,0,0,0,0
+PALB2,High,2021-06,77,1945.0,6,72,3.085,"Labcorp Genetics (formerly Invitae), Labcorp",0.25,0,0,0,0,0
+PALB2,High,2021-07,78,1949.2,6,76,3.078,"Laboratory for Genotyping Development, RIKEN",0.342,0,0,0,0,0
+PALB2,High,2021-08,79,1953.3,8,59,4.096,"Labcorp Genetics (formerly Invitae), Labcorp",0.226,0,0,0,0,0
+PALB2,High,2021-09,80,1957.5,7,49,3.576,"Labcorp Genetics (formerly Invitae), Labcorp",0.22,0,0,0,0,0
+PALB2,High,2021-10,81,1961.7,4,51,2.039,"Labcorp Genetics (formerly Invitae), Labcorp",0.308,0,0,0,0,0
+PALB2,High,2021-11,82,1965.8,0,70,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.268,0,0,0,0,0
+PALB2,High,2021-12,83,1970.0,1,57,0.508,"Labcorp Genetics (formerly Invitae), Labcorp",0.186,0,0,0,0,0
+PALB2,High,2022-01,84,2005.8,6,84,2.991,"Labcorp Genetics (formerly Invitae), Labcorp",0.238,0,0,0,0,0
+PALB2,High,2022-02,85,2041.7,5,58,2.449,"Labcorp Genetics (formerly Invitae), Labcorp",0.222,0,0,0,0,0
+PALB2,High,2022-03,86,2077.5,7,110,3.369,"Color Diagnostics, LLC DBA Color Health",0.333,0,0,0,0,0
+PALB2,High,2022-04,87,2113.3,11,97,5.205,"National Health Laboratory Service, Universitas Academic Hospital and University of the Free State",0.33,0,0,0,0,0
+PALB2,High,2022-05,88,2149.2,9,75,4.188,"Labcorp Genetics (formerly Invitae), Labcorp",0.263,0,0,0,0,0
+PALB2,High,2022-06,89,2185.0,2,50,0.915,"Labcorp Genetics (formerly Invitae), Labcorp",0.38,0,0,0,0,0
+PALB2,High,2022-07,90,2220.8,5,51,2.251,"Labcorp Genetics (formerly Invitae), Labcorp",0.346,0,0,0,0,0
+PALB2,High,2022-08,91,2256.7,4,78,1.773,"BRCAlab, Lund University",0.275,0,0,0,0,0
+PALB2,High,2022-09,92,2292.5,8,71,3.49,"Labcorp Genetics (formerly Invitae), Labcorp",0.352,0,0,0,1,0
+PALB2,High,2022-10,93,2328.3,5,62,2.147,"Labcorp Genetics (formerly Invitae), Labcorp",0.468,0,0,0,1,0
+PALB2,High,2022-11,94,2364.2,7,68,2.961,"Labcorp Genetics (formerly Invitae), Labcorp",0.309,0,0,0,1,0
+PALB2,High,2022-12,95,2400.0,7,75,2.917,"Labcorp Genetics (formerly Invitae), Labcorp",0.312,0,0,0,1,0
+PALB2,High,2023-01,96,2425.0,5,55,2.062,Ambry Genetics,0.2,0,0,0,1,0
+PALB2,High,2023-02,97,2450.0,3,57,1.224,"Myriad Genetics, Inc.",0.172,0,0,0,1,0
+PALB2,High,2023-03,98,2475.0,51,205,20.606,"Myriad Genetics, Inc.",0.694,1,0,0,1,0
+PALB2,High,2023-04,99,2500.0,16,94,6.4,"ClinGen Hereditary Breast, Ovarian and Pancreatic Cancer Variant Curation Expert Panel, ClinGen",0.232,0,0,0,1,0
+PALB2,High,2023-05,100,2525.0,8,73,3.168,"Labcorp Genetics (formerly Invitae), Labcorp",0.297,0,0,0,1,0
+PALB2,High,2023-06,101,2550.0,6,76,2.353,"Labcorp Genetics (formerly Invitae), Labcorp",0.244,0,0,0,1,0
+PALB2,High,2023-07,102,2553.0,8,119,3.134,"KCCC/NGS Laboratory, Kuwait Cancer Control Center",0.27,0,0,0,1,0
+PALB2,High,2023-08,103,2556.0,11,83,4.304,"Labcorp Genetics (formerly Invitae), Labcorp",0.326,0,0,0,1,0
+PALB2,High,2023-09,104,2559.0,13,665,5.08,"Myriad Genetics, Inc.",0.911,0,1,0,0,0
+PALB2,High,2023-10,105,2562.0,11,85,4.294,"Labcorp Genetics (formerly Invitae), Labcorp",0.295,0,1,0,0,0
+PALB2,High,2023-11,106,2565.0,20,95,7.797,"Labcorp Genetics (formerly Invitae), Labcorp",0.276,0,1,0,0,0
+PALB2,High,2023-12,107,2568.0,24,108,9.346,"Labcorp Genetics (formerly Invitae), Labcorp",0.318,0,1,0,0,0
+PALB2,High,2024-01,108,2593.0,23,106,8.87,Ambry Genetics,0.198,0,1,0,0,0
+PALB2,High,2024-02,109,2618.0,26,116,9.931,"Labcorp Genetics (formerly Invitae), Labcorp",0.361,0,1,0,0,0
+PALB2,High,2024-03,110,2643.0,75,189,28.377,Ambry Genetics,0.467,0,1,0,0,0
+PALB2,High,2024-04,111,2668.0,24,104,8.996,"Labcorp Genetics (formerly Invitae), Labcorp",0.448,0,1,0,0,0
+PALB2,High,2024-05,112,2693.0,26,96,9.655,Ambry Genetics,0.327,0,1,0,0,0
+PALB2,High,2024-06,113,2718.0,23,91,8.462,Ambry Genetics,0.319,0,1,0,0,0
+PALB2,High,2024-07,114,2708.5,24,110,8.861,Ambry Genetics,0.354,0,1,0,0,0
+PALB2,High,2024-08,115,2699.0,23,100,8.522,Ambry Genetics,0.34,0,1,0,0,0
+PALB2,High,2024-09,116,2689.5,24,113,8.924,"Labcorp Genetics (formerly Invitae), Labcorp",0.302,0,1,0,0,0
+PALB2,High,2024-10,117,2680.0,30,128,11.194,Ambry Genetics,0.331,0,1,0,0,0
+PALB2,High,2024-11,118,2670.5,20,142,7.489,Ambry Genetics,0.277,0,1,0,0,0
+PALB2,High,2024-12,119,2661.0,19,96,7.14,"Labcorp Genetics (formerly Invitae), Labcorp",0.309,0,1,0,0,0
+PALB2,High,2025-01,120,2676.8,135,1001,50.433,"Myriad Genetics, Inc.",0.905,1,1,0,0,0
+PALB2,High,2025-02,121,2692.7,21,129,7.799,Ambry Genetics,0.271,0,1,0,0,0
+PALB2,High,2025-03,122,2708.5,41,251,15.138,"Center for Genomic Medicine, Rigshospitalet, Copenhagen University Hospital",0.509,1,1,0,0,0
+PALB2,High,2025-04,123,2724.3,28,132,10.278,"Labcorp Genetics (formerly Invitae), Labcorp",0.311,0,1,0,0,0
+PALB2,High,2025-05,124,2740.2,30,132,10.948,Ambry Genetics,0.367,0,1,0,0,0
+PALB2,High,2025-06,125,2756.0,27,104,9.797,Ambry Genetics,0.41,0,1,0,0,0
+PALB2,High,2025-07,126,2749.5,31,156,11.275,"Labcorp Genetics (formerly Invitae), Labcorp",0.387,0,1,0,0,0
+PALB2,High,2025-08,127,2743.0,14,119,5.104,"Labcorp Genetics (formerly Invitae), Labcorp",0.429,0,1,0,0,0
+PALB2,High,2025-09,128,2736.5,17,124,6.212,"Labcorp Genetics (formerly Invitae), Labcorp",0.453,0,1,0,0,0
+PALB2,High,2025-10,129,2730.0,23,122,8.425,"Labcorp Genetics (formerly Invitae), Labcorp",0.414,0,1,0,0,0
+PALB2,High,2025-11,130,2723.5,15,144,5.508,"Labcorp Genetics (formerly Invitae), Labcorp",0.581,0,1,0,0,0
+PALB2,High,2025-12,131,2717.0,32,177,11.778,"Labcorp Genetics (formerly Invitae), Labcorp",0.5,0,1,0,0,0
+PALB2,High,2026-01,132,2729.5,38,207,13.922,"Labcorp Genetics (formerly Invitae), Labcorp",0.796,1,1,0,0,0
+PALB2,High,2026-02,133,2742.0,34,107,12.4,"Labcorp Genetics (formerly Invitae), Labcorp",0.593,1,1,0,0,0
+PALB2,High,2026-03,134,2754.5,8,35,2.904,Ambry Genetics,0.444,0,1,0,0,0
+PALB2,High,2026-04,135,2767.0,12,58,4.337,Ambry Genetics,0.407,0,1,0,0,0
+PALB2,High,2026-05,136,2779.5,9,40,3.238,Ambry Genetics,0.55,0,1,0,0,0
+PALB2,High,2026-06,137,2792.0,13,40,4.656,Ambry Genetics,0.561,0,1,0,0,0
+PALB2,High,2026-07,138,2798.7,13,45,4.645,Ambry Genetics,0.511,0,1,0,0,0
+PALB2,High,2026-08,139,2805.3,12,55,4.278,Ambry Genetics,0.545,0,1,0,0,0
+PALB2,High,2026-09,140,2812.0,11,43,3.912,CeGaT Center for Human Genetics Tuebingen,0.364,0,1,0,0,0
+PALB2,High,2026-10,141,2818.7,1,4,0.355,"Genomics and Molecular Medicine Service, East Genomic Laboratory Hub, NHS Genomic Medicine Service",0.25,0,1,0,0,0
+PALB2,High,2026-11,142,2825.3,0,0,0.0,,0.0,0,1,0,0,0
+PALB2,High,2026-12,143,2832.0,0,0,0.0,,0.0,0,1,0,0,0
+TP53,High,2015-02,1,69.0,0,5,0.0,Ambry Genetics,0.8,0,0,0,0,0
+TP53,High,2015-03,2,82.5,0,38,0.0,GeneDx,0.732,0,0,0,0,0
+TP53,High,2015-04,3,96.0,3,17,31.25,"Color Diagnostics, LLC DBA Color Health",0.588,0,0,0,0,0
+TP53,High,2015-05,4,109.5,0,4,0.0,Ambry Genetics,0.5,0,0,0,0,0
+TP53,High,2015-06,5,123.0,0,10,0.0,Ambry Genetics,0.7,0,0,0,0,0
+TP53,High,2015-07,6,125.2,1,16,7.989,Ambry Genetics,0.438,0,0,0,0,0
+TP53,High,2015-08,7,127.3,0,11,0.0,Ambry Genetics,0.545,0,0,0,0,0
+TP53,High,2015-09,8,129.5,0,13,0.0,Ambry Genetics,0.462,0,0,0,0,0
+TP53,High,2015-10,9,131.7,0,12,0.0,"Color Diagnostics, LLC DBA Color Health",0.385,0,0,0,0,0
+TP53,High,2015-11,10,133.8,0,21,0.0,"Color Diagnostics, LLC DBA Color Health",0.333,0,0,0,0,0
+TP53,High,2015-12,11,136.0,1,17,7.353,"Color Diagnostics, LLC DBA Color Health",0.333,0,0,0,0,0
+TP53,High,2016-01,12,143.7,0,9,0.0,Ambry Genetics,0.556,0,0,0,0,0
+TP53,High,2016-02,13,151.3,0,13,0.0,Ambry Genetics,0.385,0,0,0,0,0
+TP53,High,2016-03,14,159.0,2,14,12.579,Counsyl,0.214,0,0,0,0,0
+TP53,High,2016-04,15,166.7,1,29,6.0,"Color Diagnostics, LLC DBA Color Health",0.414,0,0,0,0,0
+TP53,High,2016-05,16,174.3,1,15,5.736,"Color Diagnostics, LLC DBA Color Health",0.4,0,0,0,0,0
+TP53,High,2016-06,17,182.0,1,21,5.495,"Color Diagnostics, LLC DBA Color Health",0.381,0,0,0,0,0
+TP53,High,2016-07,18,184.7,0,16,0.0,"Color Diagnostics, LLC DBA Color Health",0.353,0,0,0,0,0
+TP53,High,2016-08,19,187.3,1,15,5.338,"Color Diagnostics, LLC DBA Color Health",0.467,0,0,0,0,0
+TP53,High,2016-09,20,190.0,0,17,0.0,GeneDx,0.294,0,0,0,0,0
+TP53,High,2016-10,21,192.7,2,23,10.381,"Color Diagnostics, LLC DBA Color Health",0.261,0,0,0,0,0
+TP53,High,2016-11,22,195.3,0,16,0.0,Counsyl,0.235,0,0,0,0,0
+TP53,High,2016-12,23,198.0,1,17,5.051,"Color Diagnostics, LLC DBA Color Health",0.412,0,0,0,0,0
+TP53,High,2017-01,24,209.7,1,15,4.769,"Color Diagnostics, LLC DBA Color Health",0.6,0,0,0,0,0
+TP53,High,2017-02,25,221.3,0,29,0.0,GeneDx,0.276,0,0,0,0,0
+TP53,High,2017-03,26,233.0,0,32,0.0,"Color Diagnostics, LLC DBA Color Health",0.594,0,0,0,0,0
+TP53,High,2017-04,27,244.7,1,18,4.087,"Color Diagnostics, LLC DBA Color Health",0.35,0,0,0,0,0
+TP53,High,2017-05,28,256.3,0,15,0.0,"Color Diagnostics, LLC DBA Color Health",0.625,0,0,0,0,0
+TP53,High,2017-06,29,268.0,0,16,0.0,"Color Diagnostics, LLC DBA Color Health",0.294,0,0,0,0,0
+TP53,High,2017-07,30,269.5,0,23,0.0,"Color Diagnostics, LLC DBA Color Health",0.304,0,0,0,0,0
+TP53,High,2017-08,31,271.0,1,23,3.69,"Color Diagnostics, LLC DBA Color Health",0.478,0,0,0,0,0
+TP53,High,2017-09,32,272.5,1,23,3.67,"Color Diagnostics, LLC DBA Color Health",0.565,0,0,0,0,0
+TP53,High,2017-10,33,274.0,1,20,3.65,GeneDx,0.35,0,0,0,0,1
+TP53,High,2017-11,34,275.5,0,24,0.0,"Color Diagnostics, LLC DBA Color Health",0.5,0,0,0,0,1
+TP53,High,2017-12,35,277.0,0,21,0.0,"Color Diagnostics, LLC DBA Color Health",0.429,0,0,0,0,1
+TP53,High,2018-01,36,308.7,2,28,6.479,"Illumina Laboratory Services, Illumina",0.571,0,0,0,0,1
+TP53,High,2018-02,37,340.3,1,12,2.938,Ambry Genetics,0.333,0,0,0,0,1
+TP53,High,2018-03,38,372.0,1,26,2.688,"Color Diagnostics, LLC DBA Color Health",0.231,0,0,0,0,1
+TP53,High,2018-04,39,403.7,1,12,2.477,"Color Diagnostics, LLC DBA Color Health",0.385,0,0,0,0,1
+TP53,High,2018-05,40,435.3,4,26,9.188,GeneDx,0.231,0,0,0,0,1
+TP53,High,2018-06,41,467.0,1,29,2.141,GeneDx,0.483,0,0,0,0,1
+TP53,High,2018-07,42,475.0,1,26,2.105,Mendelics,0.296,0,0,0,0,1
+TP53,High,2018-08,43,483.0,0,21,0.0,GeneDx,0.429,0,0,0,0,1
+TP53,High,2018-09,44,491.0,5,16,10.183,Ambry Genetics,0.5,0,0,0,0,1
+TP53,High,2018-10,45,499.0,1,25,2.004,"Color Diagnostics, LLC DBA Color Health",0.36,0,0,1,0,0
+TP53,High,2018-11,46,507.0,2,24,3.945,"Color Diagnostics, LLC DBA Color Health",0.417,0,0,1,0,0
+TP53,High,2018-12,47,515.0,33,188,64.078,"German Consortium for Hereditary Breast and Ovarian Cancer, University Hospital Cologne",0.937,1,0,1,0,0
+TP53,High,2019-01,48,515.7,3,22,5.818,Ambry Genetics,0.409,0,0,1,0,0
+TP53,High,2019-02,49,516.3,5,16,9.684,Ambry Genetics,0.375,0,0,1,0,0
+TP53,High,2019-03,50,517.0,4,20,7.737,Ambry Genetics,0.381,0,0,1,0,0
+TP53,High,2019-04,51,517.7,5,36,9.659,"Institute of Medical Sciences, Banaras Hindu University",0.459,0,0,1,0,0
+TP53,High,2019-05,52,518.3,5,52,9.646,Mendelics,0.519,0,0,1,0,0
+TP53,High,2019-06,53,519.0,2,25,3.854,GeneDx,0.28,0,0,1,0,0
+TP53,High,2019-07,54,529.5,1,16,1.889,Ambry Genetics,0.312,0,0,1,0,0
+TP53,High,2019-08,55,540.0,7,43,12.963,GeneDx,0.279,0,0,1,0,0
+TP53,High,2019-09,56,550.5,6,28,10.899,Ambry Genetics,0.429,0,0,1,0,0
+TP53,High,2019-10,57,561.0,1,30,1.783,Ambry Genetics,0.267,0,0,1,0,0
+TP53,High,2019-11,58,571.5,3,22,5.249,Ambry Genetics,0.591,0,0,1,0,0
+TP53,High,2019-12,59,582.0,9,30,15.464,Ambry Genetics,0.333,0,0,1,0,0
+TP53,High,2020-01,60,597.5,7,34,11.715,Ambry Genetics,0.229,0,0,1,1,0
+TP53,High,2020-02,61,613.0,4,21,6.525,Ambry Genetics,0.333,0,0,1,1,0
+TP53,High,2020-03,62,628.5,3,21,4.773,"Labcorp Genetics (formerly Invitae), Labcorp",0.286,0,0,1,1,0
+TP53,High,2020-04,63,644.0,1,14,1.553,"Department of Molecular Diagnostics, Institute of Oncology Ljubljana",0.286,0,0,1,1,0
+TP53,High,2020-05,64,659.5,11,28,16.679,"Color Diagnostics, LLC DBA Color Health",0.448,0,0,1,1,0
+TP53,High,2020-06,65,675.0,3,24,4.444,Ambry Genetics,0.5,0,0,1,1,0
+TP53,High,2020-07,66,687.3,6,21,8.729,Ambry Genetics,0.318,0,0,1,1,0
+TP53,High,2020-08,67,699.7,5,26,7.146,"Labcorp Genetics (formerly Invitae), Labcorp",0.269,0,0,1,1,0
+TP53,High,2020-09,68,712.0,17,49,23.876,Ambry Genetics,0.346,0,0,1,1,0
+TP53,High,2020-10,69,724.3,21,53,28.992,Ambry Genetics,0.509,0,0,1,1,0
+TP53,High,2020-11,70,736.7,6,19,8.145,Ambry Genetics,0.211,0,0,1,1,0
+TP53,High,2020-12,71,749.0,9,36,12.016,Ambry Genetics,0.417,0,0,1,1,0
+TP53,High,2021-01,72,759.0,26,49,34.256,Ambry Genetics,0.54,0,1,1,0,0
+TP53,High,2021-02,73,769.0,12,43,15.605,Ambry Genetics,0.302,0,1,1,0,0
+TP53,High,2021-03,74,779.0,16,61,20.539,"University Health Network, Princess Margaret Cancer Centre",0.299,0,1,1,0,0
+TP53,High,2021-04,75,789.0,5,35,6.337,"Labcorp Genetics (formerly Invitae), Labcorp",0.429,0,1,1,0,0
+TP53,High,2021-05,76,799.0,10,37,12.516,Ambry Genetics,0.297,0,1,1,0,0
+TP53,High,2021-06,77,809.0,10,43,12.361,"Labcorp Genetics (formerly Invitae), Labcorp",0.273,0,1,1,0,0
+TP53,High,2021-07,78,804.5,9,40,11.187,"Laboratory for Genotyping Development, RIKEN",0.35,0,1,1,0,0
+TP53,High,2021-08,79,800.0,4,27,5.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.296,0,1,1,0,0
+TP53,High,2021-09,80,795.5,9,30,11.314,Ambry Genetics,0.3,0,1,1,0,0
+TP53,High,2021-10,81,791.0,2,27,2.528,Ambry Genetics,0.222,0,1,1,0,0
+TP53,High,2021-11,82,786.5,15,63,19.072,"Institute for Clinical Genetics, University Hospital TU Dresden, University Hospital TU Dresden",0.25,0,1,1,0,0
+TP53,High,2021-12,83,782.0,6,29,7.673,Ambry Genetics,0.31,0,1,1,0,0
+TP53,High,2022-01,84,800.2,4,34,4.999,Ambry Genetics,0.324,0,1,1,0,0
+TP53,High,2022-02,85,818.3,5,36,6.11,"Labcorp Genetics (formerly Invitae), Labcorp",0.361,0,1,1,0,0
+TP53,High,2022-03,86,836.5,10,47,11.955,"Color Diagnostics, LLC DBA Color Health",0.271,0,1,1,0,0
+TP53,High,2022-04,87,854.7,10,63,11.7,"National Health Laboratory Service, Universitas Academic Hospital and University of the Free State",0.394,0,1,1,0,0
+TP53,High,2022-05,88,872.8,12,62,13.748,Ambry Genetics,0.197,0,1,1,0,0
+TP53,High,2022-06,89,891.0,20,415,22.447,Genome-Nilou Lab,0.961,0,1,1,0,0
+TP53,High,2022-07,90,882.0,11,37,12.472,"Labcorp Genetics (formerly Invitae), Labcorp",0.405,0,1,1,0,0
+TP53,High,2022-08,91,873.0,9,58,10.309,"BRCAlab, Lund University",0.328,0,1,1,0,0
+TP53,High,2022-09,92,864.0,6,42,6.944,"Labcorp Genetics (formerly Invitae), Labcorp",0.357,0,1,1,0,0
+TP53,High,2022-10,93,855.0,10,56,11.696,"Labcorp Genetics (formerly Invitae), Labcorp",0.421,0,1,1,0,0
+TP53,High,2022-11,94,846.0,6,32,7.092,Ambry Genetics,0.364,0,1,1,0,0
+TP53,High,2022-12,95,837.0,6,42,7.168,"Labcorp Genetics (formerly Invitae), Labcorp",0.405,0,1,1,0,0
+TP53,High,2023-01,96,844.2,6,39,7.108,"Labcorp Genetics (formerly Invitae), Labcorp",0.35,0,1,1,0,0
+TP53,High,2023-02,97,851.3,10,48,11.746,Ambry Genetics,0.245,0,1,1,0,0
+TP53,High,2023-03,98,858.5,8,56,9.319,Ambry Genetics,0.25,0,1,1,0,0
+TP53,High,2023-04,99,865.7,17,80,19.638,"Myriad Genetics, Inc.",0.361,0,1,1,0,0
+TP53,High,2023-05,100,872.8,11,59,12.603,Ambry Genetics,0.197,0,1,1,0,0
+TP53,High,2023-06,101,880.0,18,52,20.455,"Labcorp Genetics (formerly Invitae), Labcorp",0.204,0,1,1,0,0
+TP53,High,2023-07,102,876.8,30,103,34.214,"Labcorp Genetics (formerly Invitae), Labcorp",0.375,0,1,1,0,0
+TP53,High,2023-08,103,873.7,15,61,17.169,"Labcorp Genetics (formerly Invitae), Labcorp",0.41,0,1,1,0,0
+TP53,High,2023-09,104,870.5,10,55,11.488,"Labcorp Genetics (formerly Invitae), Labcorp",0.321,0,1,1,0,0
+TP53,High,2023-10,105,867.3,12,59,13.836,"Labcorp Genetics (formerly Invitae), Labcorp",0.213,0,1,1,0,0
+TP53,High,2023-11,106,864.2,7,56,8.1,"Labcorp Genetics (formerly Invitae), Labcorp",0.333,0,1,1,0,0
+TP53,High,2023-12,107,861.0,14,68,16.26,"All of Us Research Program, National Institutes of Health",0.225,0,1,1,0,0
+TP53,High,2024-01,108,884.3,18,53,20.354,"Labcorp Genetics (formerly Invitae), Labcorp",0.226,0,1,1,0,0
+TP53,High,2024-02,109,907.7,102,410,112.376,"Myriad Genetics, Inc.",0.876,1,1,1,0,0
+TP53,High,2024-03,110,931.0,11,61,11.815,"Labcorp Genetics (formerly Invitae), Labcorp",0.302,0,1,1,0,0
+TP53,High,2024-04,111,954.3,91,156,95.355,"Lupski Lab, Baylor-Hopkins CMG, Baylor College of Medicine",0.469,0,1,1,0,0
+TP53,High,2024-05,112,977.7,16,69,16.365,"Labcorp Genetics (formerly Invitae), Labcorp",0.343,0,1,1,0,0
+TP53,High,2024-06,113,1001.0,9,55,8.991,"Labcorp Genetics (formerly Invitae), Labcorp",0.328,0,1,1,0,0
+TP53,High,2024-07,114,993.8,12,71,12.074,"Labcorp Genetics (formerly Invitae), Labcorp",0.403,0,1,1,0,0
+TP53,High,2024-08,115,986.7,33,108,33.446,"ClinGen TP53 Variant Curation Expert Panel, ClinGen",0.336,0,1,1,0,0
+TP53,High,2024-09,116,979.5,25,79,25.523,Ambry Genetics,0.321,0,1,1,0,0
+TP53,High,2024-10,117,972.3,16,108,16.455,"Clinical Genetics and Genomics, Karolinska University Hospital",0.321,0,1,1,0,0
+TP53,High,2024-11,118,965.2,21,89,21.758,"Labcorp Genetics (formerly Invitae), Labcorp",0.275,0,1,1,0,0
+TP53,High,2024-12,119,958.0,21,66,21.921,Ambry Genetics,0.313,0,1,1,0,0
+TP53,High,2025-01,120,960.3,45,110,46.859,"ClinGen TP53 Variant Curation Expert Panel, ClinGen",0.289,0,1,1,0,0
+TP53,High,2025-02,121,962.7,28,101,29.086,"Labcorp Genetics (formerly Invitae), Labcorp",0.274,0,1,1,0,0
+TP53,High,2025-03,122,965.0,30,159,31.088,"Center for Genomic Medicine, Rigshospitalet, Copenhagen University Hospital",0.589,0,1,1,0,0
+TP53,High,2025-04,123,967.3,34,443,35.148,"Myriad Genetics, Inc.",0.841,1,1,1,0,0
+TP53,High,2025-05,124,969.7,19,88,19.594,"Labcorp Genetics (formerly Invitae), Labcorp",0.295,0,1,1,0,0
+TP53,High,2025-06,125,972.0,24,92,24.691,"Labcorp Genetics (formerly Invitae), Labcorp",0.326,0,1,1,0,0
+TP53,High,2025-07,126,969.0,25,104,25.8,Ambry Genetics,0.308,0,1,1,0,0
+TP53,High,2025-08,127,966.0,17,77,17.598,"Labcorp Genetics (formerly Invitae), Labcorp",0.385,0,1,1,0,0
+TP53,High,2025-09,128,963.0,21,74,21.807,"Labcorp Genetics (formerly Invitae), Labcorp",0.338,0,1,1,0,0
+TP53,High,2025-10,129,960.0,18,81,18.75,"Labcorp Genetics (formerly Invitae), Labcorp",0.452,0,1,1,0,0
+TP53,High,2025-11,130,957.0,26,95,27.168,"Labcorp Genetics (formerly Invitae), Labcorp",0.557,0,1,1,0,0
+TP53,High,2025-12,131,954.0,42,138,44.025,"Labcorp Genetics (formerly Invitae), Labcorp",0.534,1,1,1,0,0
+TP53,High,2026-01,132,957.0,38,140,39.707,"Labcorp Genetics (formerly Invitae), Labcorp",0.771,1,1,1,0,0
+TP53,High,2026-02,133,960.0,15,62,15.625,"Labcorp Genetics (formerly Invitae), Labcorp",0.419,0,1,1,0,0
+TP53,High,2026-03,134,963.0,13,36,13.499,Ambry Genetics,0.639,0,1,1,0,0
+TP53,High,2026-04,135,966.0,24,51,24.845,Ambry Genetics,0.451,0,1,1,0,0
+TP53,High,2026-05,136,969.0,7,40,7.224,Ambry Genetics,0.45,0,1,1,0,0
+TP53,High,2026-06,137,972.0,7,25,7.202,Ambry Genetics,0.48,0,1,1,0,0
+TP53,High,2026-07,138,970.8,9,21,9.27,Ambry Genetics,0.619,0,1,1,0,0
+TP53,High,2026-08,139,969.7,10,31,10.313,Ambry Genetics,0.4,0,1,1,0,0
+TP53,High,2026-09,140,968.5,5,20,5.163,CeGaT Center for Human Genetics Tuebingen,0.476,0,1,1,0,0
+TP53,High,2026-10,141,967.3,1,6,1.034,"St. Jude Molecular Pathology, St. Jude Children's Research Hospital",0.333,0,1,1,0,0
+TP53,High,2026-11,142,966.2,0,0,0.0,,0.0,0,1,1,0,0
+TP53,High,2026-12,143,965.0,0,0,0.0,,0.0,0,1,1,0,0
+CDH1,High,2015-02,1,123.0,0,8,0.0,Ambry Genetics,0.875,0,0,0,0,0
+CDH1,High,2015-03,2,142.2,3,44,21.09,GeneDx,0.745,0,0,0,0,0
+CDH1,High,2015-04,3,161.5,1,31,6.192,"Color Diagnostics, LLC DBA Color Health",0.419,0,0,0,0,0
+CDH1,High,2015-05,4,180.8,0,6,0.0,GeneDx,0.5,0,0,0,0,0
+CDH1,High,2015-06,5,200.0,1,15,5.0,Ambry Genetics,0.533,0,0,0,0,0
+CDH1,High,2015-07,6,202.0,1,18,4.95,Ambry Genetics,0.556,0,0,0,0,0
+CDH1,High,2015-08,7,204.0,1,16,4.902,"Color Diagnostics, LLC DBA Color Health",0.353,0,0,0,0,0
+CDH1,High,2015-09,8,206.0,0,17,0.0,Ambry Genetics,0.529,0,0,0,0,0
+CDH1,High,2015-10,9,208.0,0,17,0.0,Ambry Genetics,0.471,0,0,0,0,0
+CDH1,High,2015-11,10,210.0,1,24,4.762,"Color Diagnostics, LLC DBA Color Health",0.292,0,0,0,0,0
+CDH1,High,2015-12,11,212.0,4,33,18.868,"University of Washington Department of Laboratory Medicine, University of Washington",0.212,0,0,0,0,0
+CDH1,High,2016-01,12,235.0,0,14,0.0,Ambry Genetics,0.357,0,0,0,0,0
+CDH1,High,2016-02,13,258.0,1,16,3.876,"Color Diagnostics, LLC DBA Color Health",0.375,0,0,0,0,0
+CDH1,High,2016-03,14,281.0,1,22,3.559,"Color Diagnostics, LLC DBA Color Health",0.273,0,0,0,0,0
+CDH1,High,2016-04,15,304.0,0,18,0.0,"Color Diagnostics, LLC DBA Color Health",0.444,0,0,0,0,0
+CDH1,High,2016-05,16,327.0,3,25,9.174,"Color Diagnostics, LLC DBA Color Health",0.385,0,0,0,0,0
+CDH1,High,2016-06,17,350.0,0,16,0.0,Ambry Genetics,0.438,0,0,0,0,0
+CDH1,High,2016-07,18,352.8,4,25,11.337,Ambry Genetics,0.28,0,0,0,0,0
+CDH1,High,2016-08,19,355.7,0,27,0.0,Ambry Genetics,0.444,0,0,0,0,0
+CDH1,High,2016-09,20,358.5,1,17,2.789,Counsyl,0.294,0,0,0,0,0
+CDH1,High,2016-10,21,361.3,0,34,0.0,"Color Diagnostics, LLC DBA Color Health",0.294,0,0,0,0,0
+CDH1,High,2016-11,22,364.2,1,21,2.746,GeneDx,0.381,0,0,0,0,0
+CDH1,High,2016-12,23,367.0,0,18,0.0,"Color Diagnostics, LLC DBA Color Health",0.278,0,0,0,0,0
+CDH1,High,2017-01,24,386.8,1,23,2.585,"Color Diagnostics, LLC DBA Color Health",0.391,0,0,0,0,0
+CDH1,High,2017-02,25,406.7,2,24,4.918,"Color Diagnostics, LLC DBA Color Health",0.28,0,0,0,0,0
+CDH1,High,2017-03,26,426.5,2,35,4.689,"Color Diagnostics, LLC DBA Color Health",0.514,0,0,0,0,0
+CDH1,High,2017-04,27,446.3,5,37,11.202,"Illumina Laboratory Services, Illumina",0.342,0,0,0,0,0
+CDH1,High,2017-05,28,466.2,1,27,2.145,GeneDx,0.333,0,0,0,0,0
+CDH1,High,2017-06,29,486.0,1,36,2.058,"Color Diagnostics, LLC DBA Color Health",0.405,0,0,0,0,0
+CDH1,High,2017-07,30,487.0,1,23,2.053,GeneDx,0.458,0,0,0,0,0
+CDH1,High,2017-08,31,488.0,2,28,4.098,GeneDx,0.345,0,0,0,0,0
+CDH1,High,2017-09,32,489.0,1,25,2.045,"Color Diagnostics, LLC DBA Color Health",0.4,0,0,0,0,0
+CDH1,High,2017-10,33,490.0,3,48,6.122,GeneDx,0.271,0,0,0,0,0
+CDH1,High,2017-11,34,491.0,1,34,2.037,"Color Diagnostics, LLC DBA Color Health",0.324,0,0,0,1,0
+CDH1,High,2017-12,35,492.0,1,30,2.033,"Color Diagnostics, LLC DBA Color Health",0.367,0,0,0,1,0
+CDH1,High,2018-01,36,538.0,8,67,14.87,"Illumina Laboratory Services, Illumina",0.609,0,0,0,1,0
+CDH1,High,2018-02,37,584.0,1,26,1.712,Ambry Genetics,0.269,0,0,0,1,0
+CDH1,High,2018-03,38,630.0,3,35,4.762,"Color Diagnostics, LLC DBA Color Health",0.314,0,0,0,1,0
+CDH1,High,2018-04,39,676.0,0,19,0.0,GeneDx,0.263,0,0,0,1,0
+CDH1,High,2018-05,40,722.0,3,35,4.155,"Color Diagnostics, LLC DBA Color Health",0.257,0,0,0,1,0
+CDH1,High,2018-06,41,768.0,2,47,2.604,GeneDx,0.66,0,0,0,1,0
+CDH1,High,2018-07,42,779.3,1,15,1.283,Mendelics,0.467,0,0,0,1,0
+CDH1,High,2018-08,43,790.7,4,20,5.059,Ambry Genetics,0.35,0,0,0,1,0
+CDH1,High,2018-09,44,802.0,3,11,3.741,Ambry Genetics,0.455,0,0,0,1,0
+CDH1,High,2018-10,45,813.3,1,18,1.23,Ambry Genetics,0.333,0,0,0,1,0
+CDH1,High,2018-11,46,824.7,3,28,3.638,"Color Diagnostics, LLC DBA Color Health",0.357,0,1,0,0,0
+CDH1,High,2018-12,47,836.0,2,25,2.392,"Color Diagnostics, LLC DBA Color Health",0.48,0,1,0,0,0
+CDH1,High,2019-01,48,844.8,4,26,4.735,Ambry Genetics,0.462,0,1,0,0,0
+CDH1,High,2019-02,49,853.7,6,30,7.029,Ambry Genetics,0.267,0,1,0,0,0
+CDH1,High,2019-03,50,862.5,2,29,2.319,"Color Diagnostics, LLC DBA Color Health",0.233,0,1,0,0,0
+CDH1,High,2019-04,51,871.3,0,19,0.0,"Color Diagnostics, LLC DBA Color Health",0.263,0,1,0,0,0
+CDH1,High,2019-05,52,880.2,5,53,5.681,Mendelics,0.357,0,1,0,0,0
+CDH1,High,2019-06,53,889.0,3,23,3.375,Ambry Genetics,0.391,0,1,0,0,0
+CDH1,High,2019-07,54,901.5,0,21,0.0,"Color Diagnostics, LLC DBA Color Health",0.238,0,1,0,0,0
+CDH1,High,2019-08,55,914.0,5,50,5.47,"Women's Health and Genetics/Laboratory Corporation of America, LabCorp",0.46,0,1,0,0,0
+CDH1,High,2019-09,56,926.5,2,30,2.159,GeneDx,0.3,0,1,0,0,0
+CDH1,High,2019-10,57,939.0,4,31,4.26,GeneDx,0.226,0,1,0,0,0
+CDH1,High,2019-11,58,951.5,3,24,3.153,Ambry Genetics,0.24,0,1,0,0,0
+CDH1,High,2019-12,59,964.0,6,31,6.224,Ambry Genetics,0.258,0,1,0,0,0
+CDH1,High,2020-01,60,991.0,3,41,3.027,Ambry Genetics,0.31,0,1,0,0,0
+CDH1,High,2020-02,61,1018.0,6,25,5.894,"Color Diagnostics, LLC DBA Color Health",0.28,0,1,0,0,0
+CDH1,High,2020-03,62,1045.0,3,33,2.871,Ambry Genetics,0.303,0,1,0,0,0
+CDH1,High,2020-04,63,1072.0,2,18,1.866,"Labcorp Genetics (formerly Invitae), Labcorp",0.222,0,1,0,0,0
+CDH1,High,2020-05,64,1099.0,2,27,1.82,"Color Diagnostics, LLC DBA Color Health",0.333,0,1,0,0,0
+CDH1,High,2020-06,65,1126.0,4,18,3.552,Ambry Genetics,0.278,0,1,0,0,0
+CDH1,High,2020-07,66,1155.2,3,21,2.597,Ambry Genetics,0.333,0,1,0,0,0
+CDH1,High,2020-08,67,1184.3,5,26,4.222,Ambry Genetics,0.308,0,1,0,0,0
+CDH1,High,2020-09,68,1213.5,10,31,8.241,Ambry Genetics,0.323,0,1,0,0,0
+CDH1,High,2020-10,69,1242.7,9,32,7.242,"Sema4, Sema4",0.303,0,1,0,0,0
+CDH1,High,2020-11,70,1271.8,7,40,5.504,Ambry Genetics,0.233,0,1,0,0,0
+CDH1,High,2020-12,71,1301.0,6,31,4.612,"Labcorp Genetics (formerly Invitae), Labcorp",0.312,0,1,0,0,0
+CDH1,High,2021-01,72,1318.7,3,25,2.275,Ambry Genetics,0.32,0,1,0,0,0
+CDH1,High,2021-02,73,1336.3,11,41,8.231,Ambry Genetics,0.366,0,1,0,0,0
+CDH1,High,2021-03,74,1354.0,11,47,8.124,"Labcorp Genetics (formerly Invitae), Labcorp",0.277,0,1,0,0,0
+CDH1,High,2021-04,75,1371.7,9,38,6.561,Ambry Genetics,0.256,0,1,0,0,0
+CDH1,High,2021-05,76,1389.3,4,35,2.879,"Sema4, Sema4",0.229,0,1,0,0,0
+CDH1,High,2021-06,77,1407.0,7,40,4.975,Ambry Genetics,0.286,0,1,0,0,0
+CDH1,High,2021-07,78,1410.3,8,38,5.672,Genome-Nilou Lab,0.25,0,1,0,0,0
+CDH1,High,2021-08,79,1413.7,4,33,2.83,"Labcorp Genetics (formerly Invitae), Labcorp",0.394,0,1,0,0,0
+CDH1,High,2021-09,80,1417.0,3,26,2.117,"Labcorp Genetics (formerly Invitae), Labcorp",0.296,0,1,0,0,0
+CDH1,High,2021-10,81,1420.3,2,72,1.408,Ambry Genetics,0.658,0,1,0,0,0
+CDH1,High,2021-11,82,1423.7,21,61,14.751,Ambry Genetics,0.355,0,1,0,0,0
+CDH1,High,2021-12,83,1427.0,8,39,5.606,"Labcorp Genetics (formerly Invitae), Labcorp",0.275,0,1,0,0,0
+CDH1,High,2022-01,84,1455.8,12,43,8.243,"Labcorp Genetics (formerly Invitae), Labcorp",0.318,0,1,0,0,0
+CDH1,High,2022-02,85,1484.7,5,31,3.368,"Labcorp Genetics (formerly Invitae), Labcorp",0.387,0,1,0,0,0
+CDH1,High,2022-03,86,1513.5,8,50,5.286,"Labcorp Genetics (formerly Invitae), Labcorp",0.34,0,1,0,0,0
+CDH1,High,2022-04,87,1542.3,7,35,4.539,"Labcorp Genetics (formerly Invitae), Labcorp",0.429,0,1,0,0,0
+CDH1,High,2022-05,88,1571.2,6,34,3.819,"Labcorp Genetics (formerly Invitae), Labcorp",0.229,0,1,0,0,0
+CDH1,High,2022-06,89,1600.0,5,37,3.125,"Labcorp Genetics (formerly Invitae), Labcorp",0.459,0,1,0,0,0
+CDH1,High,2022-07,90,1626.5,3,34,1.844,"Labcorp Genetics (formerly Invitae), Labcorp",0.324,0,1,0,0,0
+CDH1,High,2022-08,91,1653.0,32,201,19.359,"European Reference Network on Genetic Tumour Risk Syndromes (ERN-GENTURIS), i3s - Instituto de Investigação e Inovação em Saúde, University of Porto",0.77,0,1,0,0,0
+CDH1,High,2022-09,92,1679.5,5,30,2.977,"Labcorp Genetics (formerly Invitae), Labcorp",0.433,0,1,0,0,0
+CDH1,High,2022-10,93,1706.0,9,43,5.275,"Labcorp Genetics (formerly Invitae), Labcorp",0.465,0,1,0,0,0
+CDH1,High,2022-11,94,1732.5,6,40,3.463,"Labcorp Genetics (formerly Invitae), Labcorp",0.375,0,1,0,0,0
+CDH1,High,2022-12,95,1759.0,2,43,1.137,"Labcorp Genetics (formerly Invitae), Labcorp",0.419,0,1,0,0,0
+CDH1,High,2023-01,96,1775.3,2,40,1.127,Ambry Genetics,0.225,0,1,0,0,0
+CDH1,High,2023-02,97,1791.7,2,36,1.116,"Labcorp Genetics (formerly Invitae), Labcorp",0.361,0,1,0,0,0
+CDH1,High,2023-03,98,1808.0,15,84,8.296,"Myriad Genetics, Inc.",0.512,0,1,0,0,0
+CDH1,High,2023-04,99,1824.3,4,37,2.193,"Labcorp Genetics (formerly Invitae), Labcorp",0.405,0,1,0,0,0
+CDH1,High,2023-05,100,1840.7,5,50,2.716,"Labcorp Genetics (formerly Invitae), Labcorp",0.3,0,1,0,0,0
+CDH1,High,2023-06,101,1857.0,14,286,7.539,"Myriad Genetics, Inc.",0.856,0,1,0,0,0
+CDH1,High,2023-07,102,1874.2,6,70,3.201,"KCCC/NGS Laboratory, Kuwait Cancer Control Center",0.465,0,1,0,0,0
+CDH1,High,2023-08,103,1891.3,71,298,37.54,Clingen Gastric Cancer Variant Curation Expert Panel,0.825,1,1,0,0,0
+CDH1,High,2023-09,104,1908.5,10,36,5.24,"Labcorp Genetics (formerly Invitae), Labcorp",0.306,0,1,0,0,0
+CDH1,High,2023-10,105,1925.7,4,31,2.077,"Labcorp Genetics (formerly Invitae), Labcorp",0.387,0,1,0,0,0
+CDH1,High,2023-11,106,1942.8,18,57,9.265,"Labcorp Genetics (formerly Invitae), Labcorp",0.421,0,1,0,0,0
+CDH1,High,2023-12,107,1960.0,14,51,7.143,"Labcorp Genetics (formerly Invitae), Labcorp",0.327,0,1,0,0,0
+CDH1,High,2024-01,108,1983.3,26,58,13.109,Ambry Genetics,0.345,0,1,0,0,0
+CDH1,High,2024-02,109,2006.7,22,56,10.963,"Labcorp Genetics (formerly Invitae), Labcorp",0.456,0,1,0,0,0
+CDH1,High,2024-03,110,2030.0,20,67,9.852,Ambry Genetics,0.329,0,1,0,0,0
+CDH1,High,2024-04,111,2053.3,14,70,6.818,"Labcorp Genetics (formerly Invitae), Labcorp",0.5,0,1,0,0,0
+CDH1,High,2024-05,112,2076.7,16,63,7.705,"Labcorp Genetics (formerly Invitae), Labcorp",0.397,0,1,0,0,0
+CDH1,High,2024-06,113,2100.0,12,56,5.714,"Labcorp Genetics (formerly Invitae), Labcorp",0.456,0,1,0,0,0
+CDH1,High,2024-07,114,2099.8,19,67,9.048,"Labcorp Genetics (formerly Invitae), Labcorp",0.373,0,1,0,0,0
+CDH1,High,2024-08,115,2099.7,22,66,10.478,"Labcorp Genetics (formerly Invitae), Labcorp",0.318,0,1,0,0,0
+CDH1,High,2024-09,116,2099.5,80,961,38.104,"Myriad Genetics, Inc.",0.929,1,1,0,0,0
+CDH1,High,2024-10,117,2099.3,11,58,5.24,Ambry Genetics,0.276,0,1,0,0,0
+CDH1,High,2024-11,118,2099.2,20,89,9.528,"Labcorp Genetics (formerly Invitae), Labcorp",0.367,0,1,0,0,0
+CDH1,High,2024-12,119,2099.0,16,40,7.623,Ambry Genetics,0.39,0,1,0,0,0
+CDH1,High,2025-01,120,2111.2,19,66,9.0,Ambry Genetics,0.362,0,1,0,0,0
+CDH1,High,2025-02,121,2123.3,26,93,12.245,"KCCC/NGS Laboratory, Kuwait Cancer Control Center",0.301,0,1,0,0,0
+CDH1,High,2025-03,122,2135.5,43,197,20.136,"Center for Genomic Medicine, Rigshospitalet, Copenhagen University Hospital",0.696,1,1,0,0,0
+CDH1,High,2025-04,123,2147.7,17,72,7.916,"Labcorp Genetics (formerly Invitae), Labcorp",0.405,0,1,0,0,0
+CDH1,High,2025-05,124,2159.8,18,75,8.334,"Labcorp Genetics (formerly Invitae), Labcorp",0.355,0,1,0,0,0
+CDH1,High,2025-06,125,2172.0,15,59,6.906,"Labcorp Genetics (formerly Invitae), Labcorp",0.508,0,1,0,0,0
+CDH1,High,2025-07,126,2172.2,17,102,7.826,"Labcorp Genetics (formerly Invitae), Labcorp",0.505,0,1,0,0,0
+CDH1,High,2025-08,127,2172.3,13,55,5.984,"Labcorp Genetics (formerly Invitae), Labcorp",0.509,0,1,0,0,0
+CDH1,High,2025-09,128,2172.5,19,83,8.746,"Labcorp Genetics (formerly Invitae), Labcorp",0.59,0,1,0,0,0
+CDH1,High,2025-10,129,2172.7,21,84,9.666,"Labcorp Genetics (formerly Invitae), Labcorp",0.619,0,1,0,0,0
+CDH1,High,2025-11,130,2172.8,19,87,8.744,"Labcorp Genetics (formerly Invitae), Labcorp",0.636,0,1,0,0,0
+CDH1,High,2025-12,131,2173.0,40,148,18.408,"Labcorp Genetics (formerly Invitae), Labcorp",0.638,1,1,0,0,0
+CDH1,High,2026-01,132,2185.5,58,194,26.539,"Labcorp Genetics (formerly Invitae), Labcorp",0.897,1,1,0,0,0
+CDH1,High,2026-02,133,2198.0,22,82,10.009,"Labcorp Genetics (formerly Invitae), Labcorp",0.771,0,1,0,0,0
+CDH1,High,2026-03,134,2210.5,9,21,4.071,Ambry Genetics,0.667,0,1,0,0,0
+CDH1,High,2026-04,135,2223.0,11,28,4.948,Ambry Genetics,0.607,0,1,0,0,0
+CDH1,High,2026-05,136,2235.5,86,105,38.47,Ambry Genetics,0.924,1,1,0,0,0
+CDH1,High,2026-06,137,2248.0,144,161,64.057,Ambry Genetics,0.95,1,1,0,0,0
+CDH1,High,2026-07,138,2220.0,77,100,34.685,Ambry Genetics,0.89,1,1,0,0,0
+CDH1,High,2026-08,139,2192.0,15,31,6.843,Ambry Genetics,0.71,0,1,0,0,0
+CDH1,High,2026-09,140,2164.0,5,17,2.311,CeGaT Center for Human Genetics Tuebingen,0.588,0,1,0,0,0
+CDH1,High,2026-10,141,2136.0,0,3,0.0,"Genetics Laboratory, Great Ormond Street Hospital NHS Foundation Trust, North Thames Genomic Laboratory Hub",0.333,0,1,0,0,0
+CDH1,High,2026-11,142,2108.0,0,1,0.0,"Clinical Genetics Laboratory, Skane University Hospital Lund",1.0,0,1,0,0,0
+CDH1,High,2026-12,143,2080.0,0,0,0.0,,0.0,0,1,0,0,0
+CHEK2,Moderate,2015-02,1,112.0,1,7,8.929,"Color Diagnostics, LLC DBA Color Health",0.429,0,0,0,0,0
+CHEK2,Moderate,2015-03,2,131.5,0,21,0.0,GeneDx,0.636,0,0,0,0,0
+CHEK2,Moderate,2015-04,3,151.0,1,15,6.623,"Color Diagnostics, LLC DBA Color Health",0.6,0,0,0,0,0
+CHEK2,Moderate,2015-05,4,170.5,0,4,0.0,"Color Diagnostics, LLC DBA Color Health",0.25,0,0,0,0,0
+CHEK2,Moderate,2015-06,5,190.0,0,11,0.0,Ambry Genetics,0.818,0,0,0,0,0
+CHEK2,Moderate,2015-07,6,191.5,1,8,5.222,Ambry Genetics,0.5,0,0,0,0,0
+CHEK2,Moderate,2015-08,7,193.0,1,11,5.181,"Color Diagnostics, LLC DBA Color Health",0.5,0,0,0,0,0
+CHEK2,Moderate,2015-09,8,194.5,0,7,0.0,Ambry Genetics,0.429,0,0,0,0,0
+CHEK2,Moderate,2015-10,9,196.0,0,16,0.0,Ambry Genetics,0.375,0,0,0,0,0
+CHEK2,Moderate,2015-11,10,197.5,2,18,10.127,"University of Washington Department of Laboratory Medicine, University of Washington",0.389,0,0,0,0,0
+CHEK2,Moderate,2015-12,11,199.0,3,38,15.075,"University of Washington Department of Laboratory Medicine, University of Washington",0.526,0,0,0,0,0
+CHEK2,Moderate,2016-01,12,219.5,0,8,0.0,GeneDx,0.5,0,0,0,0,0
+CHEK2,Moderate,2016-02,13,240.0,1,11,4.167,GeneDx,0.455,0,0,0,0,0
+CHEK2,Moderate,2016-03,14,260.5,3,17,11.516,Ambry Genetics,0.294,0,0,0,0,0
+CHEK2,Moderate,2016-04,15,281.0,0,17,0.0,Ambry Genetics,0.412,0,0,0,0,0
+CHEK2,Moderate,2016-05,16,301.5,1,16,3.317,GeneDx,0.375,0,0,0,0,0
+CHEK2,Moderate,2016-06,17,322.0,2,22,6.211,"Color Diagnostics, LLC DBA Color Health",0.364,0,0,0,0,0
+CHEK2,Moderate,2016-07,18,325.7,1,16,3.071,GeneDx,0.375,0,0,0,0,0
+CHEK2,Moderate,2016-08,19,329.3,1,20,3.036,GeneDx,0.3,0,0,0,0,0
+CHEK2,Moderate,2016-09,20,333.0,0,17,0.0,Counsyl,0.294,0,0,0,0,0
+CHEK2,Moderate,2016-10,21,336.7,3,15,8.911,"Color Diagnostics, LLC DBA Color Health",0.533,0,0,0,0,0
+CHEK2,Moderate,2016-11,22,340.3,0,19,0.0,GeneDx,0.579,0,0,0,0,0
+CHEK2,Moderate,2016-12,23,344.0,0,18,0.0,"Color Diagnostics, LLC DBA Color Health",0.333,0,0,0,0,0
+CHEK2,Moderate,2017-01,24,362.5,0,19,0.0,Counsyl,0.2,0,0,0,0,0
+CHEK2,Moderate,2017-02,25,381.0,0,19,0.0,GeneDx,0.316,0,0,0,0,0
+CHEK2,Moderate,2017-03,26,399.5,0,27,0.0,"Color Diagnostics, LLC DBA Color Health",0.519,0,0,0,0,0
+CHEK2,Moderate,2017-04,27,418.0,0,21,0.0,"Illumina Laboratory Services, Illumina",0.238,0,0,0,0,0
+CHEK2,Moderate,2017-05,28,436.5,0,21,0.0,"Color Diagnostics, LLC DBA Color Health",0.261,0,0,0,0,0
+CHEK2,Moderate,2017-06,29,455.0,1,34,2.198,GeneDx,0.294,0,0,0,0,0
+CHEK2,Moderate,2017-07,30,455.8,1,24,2.194,GeneDx,0.333,0,0,0,0,0
+CHEK2,Moderate,2017-08,31,456.7,0,23,0.0,GeneDx,0.391,0,0,0,0,0
+CHEK2,Moderate,2017-09,32,457.5,1,24,2.186,GeneDx,0.333,0,0,0,0,0
+CHEK2,Moderate,2017-10,33,458.3,0,21,0.0,GeneDx,0.429,0,0,0,0,0
+CHEK2,Moderate,2017-11,34,459.2,1,24,2.178,"Color Diagnostics, LLC DBA Color Health",0.208,0,0,0,0,0
+CHEK2,Moderate,2017-12,35,460.0,1,15,2.174,GeneDx,0.333,0,0,0,0,0
+CHEK2,Moderate,2018-01,36,506.5,0,25,0.0,"Academic Department of Medical Genetics, University of Cambridge",0.185,0,0,0,0,0
+CHEK2,Moderate,2018-02,37,553.0,0,13,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.462,0,0,0,0,0
+CHEK2,Moderate,2018-03,38,599.5,1,22,1.668,"Color Diagnostics, LLC DBA Color Health",0.318,0,0,0,0,0
+CHEK2,Moderate,2018-04,39,646.0,0,14,0.0,"Color Diagnostics, LLC DBA Color Health",0.214,0,0,0,0,0
+CHEK2,Moderate,2018-05,40,692.5,1,17,1.444,GeneDx,0.294,0,0,0,0,0
+CHEK2,Moderate,2018-06,41,739.0,0,48,0.0,GeneDx,0.708,0,0,0,0,0
+CHEK2,Moderate,2018-07,42,753.0,1,32,1.328,Mendelics,0.394,0,0,0,0,0
+CHEK2,Moderate,2018-08,43,767.0,1,16,1.304,"Labcorp Genetics (formerly Invitae), Labcorp",0.312,0,0,0,0,0
+CHEK2,Moderate,2018-09,44,781.0,0,12,0.0,"Color Diagnostics, LLC DBA Color Health",0.25,0,0,0,0,0
+CHEK2,Moderate,2018-10,45,795.0,1,24,1.258,"Color Diagnostics, LLC DBA Color Health",0.25,0,0,0,0,0
+CHEK2,Moderate,2018-11,46,809.0,4,28,4.944,Ambry Genetics,0.429,0,0,0,0,0
+CHEK2,Moderate,2018-12,47,823.0,0,19,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.368,0,0,0,0,0
+CHEK2,Moderate,2019-01,48,827.3,0,19,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.368,0,0,0,0,0
+CHEK2,Moderate,2019-02,49,831.7,0,10,0.0,"Color Diagnostics, LLC DBA Color Health",0.3,0,0,0,0,0
+CHEK2,Moderate,2019-03,50,836.0,2,22,2.392,Ambry Genetics,0.318,0,0,0,0,0
+CHEK2,Moderate,2019-04,51,840.3,1,22,1.19,"Labcorp Genetics (formerly Invitae), Labcorp",0.227,0,0,0,0,0
+CHEK2,Moderate,2019-05,52,844.7,4,52,4.736,Mendelics,0.444,0,0,0,0,0
+CHEK2,Moderate,2019-06,53,849.0,3,22,3.534,CZECANCA consortium,0.333,0,0,0,0,0
+CHEK2,Moderate,2019-07,54,863.3,3,23,3.475,"Color Diagnostics, LLC DBA Color Health",0.261,0,0,0,0,0
+CHEK2,Moderate,2019-08,55,877.7,3,32,3.418,GeneDx,0.375,0,0,0,0,0
+CHEK2,Moderate,2019-09,56,892.0,6,25,6.726,"King Laboratory, University of Washington",0.231,0,0,0,0,0
+CHEK2,Moderate,2019-10,57,906.3,1,20,1.103,GeneDx,0.2,0,0,0,0,0
+CHEK2,Moderate,2019-11,58,920.7,0,28,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.464,0,0,0,0,0
+CHEK2,Moderate,2019-12,59,935.0,1,22,1.07,"Labcorp Genetics (formerly Invitae), Labcorp",0.364,0,0,0,0,0
+CHEK2,Moderate,2020-01,60,962.3,1,40,1.039,"Color Diagnostics, LLC DBA Color Health",0.293,0,0,0,0,0
+CHEK2,Moderate,2020-02,61,989.7,1,17,1.01,"Labcorp Genetics (formerly Invitae), Labcorp",0.412,0,0,0,0,0
+CHEK2,Moderate,2020-03,62,1017.0,1,22,0.983,"Labcorp Genetics (formerly Invitae), Labcorp",0.318,0,0,0,0,0
+CHEK2,Moderate,2020-04,63,1044.3,4,17,3.83,"Department of Molecular Diagnostics, Institute of Oncology Ljubljana",0.368,0,0,0,0,0
+CHEK2,Moderate,2020-05,64,1071.7,3,13,2.799,"Labcorp Genetics (formerly Invitae), Labcorp",0.231,0,0,0,0,0
+CHEK2,Moderate,2020-06,65,1099.0,2,24,1.82,"Labcorp Genetics (formerly Invitae), Labcorp",0.417,0,0,0,0,0
+CHEK2,Moderate,2020-07,66,1119.5,3,18,2.68,Ambry Genetics,0.389,0,0,0,0,0
+CHEK2,Moderate,2020-08,67,1140.0,1,14,0.877,Ambry Genetics,0.286,0,0,0,0,0
+CHEK2,Moderate,2020-09,68,1160.5,1,34,0.862,"Color Diagnostics, LLC DBA Color Health",0.471,0,0,0,0,0
+CHEK2,Moderate,2020-10,69,1181.0,5,40,4.234,"Labcorp Genetics (formerly Invitae), Labcorp",0.333,0,0,0,0,0
+CHEK2,Moderate,2020-11,70,1201.5,1,20,0.832,"Color Diagnostics, LLC DBA Color Health",0.3,0,0,0,0,0
+CHEK2,Moderate,2020-12,71,1222.0,2,21,1.637,Ambry Genetics,0.238,0,0,0,0,0
+CHEK2,Moderate,2021-01,72,1238.8,2,23,1.614,"Labcorp Genetics (formerly Invitae), Labcorp",0.391,0,0,0,0,0
+CHEK2,Moderate,2021-02,73,1255.7,1,20,0.796,"Labcorp Genetics (formerly Invitae), Labcorp",0.381,0,0,0,0,0
+CHEK2,Moderate,2021-03,74,1272.5,1,29,0.786,"Labcorp Genetics (formerly Invitae), Labcorp",0.241,0,0,0,0,0
+CHEK2,Moderate,2021-04,75,1289.3,1,30,0.776,"Labcorp Genetics (formerly Invitae), Labcorp",0.29,0,0,0,0,0
+CHEK2,Moderate,2021-05,76,1306.2,4,28,3.062,"Labcorp Genetics (formerly Invitae), Labcorp",0.31,0,0,0,0,0
+CHEK2,Moderate,2021-06,77,1323.0,4,33,3.023,Ambry Genetics,0.324,0,0,0,0,0
+CHEK2,Moderate,2021-07,78,1324.3,6,53,4.531,"Laboratory for Genotyping Development, RIKEN",0.352,0,0,0,0,0
+CHEK2,Moderate,2021-08,79,1325.7,3,34,2.263,"Labcorp Genetics (formerly Invitae), Labcorp",0.257,0,0,0,0,0
+CHEK2,Moderate,2021-09,80,1327.0,4,38,3.014,"Labcorp Genetics (formerly Invitae), Labcorp",0.316,0,0,0,0,0
+CHEK2,Moderate,2021-10,81,1328.3,0,43,0.0,Ambry Genetics,0.467,0,0,0,0,0
+CHEK2,Moderate,2021-11,82,1329.7,3,42,2.256,"Labcorp Genetics (formerly Invitae), Labcorp",0.298,0,0,0,0,0
+CHEK2,Moderate,2021-12,83,1331.0,4,29,3.005,"Labcorp Genetics (formerly Invitae), Labcorp",0.448,0,0,0,0,0
+CHEK2,Moderate,2022-01,84,1361.0,3,32,2.204,"Labcorp Genetics (formerly Invitae), Labcorp",0.375,0,0,0,0,0
+CHEK2,Moderate,2022-02,85,1391.0,2,33,1.438,"Labcorp Genetics (formerly Invitae), Labcorp",0.5,0,0,0,0,0
+CHEK2,Moderate,2022-03,86,1421.0,1,33,0.704,"Labcorp Genetics (formerly Invitae), Labcorp",0.529,0,0,0,0,0
+CHEK2,Moderate,2022-04,87,1451.0,2,47,1.378,"National Health Laboratory Service, Universitas Academic Hospital and University of the Free State",0.333,0,0,0,0,0
+CHEK2,Moderate,2022-05,88,1481.0,4,36,2.701,"Labcorp Genetics (formerly Invitae), Labcorp",0.27,0,0,0,0,0
+CHEK2,Moderate,2022-06,89,1511.0,1,31,0.662,"Labcorp Genetics (formerly Invitae), Labcorp",0.548,0,0,0,0,0
+CHEK2,Moderate,2022-07,90,1536.7,5,38,3.254,"Labcorp Genetics (formerly Invitae), Labcorp",0.447,0,0,0,0,0
+CHEK2,Moderate,2022-08,91,1562.3,4,60,2.56,"Labcorp Genetics (formerly Invitae), Labcorp",0.359,0,0,0,0,0
+CHEK2,Moderate,2022-09,92,1588.0,4,50,2.519,"Labcorp Genetics (formerly Invitae), Labcorp",0.519,0,0,0,0,0
+CHEK2,Moderate,2022-10,93,1613.7,5,42,3.099,"Labcorp Genetics (formerly Invitae), Labcorp",0.571,0,0,0,0,0
+CHEK2,Moderate,2022-11,94,1639.3,5,44,3.05,"Labcorp Genetics (formerly Invitae), Labcorp",0.455,0,0,0,0,0
+CHEK2,Moderate,2022-12,95,1665.0,3,50,1.802,"Labcorp Genetics (formerly Invitae), Labcorp",0.346,0,0,0,0,0
+CHEK2,Moderate,2023-01,96,1682.2,2,43,1.189,Baylor Genetics,0.186,0,0,0,0,0
+CHEK2,Moderate,2023-02,97,1699.3,4,32,2.354,"Labcorp Genetics (formerly Invitae), Labcorp",0.364,0,0,0,0,0
+CHEK2,Moderate,2023-03,98,1716.5,20,106,11.652,"Myriad Genetics, Inc.",0.588,1,0,0,0,0
+CHEK2,Moderate,2023-04,99,1733.7,3,46,1.73,"Labcorp Genetics (formerly Invitae), Labcorp",0.404,0,0,0,0,0
+CHEK2,Moderate,2023-05,100,1750.8,6,42,3.427,"Labcorp Genetics (formerly Invitae), Labcorp",0.19,0,0,0,0,0
+CHEK2,Moderate,2023-06,101,1768.0,19,416,10.747,"Myriad Genetics, Inc.",0.873,1,0,0,0,0
+CHEK2,Moderate,2023-07,102,1771.0,5,49,2.823,"Labcorp Genetics (formerly Invitae), Labcorp",0.347,0,0,0,0,0
+CHEK2,Moderate,2023-08,103,1774.0,4,47,2.255,"Labcorp Genetics (formerly Invitae), Labcorp",0.277,0,0,0,0,0
+CHEK2,Moderate,2023-09,104,1777.0,4,38,2.251,"Labcorp Genetics (formerly Invitae), Labcorp",0.368,0,0,0,0,0
+CHEK2,Moderate,2023-10,105,1780.0,9,62,5.056,"Labcorp Genetics (formerly Invitae), Labcorp",0.323,0,0,0,0,0
+CHEK2,Moderate,2023-11,106,1783.0,5,49,2.804,"Labcorp Genetics (formerly Invitae), Labcorp",0.367,0,0,0,0,0
+CHEK2,Moderate,2023-12,107,1786.0,4,52,2.24,"Labcorp Genetics (formerly Invitae), Labcorp",0.296,0,0,0,0,0
+CHEK2,Moderate,2024-01,108,1811.2,10,63,5.521,"Labcorp Genetics (formerly Invitae), Labcorp",0.406,0,0,0,0,0
+CHEK2,Moderate,2024-02,109,1836.3,24,79,13.07,"Labcorp Genetics (formerly Invitae), Labcorp",0.415,0,0,0,0,0
+CHEK2,Moderate,2024-03,110,1861.5,8,74,4.298,"Labcorp Genetics (formerly Invitae), Labcorp",0.293,0,0,0,0,0
+CHEK2,Moderate,2024-04,111,1886.7,9,69,4.77,"Labcorp Genetics (formerly Invitae), Labcorp",0.507,0,0,0,0,0
+CHEK2,Moderate,2024-05,112,1911.8,9,68,4.708,"Labcorp Genetics (formerly Invitae), Labcorp",0.406,0,0,0,0,0
+CHEK2,Moderate,2024-06,113,1937.0,7,50,3.614,Ambry Genetics,0.392,0,0,0,0,0
+CHEK2,Moderate,2024-07,114,1940.7,9,49,4.638,"Labcorp Genetics (formerly Invitae), Labcorp",0.294,0,0,0,0,0
+CHEK2,Moderate,2024-08,115,1944.3,5,61,2.572,"Labcorp Genetics (formerly Invitae), Labcorp",0.313,0,0,0,0,0
+CHEK2,Moderate,2024-09,116,1948.0,7,56,3.593,"Labcorp Genetics (formerly Invitae), Labcorp",0.411,0,0,0,0,0
+CHEK2,Moderate,2024-10,117,1951.7,45,570,23.057,"Myriad Genetics, Inc.",0.889,1,0,0,0,0
+CHEK2,Moderate,2024-11,118,1955.3,12,68,6.137,Blueprint Genetics,0.311,0,0,0,0,0
+CHEK2,Moderate,2024-12,119,1959.0,9,62,4.594,"Labcorp Genetics (formerly Invitae), Labcorp",0.328,0,0,0,0,0
+CHEK2,Moderate,2025-01,120,1969.5,8,46,4.062,Ambry Genetics,0.362,0,0,0,0,0
+CHEK2,Moderate,2025-02,121,1980.0,14,87,7.071,"Labcorp Genetics (formerly Invitae), Labcorp",0.261,0,0,0,0,0
+CHEK2,Moderate,2025-03,122,1990.5,24,166,12.057,"Center for Genomic Medicine, Rigshospitalet, Copenhagen University Hospital",0.429,0,0,0,0,0
+CHEK2,Moderate,2025-04,123,2001.0,6,75,2.999,"Labcorp Genetics (formerly Invitae), Labcorp",0.468,0,0,0,0,0
+CHEK2,Moderate,2025-05,124,2011.5,10,73,4.971,"Labcorp Genetics (formerly Invitae), Labcorp",0.312,0,0,0,0,0
+CHEK2,Moderate,2025-06,125,2022.0,12,76,5.935,"Labcorp Genetics (formerly Invitae), Labcorp",0.35,0,0,0,0,0
+CHEK2,Moderate,2025-07,126,2024.5,16,87,7.903,"Labcorp Genetics (formerly Invitae), Labcorp",0.352,0,0,0,0,0
+CHEK2,Moderate,2025-08,127,2027.0,12,94,5.92,"Labcorp Genetics (formerly Invitae), Labcorp",0.417,0,0,0,0,0
+CHEK2,Moderate,2025-09,128,2029.5,13,69,6.406,"Labcorp Genetics (formerly Invitae), Labcorp",0.425,0,0,0,0,0
+CHEK2,Moderate,2025-10,129,2032.0,13,80,6.398,"Labcorp Genetics (formerly Invitae), Labcorp",0.464,0,0,0,0,0
+CHEK2,Moderate,2025-11,130,2034.5,20,113,9.83,"Labcorp Genetics (formerly Invitae), Labcorp",0.513,1,0,0,0,0
+CHEK2,Moderate,2025-12,131,2037.0,17,120,8.346,"Labcorp Genetics (formerly Invitae), Labcorp",0.535,1,0,0,0,0
+CHEK2,Moderate,2026-01,132,2048.2,21,113,10.253,"Labcorp Genetics (formerly Invitae), Labcorp",0.814,1,0,0,0,0
+CHEK2,Moderate,2026-02,133,2059.3,11,59,5.342,"Labcorp Genetics (formerly Invitae), Labcorp",0.571,0,0,0,0,0
+CHEK2,Moderate,2026-03,134,2070.5,8,21,3.864,Ambry Genetics,0.409,0,0,0,0,0
+CHEK2,Moderate,2026-04,135,2081.7,4,21,1.922,Ambry Genetics,0.429,0,0,0,0,0
+CHEK2,Moderate,2026-05,136,2092.8,5,23,2.389,Ambry Genetics,0.375,0,0,0,0,0
+CHEK2,Moderate,2026-06,137,2104.0,10,29,4.753,Ambry Genetics,0.31,0,0,0,0,0
+CHEK2,Moderate,2026-07,138,2109.8,7,34,3.318,Ambry Genetics,0.6,0,0,0,0,0
+CHEK2,Moderate,2026-08,139,2115.7,4,27,1.891,Ambry Genetics,0.429,0,0,0,0,0
+CHEK2,Moderate,2026-09,140,2121.5,8,19,3.771,CeGaT Center for Human Genetics Tuebingen,0.35,0,0,0,0,0
+CHEK2,Moderate,2026-10,141,2127.3,1,5,0.47,"St. Jude Molecular Pathology, St. Jude Children's Research Hospital",0.4,0,0,0,0,0
+CHEK2,Moderate,2026-11,142,2133.2,0,0,0.0,,0.0,0,0,0,0,0
+CHEK2,Moderate,2026-12,143,2139.0,0,0,0.0,,0.0,0,0,0,0,0
+ATM,Moderate,2015-02,1,263.0,1,32,3.802,Ambry Genetics,0.469,0,0,0,0,0
+ATM,Moderate,2015-03,2,322.5,6,135,18.605,GeneDx,0.761,0,0,0,0,0
+ATM,Moderate,2015-04,3,382.0,3,71,7.853,"Color Diagnostics, LLC DBA Color Health",0.597,0,0,0,0,0
+ATM,Moderate,2015-05,4,441.5,4,48,9.06,Ambry Genetics,0.469,0,0,0,0,0
+ATM,Moderate,2015-06,5,501.0,3,37,5.988,Ambry Genetics,0.622,0,0,0,0,0
+ATM,Moderate,2015-07,6,508.0,2,44,3.937,"Color Diagnostics, LLC DBA Color Health",0.467,0,0,0,0,0
+ATM,Moderate,2015-08,7,515.0,4,46,7.767,Ambry Genetics,0.478,0,0,0,0,0
+ATM,Moderate,2015-09,8,522.0,1,48,1.916,Ambry Genetics,0.529,0,0,0,0,0
+ATM,Moderate,2015-10,9,529.0,4,60,7.561,Ambry Genetics,0.367,0,0,0,0,0
+ATM,Moderate,2015-11,10,536.0,3,77,5.597,Ambry Genetics,0.321,0,0,0,0,0
+ATM,Moderate,2015-12,11,543.0,3,94,5.525,"University of Washington Department of Laboratory Medicine, University of Washington",0.274,0,0,0,0,0
+ATM,Moderate,2016-01,12,598.0,1,49,1.672,Ambry Genetics,0.367,0,0,0,0,0
+ATM,Moderate,2016-02,13,653.0,0,66,0.0,Ambry Genetics,0.303,0,0,0,0,0
+ATM,Moderate,2016-03,14,708.0,2,70,2.825,Ambry Genetics,0.271,0,0,0,0,0
+ATM,Moderate,2016-04,15,763.0,2,92,2.621,"Color Diagnostics, LLC DBA Color Health",0.344,0,0,0,0,0
+ATM,Moderate,2016-05,16,818.0,3,76,3.667,"Color Diagnostics, LLC DBA Color Health",0.276,0,0,0,0,0
+ATM,Moderate,2016-06,17,873.0,2,56,2.291,Ambry Genetics,0.375,0,0,0,0,0
+ATM,Moderate,2016-07,18,854.3,4,68,4.682,"Color Diagnostics, LLC DBA Color Health",0.338,0,0,0,0,0
+ATM,Moderate,2016-08,19,835.7,2,75,2.393,GeneDx,0.303,0,0,0,0,0
+ATM,Moderate,2016-09,20,817.0,0,83,0.0,GeneDx,0.373,0,0,0,0,0
+ATM,Moderate,2016-10,21,798.3,0,86,0.0,Ambry Genetics,0.23,0,0,0,0,0
+ATM,Moderate,2016-11,22,779.7,3,79,3.848,"Color Diagnostics, LLC DBA Color Health",0.35,0,0,0,0,0
+ATM,Moderate,2016-12,23,761.0,1,80,1.314,"Color Diagnostics, LLC DBA Color Health",0.25,0,0,0,0,0
+ATM,Moderate,2017-01,24,911.3,2,76,2.195,"Color Diagnostics, LLC DBA Color Health",0.408,0,0,0,0,0
+ATM,Moderate,2017-02,25,1061.7,2,81,1.884,"Color Diagnostics, LLC DBA Color Health",0.284,0,0,0,0,0
+ATM,Moderate,2017-03,26,1212.0,0,96,0.0,"Color Diagnostics, LLC DBA Color Health",0.388,0,0,0,0,0
+ATM,Moderate,2017-04,27,1362.3,4,104,2.936,"Illumina Laboratory Services, Illumina",0.26,0,0,0,0,0
+ATM,Moderate,2017-05,28,1512.7,2,112,1.322,"Color Diagnostics, LLC DBA Color Health",0.293,0,0,0,0,0
+ATM,Moderate,2017-06,29,1663.0,4,94,2.405,"Color Diagnostics, LLC DBA Color Health",0.337,0,0,0,0,0
+ATM,Moderate,2017-07,30,1665.0,3,83,1.802,GeneDx,0.274,0,0,0,0,0
+ATM,Moderate,2017-08,31,1667.0,6,108,3.599,"Color Diagnostics, LLC DBA Color Health",0.315,0,0,0,0,0
+ATM,Moderate,2017-09,32,1669.0,4,102,2.397,"Color Diagnostics, LLC DBA Color Health",0.291,0,0,0,0,0
+ATM,Moderate,2017-10,33,1671.0,8,129,4.788,"Color Diagnostics, LLC DBA Color Health",0.385,0,0,0,0,0
+ATM,Moderate,2017-11,34,1673.0,4,97,2.391,"Color Diagnostics, LLC DBA Color Health",0.398,0,0,0,0,0
+ATM,Moderate,2017-12,35,1675.0,2,63,1.194,"Color Diagnostics, LLC DBA Color Health",0.328,0,0,0,0,0
+ATM,Moderate,2018-01,36,1843.8,14,132,7.593,"Illumina Laboratory Services, Illumina",0.225,0,0,0,0,0
+ATM,Moderate,2018-02,37,2012.7,3,77,1.491,"Color Diagnostics, LLC DBA Color Health",0.218,0,0,0,0,0
+ATM,Moderate,2018-03,38,2181.5,5,86,2.292,"Color Diagnostics, LLC DBA Color Health",0.284,0,0,0,0,0
+ATM,Moderate,2018-04,39,2350.3,4,70,1.702,Ambry Genetics,0.254,0,0,0,0,0
+ATM,Moderate,2018-05,40,2519.2,6,78,2.382,"Color Diagnostics, LLC DBA Color Health",0.185,0,0,0,0,0
+ATM,Moderate,2018-06,41,2688.0,5,133,1.86,GeneDx,0.56,0,0,0,0,0
+ATM,Moderate,2018-07,42,2742.2,9,127,3.282,Mendelics,0.282,0,0,0,0,0
+ATM,Moderate,2018-08,43,2796.3,7,85,2.503,Ambry Genetics,0.233,0,0,0,0,0
+ATM,Moderate,2018-09,44,2850.5,6,58,2.105,Ambry Genetics,0.379,0,0,0,0,0
+ATM,Moderate,2018-10,45,2904.7,2,76,0.689,"Color Diagnostics, LLC DBA Color Health",0.244,0,0,0,0,0
+ATM,Moderate,2018-11,46,2958.8,7,80,2.366,"Color Diagnostics, LLC DBA Color Health",0.463,0,0,0,0,0
+ATM,Moderate,2018-12,47,3013.0,5,72,1.659,Ambry Genetics,0.319,0,0,0,0,0
+ATM,Moderate,2019-01,48,3042.0,5,89,1.644,"Color Diagnostics, LLC DBA Color Health",0.333,0,0,0,0,0
+ATM,Moderate,2019-02,49,3071.0,13,84,4.233,Ambry Genetics,0.286,0,0,0,0,0
+ATM,Moderate,2019-03,50,3100.0,7,86,2.258,Ambry Genetics,0.267,0,0,0,0,0
+ATM,Moderate,2019-04,51,3129.0,7,97,2.237,Ambry Genetics,0.263,0,0,0,0,0
+ATM,Moderate,2019-05,52,3158.0,12,211,3.8,Mendelics,0.443,0,0,0,0,0
+ATM,Moderate,2019-06,53,3187.0,7,101,2.196,Ambry Genetics,0.282,0,0,0,0,0
+ATM,Moderate,2019-07,54,3235.0,4,96,1.236,"Color Diagnostics, LLC DBA Color Health",0.25,0,0,0,0,0
+ATM,Moderate,2019-08,55,3283.0,12,170,3.655,GeneDx,0.297,0,0,0,0,0
+ATM,Moderate,2019-09,56,3331.0,11,111,3.302,"Labcorp Genetics (formerly Invitae), Labcorp",0.274,0,0,0,0,0
+ATM,Moderate,2019-10,57,3379.0,9,115,2.664,Ambry Genetics,0.282,0,0,0,0,0
+ATM,Moderate,2019-11,58,3427.0,6,111,1.751,"Labcorp Genetics (formerly Invitae), Labcorp",0.295,0,0,0,0,0
+ATM,Moderate,2019-12,59,3475.0,4,103,1.151,Ambry Genetics,0.288,0,0,0,0,0
+ATM,Moderate,2020-01,60,3599.3,8,195,2.223,"Color Diagnostics, LLC DBA Color Health",0.482,0,0,0,0,0
+ATM,Moderate,2020-02,61,3723.7,8,93,2.148,Ambry Genetics,0.253,0,0,0,0,0
+ATM,Moderate,2020-03,62,3848.0,9,105,2.339,Ambry Genetics,0.321,0,0,0,0,0
+ATM,Moderate,2020-04,63,3972.3,7,93,1.762,"Color Diagnostics, LLC DBA Color Health",0.245,0,0,0,0,0
+ATM,Moderate,2020-05,64,4096.7,7,75,1.709,"Color Diagnostics, LLC DBA Color Health",0.416,0,0,0,0,0
+ATM,Moderate,2020-06,65,4221.0,9,88,2.132,Spanish ATM Cancer Susceptibility Variant Interpretation Working Group,0.319,0,0,0,0,0
+ATM,Moderate,2020-07,66,4307.7,8,90,1.857,Ambry Genetics,0.289,0,0,0,0,0
+ATM,Moderate,2020-08,67,4394.3,8,75,1.821,Ambry Genetics,0.293,0,0,0,0,0
+ATM,Moderate,2020-09,68,4481.0,17,139,3.794,"Natera, Inc.",0.403,0,0,0,0,0
+ATM,Moderate,2020-10,69,4567.7,10,132,2.189,"Labcorp Genetics (formerly Invitae), Labcorp",0.216,0,0,0,0,0
+ATM,Moderate,2020-11,70,4654.3,9,92,1.934,"Labcorp Genetics (formerly Invitae), Labcorp",0.277,0,0,0,0,0
+ATM,Moderate,2020-12,71,4741.0,6,81,1.266,Ambry Genetics,0.272,0,0,0,0,0
+ATM,Moderate,2021-01,72,4811.2,8,107,1.663,"Labcorp Genetics (formerly Invitae), Labcorp",0.227,0,0,0,0,0
+ATM,Moderate,2021-02,73,4881.3,5,96,1.024,Ambry Genetics,0.309,0,0,0,0,0
+ATM,Moderate,2021-03,74,4951.5,15,130,3.029,"Labcorp Genetics (formerly Invitae), Labcorp",0.341,0,0,0,0,0
+ATM,Moderate,2021-04,75,5021.7,12,113,2.39,"Labcorp Genetics (formerly Invitae), Labcorp",0.289,0,0,0,0,0
+ATM,Moderate,2021-05,76,5091.8,19,156,3.731,Ambry Genetics,0.284,0,0,0,0,0
+ATM,Moderate,2021-06,77,5162.0,15,122,2.906,"Labcorp Genetics (formerly Invitae), Labcorp",0.32,0,0,0,0,0
+ATM,Moderate,2021-07,78,5174.3,9,258,1.739,"Laboratory for Genotyping Development, RIKEN",0.31,0,0,0,0,0
+ATM,Moderate,2021-08,79,5186.7,7,142,1.35,"Labcorp Genetics (formerly Invitae), Labcorp",0.392,0,0,0,0,0
+ATM,Moderate,2021-09,80,5199.0,8,137,1.539,"Labcorp Genetics (formerly Invitae), Labcorp",0.236,0,0,0,0,0
+ATM,Moderate,2021-10,81,5211.3,14,329,2.686,Ambry Genetics,0.591,0,0,0,0,0
+ATM,Moderate,2021-11,82,5223.7,5,136,0.957,"Labcorp Genetics (formerly Invitae), Labcorp",0.25,0,0,0,0,0
+ATM,Moderate,2021-12,83,5236.0,9,149,1.719,"Labcorp Genetics (formerly Invitae), Labcorp",0.298,0,0,0,0,0
+ATM,Moderate,2022-01,84,5356.2,24,160,4.481,"Labcorp Genetics (formerly Invitae), Labcorp",0.36,0,0,0,0,0
+ATM,Moderate,2022-02,85,5476.3,6,144,1.096,"Labcorp Genetics (formerly Invitae), Labcorp",0.411,0,0,0,0,0
+ATM,Moderate,2022-03,86,5596.5,11,188,1.966,"Labcorp Genetics (formerly Invitae), Labcorp",0.305,0,0,0,0,0
+ATM,Moderate,2022-04,87,5716.7,25,269,4.373,"National Health Laboratory Service, Universitas Academic Hospital and University of the Free State",0.524,0,0,0,0,0
+ATM,Moderate,2022-05,88,5836.8,7,185,1.199,"Labcorp Genetics (formerly Invitae), Labcorp",0.282,0,0,0,0,0
+ATM,Moderate,2022-06,89,5957.0,17,157,2.854,"Labcorp Genetics (formerly Invitae), Labcorp",0.331,0,0,0,0,0
+ATM,Moderate,2022-07,90,6066.2,6,142,0.989,"Labcorp Genetics (formerly Invitae), Labcorp",0.469,0,0,0,1,0
+ATM,Moderate,2022-08,91,6175.3,15,192,2.429,"Labcorp Genetics (formerly Invitae), Labcorp",0.379,0,0,0,1,0
+ATM,Moderate,2022-09,92,6284.5,8,181,1.273,"Labcorp Genetics (formerly Invitae), Labcorp",0.455,0,0,0,1,0
+ATM,Moderate,2022-10,93,6393.7,13,182,2.033,"Labcorp Genetics (formerly Invitae), Labcorp",0.522,0,0,0,1,0
+ATM,Moderate,2022-11,94,6502.8,8,152,1.23,"Labcorp Genetics (formerly Invitae), Labcorp",0.365,0,0,0,1,0
+ATM,Moderate,2022-12,95,6612.0,12,172,1.815,"Labcorp Genetics (formerly Invitae), Labcorp",0.312,0,0,0,1,0
+ATM,Moderate,2023-01,96,6673.8,16,195,2.397,"Labcorp Genetics (formerly Invitae), Labcorp",0.307,0,0,0,1,0
+ATM,Moderate,2023-02,97,6735.7,13,176,1.93,"Labcorp Genetics (formerly Invitae), Labcorp",0.356,0,0,0,1,0
+ATM,Moderate,2023-03,98,6797.5,17,239,2.501,"Labcorp Genetics (formerly Invitae), Labcorp",0.357,0,0,0,1,0
+ATM,Moderate,2023-04,99,6859.3,17,166,2.478,"Labcorp Genetics (formerly Invitae), Labcorp",0.381,0,0,0,1,0
+ATM,Moderate,2023-05,100,6921.2,13,204,1.878,"Labcorp Genetics (formerly Invitae), Labcorp",0.357,0,0,0,1,0
+ATM,Moderate,2023-06,101,6983.0,13,198,1.862,"Labcorp Genetics (formerly Invitae), Labcorp",0.402,0,0,0,1,0
+ATM,Moderate,2023-07,102,7005.8,16,259,2.284,"Labcorp Genetics (formerly Invitae), Labcorp",0.318,0,1,0,0,0
+ATM,Moderate,2023-08,103,7028.7,17,244,2.419,"Labcorp Genetics (formerly Invitae), Labcorp",0.405,0,1,0,0,0
+ATM,Moderate,2023-09,104,7051.5,15,208,2.127,"Labcorp Genetics (formerly Invitae), Labcorp",0.379,0,1,0,0,0
+ATM,Moderate,2023-10,105,7074.3,21,229,2.968,"Labcorp Genetics (formerly Invitae), Labcorp",0.447,0,1,0,0,0
+ATM,Moderate,2023-11,106,7097.2,33,242,4.65,"Labcorp Genetics (formerly Invitae), Labcorp",0.398,0,1,0,0,0
+ATM,Moderate,2023-12,107,7120.0,29,262,4.073,"Labcorp Genetics (formerly Invitae), Labcorp",0.426,0,1,0,0,0
+ATM,Moderate,2024-01,108,7222.3,60,1309,8.308,"Myriad Genetics, Inc.",0.758,0,1,0,0,0
+ATM,Moderate,2024-02,109,7324.7,72,537,9.83,"Myriad Genetics, Inc.",0.41,0,1,0,0,0
+ATM,Moderate,2024-03,110,7427.0,58,387,7.809,"Labcorp Genetics (formerly Invitae), Labcorp",0.246,0,1,0,0,0
+ATM,Moderate,2024-04,111,7529.3,85,811,11.289,"Myriad Genetics, Inc.",0.606,1,1,0,0,0
+ATM,Moderate,2024-05,112,7631.7,175,1623,22.931,"Myriad Genetics, Inc.",0.827,1,1,0,0,0
+ATM,Moderate,2024-06,113,7734.0,108,1123,13.964,"Myriad Genetics, Inc.",0.778,1,1,0,0,0
+ATM,Moderate,2024-07,114,7736.0,42,254,5.429,"Labcorp Genetics (formerly Invitae), Labcorp",0.375,0,1,0,0,0
+ATM,Moderate,2024-08,115,7738.0,47,279,6.074,"Labcorp Genetics (formerly Invitae), Labcorp",0.358,0,1,0,0,0
+ATM,Moderate,2024-09,116,7740.0,99,326,12.791,Ambry Genetics,0.226,0,1,0,0,0
+ATM,Moderate,2024-10,117,7742.0,71,333,9.171,"Labcorp Genetics (formerly Invitae), Labcorp",0.291,0,1,0,0,0
+ATM,Moderate,2024-11,118,7744.0,71,377,9.168,Ambry Genetics,0.244,0,1,0,0,0
+ATM,Moderate,2024-12,119,7746.0,66,273,8.521,"Labcorp Genetics (formerly Invitae), Labcorp",0.317,0,1,0,0,0
+ATM,Moderate,2025-01,120,7804.8,50,266,6.406,Ambry Genetics,0.356,0,1,0,0,0
+ATM,Moderate,2025-02,121,7863.7,72,341,9.156,"Labcorp Genetics (formerly Invitae), Labcorp",0.273,0,1,0,0,0
+ATM,Moderate,2025-03,122,7922.5,83,673,10.476,"Center for Genomic Medicine, Rigshospitalet, Copenhagen University Hospital",0.555,1,1,0,0,0
+ATM,Moderate,2025-04,123,7981.3,57,353,7.142,"Labcorp Genetics (formerly Invitae), Labcorp",0.381,0,1,0,0,0
+ATM,Moderate,2025-05,124,8040.2,48,334,5.97,"Labcorp Genetics (formerly Invitae), Labcorp",0.39,0,1,0,0,0
+ATM,Moderate,2025-06,125,8099.0,53,343,6.544,"Labcorp Genetics (formerly Invitae), Labcorp",0.346,0,1,0,0,0
+ATM,Moderate,2025-07,126,8116.2,50,353,6.161,"Labcorp Genetics (formerly Invitae), Labcorp",0.361,0,1,0,0,0
+ATM,Moderate,2025-08,127,8133.3,48,349,5.902,"Labcorp Genetics (formerly Invitae), Labcorp",0.471,0,1,0,0,0
+ATM,Moderate,2025-09,128,8150.5,63,349,7.73,"Labcorp Genetics (formerly Invitae), Labcorp",0.356,0,1,0,0,0
+ATM,Moderate,2025-10,129,8167.7,62,416,7.591,"Labcorp Genetics (formerly Invitae), Labcorp",0.525,0,1,0,0,0
+ATM,Moderate,2025-11,130,8184.8,82,426,10.019,"Labcorp Genetics (formerly Invitae), Labcorp",0.576,0,1,0,0,0
+ATM,Moderate,2025-12,131,8202.0,97,573,11.826,"Labcorp Genetics (formerly Invitae), Labcorp",0.562,1,1,0,0,0
+ATM,Moderate,2026-01,132,8236.3,120,663,14.57,"Labcorp Genetics (formerly Invitae), Labcorp",0.857,1,1,0,0,0
+ATM,Moderate,2026-02,133,8270.7,90,298,10.882,"Labcorp Genetics (formerly Invitae), Labcorp",0.655,1,1,0,0,0
+ATM,Moderate,2026-03,134,8305.0,33,116,3.974,Ambry Genetics,0.4,0,1,0,0,0
+ATM,Moderate,2026-04,135,8339.3,29,115,3.477,Ambry Genetics,0.539,0,1,0,0,0
+ATM,Moderate,2026-05,136,8373.7,27,93,3.224,Ambry Genetics,0.667,0,1,0,0,0
+ATM,Moderate,2026-06,137,8408.0,38,130,4.52,Ambry Genetics,0.511,0,1,0,0,0
+ATM,Moderate,2026-07,138,8417.7,32,106,3.802,Ambry Genetics,0.533,0,1,0,0,0
+ATM,Moderate,2026-08,139,8427.3,23,100,2.729,Ambry Genetics,0.545,0,1,0,0,0
+ATM,Moderate,2026-09,140,8437.0,23,91,2.726,CeGaT Center for Human Genetics Tuebingen,0.362,0,1,0,0,0
+ATM,Moderate,2026-10,141,8446.7,2,15,0.237,CeGaT Center for Human Genetics Tuebingen,0.333,0,1,0,0,0
+ATM,Moderate,2026-11,142,8456.3,1,3,0.118,"Clinical Genetics Laboratory, Skane University Hospital Lund",0.667,0,1,0,0,0
+ATM,Moderate,2026-12,143,8466.0,0,0,0.0,,0.0,0,1,0,0,0
+RAD51C,Moderate,2015-02,1,37.0,0,5,0.0,Ambry Genetics,1.0,0,0,0,0,0
+RAD51C,Moderate,2015-03,2,47.0,0,12,0.0,GeneDx,0.667,0,0,0,0,0
+RAD51C,Moderate,2015-04,3,57.0,0,9,0.0,"Color Diagnostics, LLC DBA Color Health",0.556,0,0,0,0,0
+RAD51C,Moderate,2015-05,4,67.0,0,5,0.0,Ambry Genetics,0.8,0,0,0,0,0
+RAD51C,Moderate,2015-06,5,77.0,0,4,0.0,Ambry Genetics,1.0,0,0,0,0,0
+RAD51C,Moderate,2015-07,6,78.3,0,5,0.0,GeneDx,0.4,0,0,0,0,0
+RAD51C,Moderate,2015-08,7,79.7,0,12,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.417,0,0,0,0,0
+RAD51C,Moderate,2015-09,8,81.0,0,10,0.0,Ambry Genetics,0.6,0,0,0,0,0
+RAD51C,Moderate,2015-10,9,82.3,0,4,0.0,"Color Diagnostics, LLC DBA Color Health",0.75,0,0,0,0,0
+RAD51C,Moderate,2015-11,10,83.7,1,11,11.952,"Color Diagnostics, LLC DBA Color Health",0.455,0,0,0,0,0
+RAD51C,Moderate,2015-12,11,85.0,0,17,0.0,"University of Washington Department of Laboratory Medicine, University of Washington",0.588,0,0,0,0,0
+RAD51C,Moderate,2016-01,12,93.5,0,10,0.0,Ambry Genetics,0.4,0,0,0,0,0
+RAD51C,Moderate,2016-02,13,102.0,0,5,0.0,GeneDx,0.4,0,0,0,0,0
+RAD51C,Moderate,2016-03,14,110.5,0,6,0.0,Ambry Genetics,0.5,0,0,0,0,0
+RAD51C,Moderate,2016-04,15,119.0,0,7,0.0,GeneDx,0.429,0,0,0,0,0
+RAD51C,Moderate,2016-05,16,127.5,0,8,0.0,Counsyl,0.545,0,0,0,0,0
+RAD51C,Moderate,2016-06,17,136.0,0,10,0.0,Counsyl,0.571,0,0,0,0,0
+RAD51C,Moderate,2016-07,18,138.3,1,8,7.229,GeneDx,0.444,0,0,0,0,0
+RAD51C,Moderate,2016-08,19,140.7,0,11,0.0,Counsyl,0.5,0,0,0,0,0
+RAD51C,Moderate,2016-09,20,143.0,0,10,0.0,Counsyl,0.333,0,0,0,0,0
+RAD51C,Moderate,2016-10,21,145.3,0,16,0.0,Counsyl,0.3,0,0,0,0,0
+RAD51C,Moderate,2016-11,22,147.7,0,11,0.0,Counsyl,0.385,0,0,0,0,0
+RAD51C,Moderate,2016-12,23,150.0,0,13,0.0,"Color Diagnostics, LLC DBA Color Health",0.615,0,0,0,0,0
+RAD51C,Moderate,2017-01,24,158.3,0,11,0.0,"Color Diagnostics, LLC DBA Color Health",0.818,0,0,0,0,0
+RAD51C,Moderate,2017-02,25,166.7,0,12,0.0,Ambry Genetics,0.417,0,0,0,0,0
+RAD51C,Moderate,2017-03,26,175.0,1,8,5.714,"Color Diagnostics, LLC DBA Color Health",0.5,0,0,0,0,0
+RAD51C,Moderate,2017-04,27,183.3,1,11,5.455,"Color Diagnostics, LLC DBA Color Health",0.25,0,0,0,0,0
+RAD51C,Moderate,2017-05,28,191.7,0,11,0.0,"Color Diagnostics, LLC DBA Color Health",0.455,0,0,0,0,0
+RAD51C,Moderate,2017-06,29,200.0,1,12,5.0,Counsyl,0.333,0,0,0,0,0
+RAD51C,Moderate,2017-07,30,200.2,0,14,0.0,"Color Diagnostics, LLC DBA Color Health",0.429,0,0,0,0,0
+RAD51C,Moderate,2017-08,31,200.3,0,5,0.0,"Color Diagnostics, LLC DBA Color Health",0.4,0,0,0,0,0
+RAD51C,Moderate,2017-09,32,200.5,0,12,0.0,GeneDx,0.333,0,0,0,0,0
+RAD51C,Moderate,2017-10,33,200.7,0,13,0.0,"Color Diagnostics, LLC DBA Color Health",0.308,0,0,0,0,0
+RAD51C,Moderate,2017-11,34,200.8,0,14,0.0,GeneDx,0.571,0,0,0,0,0
+RAD51C,Moderate,2017-12,35,201.0,0,9,0.0,GeneDx,0.333,0,0,0,0,0
+RAD51C,Moderate,2018-01,36,228.2,0,12,0.0,"Illumina Laboratory Services, Illumina",0.357,0,0,0,0,0
+RAD51C,Moderate,2018-02,37,255.3,0,5,0.0,"Color Diagnostics, LLC DBA Color Health",0.333,0,0,0,0,0
+RAD51C,Moderate,2018-03,38,282.5,0,10,0.0,"Color Diagnostics, LLC DBA Color Health",0.3,0,0,0,0,0
+RAD51C,Moderate,2018-04,39,309.7,0,11,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.273,0,0,0,0,0
+RAD51C,Moderate,2018-05,40,336.8,2,11,5.938,"Color Diagnostics, LLC DBA Color Health",0.273,0,0,0,0,0
+RAD51C,Moderate,2018-06,41,364.0,0,9,0.0,GeneDx,0.778,0,0,0,0,0
+RAD51C,Moderate,2018-07,42,369.8,0,8,0.0,"Color Diagnostics, LLC DBA Color Health",0.375,0,0,0,0,0
+RAD51C,Moderate,2018-08,43,375.7,1,9,2.662,"Labcorp Genetics (formerly Invitae), Labcorp",0.444,0,0,0,0,0
+RAD51C,Moderate,2018-09,44,381.5,0,4,0.0,"Color Diagnostics, LLC DBA Color Health",0.5,0,0,0,0,0
+RAD51C,Moderate,2018-10,45,387.3,0,9,0.0,"Fulgent Genetics, Fulgent Genetics",0.444,0,0,0,0,0
+RAD51C,Moderate,2018-11,46,393.2,0,16,0.0,"Color Diagnostics, LLC DBA Color Health",0.438,0,0,0,0,0
+RAD51C,Moderate,2018-12,47,399.0,0,17,0.0,"German Consortium for Hereditary Breast and Ovarian Cancer, University Hospital Cologne",0.471,0,0,0,0,0
+RAD51C,Moderate,2019-01,48,402.8,0,9,0.0,"Color Diagnostics, LLC DBA Color Health",0.333,0,0,0,0,0
+RAD51C,Moderate,2019-02,49,406.7,1,5,2.459,Ambry Genetics,0.4,0,0,0,0,0
+RAD51C,Moderate,2019-03,50,410.5,0,11,0.0,"Color Diagnostics, LLC DBA Color Health",0.364,0,0,0,0,0
+RAD51C,Moderate,2019-04,51,414.3,1,18,2.414,Ambry Genetics,0.333,0,0,0,0,0
+RAD51C,Moderate,2019-05,52,418.2,2,30,4.783,Mendelics,0.625,0,0,0,0,0
+RAD51C,Moderate,2019-06,53,422.0,0,18,0.0,CZECANCA consortium,0.278,0,0,0,0,0
+RAD51C,Moderate,2019-07,54,427.5,0,13,0.0,"Color Diagnostics, LLC DBA Color Health",0.231,0,0,0,0,0
+RAD51C,Moderate,2019-08,55,433.0,0,11,0.0,"Women's Health and Genetics/Laboratory Corporation of America, LabCorp",0.455,0,0,0,0,0
+RAD51C,Moderate,2019-09,56,438.5,1,20,2.281,Ambry Genetics,0.4,0,0,0,0,0
+RAD51C,Moderate,2019-10,57,444.0,0,14,0.0,Ambry Genetics,0.5,0,0,0,0,0
+RAD51C,Moderate,2019-11,58,449.5,0,10,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.3,0,0,0,0,0
+RAD51C,Moderate,2019-12,59,455.0,0,19,0.0,Ambry Genetics,0.25,0,0,0,0,0
+RAD51C,Moderate,2020-01,60,468.8,0,24,0.0,"Color Diagnostics, LLC DBA Color Health",0.542,0,0,0,0,0
+RAD51C,Moderate,2020-02,61,482.7,0,17,0.0,Leiden Open Variation Database,0.353,0,0,0,0,0
+RAD51C,Moderate,2020-03,62,496.5,3,10,6.042,Ambry Genetics,0.5,0,0,0,0,0
+RAD51C,Moderate,2020-04,63,510.3,1,6,1.96,"Department of Molecular Diagnostics, Institute of Oncology Ljubljana",0.333,0,0,0,0,0
+RAD51C,Moderate,2020-05,64,524.2,0,5,0.0,"Cambridge Genomics Laboratory, East Genomic Laboratory Hub, NHS Genomic Medicine Service",0.2,0,0,0,0,0
+RAD51C,Moderate,2020-06,65,538.0,0,6,0.0,Ambry Genetics,0.5,0,0,0,0,0
+RAD51C,Moderate,2020-07,66,551.8,2,6,3.624,"Sema4, Sema4",0.5,0,0,0,0,0
+RAD51C,Moderate,2020-08,67,565.7,0,13,0.0,"Color Diagnostics, LLC DBA Color Health",0.231,0,0,0,0,0
+RAD51C,Moderate,2020-09,68,579.5,1,8,1.726,Ambry Genetics,0.25,0,0,0,0,0
+RAD51C,Moderate,2020-10,69,593.3,0,12,0.0,"Institute of Medical Genetics and Applied Genomics, University Hospital Tübingen",0.417,0,0,0,0,0
+RAD51C,Moderate,2020-11,70,607.2,1,12,1.647,"Labcorp Genetics (formerly Invitae), Labcorp",0.417,0,0,0,0,0
+RAD51C,Moderate,2020-12,71,621.0,1,12,1.61,Ambry Genetics,0.333,0,0,0,0,0
+RAD51C,Moderate,2021-01,72,628.8,0,8,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.25,0,0,0,0,0
+RAD51C,Moderate,2021-02,73,636.7,0,12,0.0,Ambry Genetics,0.333,0,0,0,0,0
+RAD51C,Moderate,2021-03,74,644.5,0,12,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.333,0,0,0,0,0
+RAD51C,Moderate,2021-04,75,652.3,1,17,1.533,"Color Diagnostics, LLC DBA Color Health",0.412,0,0,0,0,0
+RAD51C,Moderate,2021-05,76,660.2,2,50,3.03,"Hereditary Cancer Group, L’Institut d'Investigació Biomèdica de Bellvitge",0.58,0,0,0,0,0
+RAD51C,Moderate,2021-06,77,668.0,0,14,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.214,0,0,0,0,0
+RAD51C,Moderate,2021-07,78,672.5,2,23,2.974,"Laboratory for Genotyping Development, RIKEN",0.478,0,0,0,0,0
+RAD51C,Moderate,2021-08,79,677.0,0,19,0.0,Ambry Genetics,0.316,0,0,0,0,0
+RAD51C,Moderate,2021-09,80,681.5,0,20,0.0,"Institute for Biomarker Research, Medical Diagnostic Laboratories, L.L.C.",0.2,0,0,0,0,0
+RAD51C,Moderate,2021-10,81,686.0,1,12,1.458,"Labcorp Genetics (formerly Invitae), Labcorp",0.25,0,0,0,0,0
+RAD51C,Moderate,2021-11,82,690.5,1,30,1.448,Ambry Genetics,0.233,0,0,0,0,0
+RAD51C,Moderate,2021-12,83,695.0,0,15,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.4,0,0,0,0,0
+RAD51C,Moderate,2022-01,84,709.2,5,23,7.051,"Laboratory of Molecular Epidemiology of Birth Defects, West China Second University Hospital, Sichuan University",0.261,0,0,0,0,0
+RAD51C,Moderate,2022-02,85,723.3,1,20,1.382,"Labcorp Genetics (formerly Invitae), Labcorp",0.4,0,0,0,0,0
+RAD51C,Moderate,2022-03,86,737.5,1,30,1.356,"Labcorp Genetics (formerly Invitae), Labcorp",0.467,0,0,0,0,0
+RAD51C,Moderate,2022-04,87,751.7,1,15,1.33,"Fulgent Genetics, Fulgent Genetics",0.333,0,0,0,0,0
+RAD51C,Moderate,2022-05,88,765.8,1,17,1.306,Ambry Genetics,0.235,0,0,0,0,0
+RAD51C,Moderate,2022-06,89,780.0,2,19,2.564,"Labcorp Genetics (formerly Invitae), Labcorp",0.25,0,0,0,0,0
+RAD51C,Moderate,2022-07,90,797.7,1,18,1.254,"Labcorp Genetics (formerly Invitae), Labcorp",0.389,0,0,0,0,0
+RAD51C,Moderate,2022-08,91,815.3,2,26,2.453,"Labcorp Genetics (formerly Invitae), Labcorp",0.346,0,0,0,0,0
+RAD51C,Moderate,2022-09,92,833.0,0,22,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.455,0,0,0,0,0
+RAD51C,Moderate,2022-10,93,850.7,0,23,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.609,0,0,0,0,0
+RAD51C,Moderate,2022-11,94,868.3,0,13,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.615,0,0,0,0,0
+RAD51C,Moderate,2022-12,95,886.0,1,16,1.129,Ambry Genetics,0.353,0,0,0,0,0
+RAD51C,Moderate,2023-01,96,894.8,0,16,0.0,Ambry Genetics,0.312,0,0,0,0,0
+RAD51C,Moderate,2023-02,97,903.7,2,18,2.213,Ambry Genetics,0.278,0,0,0,0,0
+RAD51C,Moderate,2023-03,98,912.5,4,22,4.384,"Labcorp Genetics (formerly Invitae), Labcorp",0.364,0,0,0,0,0
+RAD51C,Moderate,2023-04,99,921.3,10,48,10.854,"Myriad Genetics, Inc.",0.735,0,0,0,0,0
+RAD51C,Moderate,2023-05,100,930.2,1,18,1.075,"Labcorp Genetics (formerly Invitae), Labcorp",0.333,0,0,0,0,0
+RAD51C,Moderate,2023-06,101,939.0,1,20,1.065,"Labcorp Genetics (formerly Invitae), Labcorp",0.4,0,0,0,0,0
+RAD51C,Moderate,2023-07,102,941.2,1,25,1.063,"Labcorp Genetics (formerly Invitae), Labcorp",0.32,0,0,0,0,0
+RAD51C,Moderate,2023-08,103,943.3,4,24,4.24,"Labcorp Genetics (formerly Invitae), Labcorp",0.4,0,0,0,0,0
+RAD51C,Moderate,2023-09,104,945.5,3,31,3.173,"Labcorp Genetics (formerly Invitae), Labcorp",0.333,0,0,0,0,1
+RAD51C,Moderate,2023-10,105,947.7,0,26,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.346,0,0,0,0,1
+RAD51C,Moderate,2023-11,106,949.8,0,18,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.316,0,0,0,0,1
+RAD51C,Moderate,2023-12,107,952.0,2,33,2.101,"Labcorp Genetics (formerly Invitae), Labcorp",0.273,0,0,0,0,1
+RAD51C,Moderate,2024-01,108,955.0,7,148,7.33,"Myriad Genetics, Inc.",0.752,0,0,0,0,1
+RAD51C,Moderate,2024-02,109,958.0,55,84,57.411,Ambry Genetics,0.553,1,0,0,0,1
+RAD51C,Moderate,2024-03,110,961.0,4,44,4.162,"Labcorp Genetics (formerly Invitae), Labcorp",0.311,0,0,0,0,1
+RAD51C,Moderate,2024-04,111,964.0,5,26,5.187,"Labcorp Genetics (formerly Invitae), Labcorp",0.407,0,0,0,0,1
+RAD51C,Moderate,2024-05,112,967.0,7,34,7.239,"Labcorp Genetics (formerly Invitae), Labcorp",0.543,0,0,0,0,1
+RAD51C,Moderate,2024-06,113,970.0,5,28,5.155,"Labcorp Genetics (formerly Invitae), Labcorp",0.393,0,0,0,0,1
+RAD51C,Moderate,2024-07,114,970.3,8,28,8.245,Ambry Genetics,0.367,0,0,0,0,1
+RAD51C,Moderate,2024-08,115,970.7,7,30,7.212,Ambry Genetics,0.467,0,0,0,0,1
+RAD51C,Moderate,2024-09,116,971.0,9,37,9.269,"Labcorp Genetics (formerly Invitae), Labcorp",0.243,0,0,1,0,0
+RAD51C,Moderate,2024-10,117,971.3,5,35,5.148,Ambry Genetics,0.371,0,0,1,0,0
+RAD51C,Moderate,2024-11,118,971.7,22,62,22.642,"Myriad Genetics, Inc.",0.371,0,0,1,0,0
+RAD51C,Moderate,2024-12,119,972.0,13,44,13.374,"Myriad Genetics, Inc.",0.267,0,0,1,0,0
+RAD51C,Moderate,2025-01,120,974.7,4,30,4.104,"Labcorp Genetics (formerly Invitae), Labcorp",0.4,0,0,1,0,0
+RAD51C,Moderate,2025-02,121,977.3,34,402,34.789,"Myriad Genetics, Inc.",0.918,1,0,1,0,0
+RAD51C,Moderate,2025-03,122,980.0,9,96,9.184,"Center for Genomic Medicine, Rigshospitalet, Copenhagen University Hospital",0.596,0,0,1,0,0
+RAD51C,Moderate,2025-04,123,982.7,10,37,10.176,"Labcorp Genetics (formerly Invitae), Labcorp",0.359,0,0,1,0,0
+RAD51C,Moderate,2025-05,124,985.3,8,49,8.119,"Labcorp Genetics (formerly Invitae), Labcorp",0.255,0,0,1,0,0
+RAD51C,Moderate,2025-06,125,988.0,4,31,4.049,"Labcorp Genetics (formerly Invitae), Labcorp",0.548,0,0,1,0,0
+RAD51C,Moderate,2025-07,126,985.2,10,52,10.151,"Labcorp Genetics (formerly Invitae), Labcorp",0.436,0,0,1,0,0
+RAD51C,Moderate,2025-08,127,982.3,8,47,8.144,"Labcorp Genetics (formerly Invitae), Labcorp",0.468,0,0,1,0,0
+RAD51C,Moderate,2025-09,128,979.5,82,121,83.716,Ambry Genetics,0.736,1,0,1,0,0
+RAD51C,Moderate,2025-10,129,976.7,211,245,216.041,Ambry Genetics,0.846,1,0,1,0,0
+RAD51C,Moderate,2025-11,130,973.8,16,52,16.43,"Labcorp Genetics (formerly Invitae), Labcorp",0.491,0,0,1,0,0
+RAD51C,Moderate,2025-12,131,971.0,10,61,10.299,"Labcorp Genetics (formerly Invitae), Labcorp",0.565,0,0,1,0,0
+RAD51C,Moderate,2026-01,132,936.2,5,79,5.341,"Labcorp Genetics (formerly Invitae), Labcorp",0.829,0,0,1,0,0
+RAD51C,Moderate,2026-02,133,901.3,3,35,3.328,"Labcorp Genetics (formerly Invitae), Labcorp",0.514,0,0,1,0,0
+RAD51C,Moderate,2026-03,134,866.5,8,23,9.233,Ambry Genetics,0.478,0,0,1,0,0
+RAD51C,Moderate,2026-04,135,831.7,2,15,2.405,Ambry Genetics,0.533,0,0,1,0,0
+RAD51C,Moderate,2026-05,136,796.8,6,22,7.53,Ambry Genetics,0.591,0,0,1,0,0
+RAD51C,Moderate,2026-06,137,762.0,3,12,3.937,Ambry Genetics,0.833,0,0,1,0,0
+RAD51C,Moderate,2026-07,138,761.8,4,12,5.25,Ambry Genetics,0.667,0,0,1,0,0
+RAD51C,Moderate,2026-08,139,761.7,2,9,2.626,Ambry Genetics,0.444,0,0,1,0,0
+RAD51C,Moderate,2026-09,140,761.5,5,12,6.566,Ambry Genetics,0.417,0,0,1,0,0
+RAD51C,Moderate,2026-10,141,761.3,0,0,0.0,,0.0,0,0,1,0,0
+RAD51C,Moderate,2026-11,142,761.2,1,1,1.314,Mendelics,1.0,0,0,1,0,0
+RAD51C,Moderate,2026-12,143,761.0,0,0,0.0,,0.0,0,0,1,0,0
+RAD51D,Moderate,2015-02,1,28.0,0,1,0.0,Ambry Genetics,1.0,0,0,0,0,0
+RAD51D,Moderate,2015-03,2,39.2,0,6,0.0,GeneDx,0.571,0,0,0,0,0
+RAD51D,Moderate,2015-04,3,50.5,0,9,0.0,"Color Diagnostics, LLC DBA Color Health",0.444,0,0,0,0,0
+RAD51D,Moderate,2015-05,4,61.8,0,5,0.0,Ambry Genetics,0.4,0,0,0,0,0
+RAD51D,Moderate,2015-06,5,73.0,0,6,0.0,Ambry Genetics,0.833,0,0,0,0,0
+RAD51D,Moderate,2015-07,6,73.2,0,5,0.0,"Color Diagnostics, LLC DBA Color Health",0.6,0,0,0,0,0
+RAD51D,Moderate,2015-08,7,73.3,0,4,0.0,Ambry Genetics,0.5,0,0,0,0,0
+RAD51D,Moderate,2015-09,8,73.5,0,12,0.0,"Color Diagnostics, LLC DBA Color Health",0.417,0,0,0,0,0
+RAD51D,Moderate,2015-10,9,73.7,0,7,0.0,"Color Diagnostics, LLC DBA Color Health",0.714,0,0,0,0,0
+RAD51D,Moderate,2015-11,10,73.8,1,10,13.544,"Color Diagnostics, LLC DBA Color Health",0.5,0,0,0,0,0
+RAD51D,Moderate,2015-12,11,74.0,0,7,0.0,"Color Diagnostics, LLC DBA Color Health",0.571,0,0,0,0,0
+RAD51D,Moderate,2016-01,12,80.5,0,3,0.0,"Color Diagnostics, LLC DBA Color Health",0.667,0,0,0,0,0
+RAD51D,Moderate,2016-02,13,87.0,1,5,11.494,"Color Diagnostics, LLC DBA Color Health",0.6,0,0,0,0,0
+RAD51D,Moderate,2016-03,14,93.5,0,4,0.0,GeneDx,0.75,0,0,0,0,0
+RAD51D,Moderate,2016-04,15,100.0,0,6,0.0,"Color Diagnostics, LLC DBA Color Health",0.667,0,0,0,0,0
+RAD51D,Moderate,2016-05,16,106.5,0,8,0.0,"Color Diagnostics, LLC DBA Color Health",0.5,0,0,0,0,0
+RAD51D,Moderate,2016-06,17,113.0,0,14,0.0,Counsyl,0.643,0,0,0,0,0
+RAD51D,Moderate,2016-07,18,115.3,0,10,0.0,Counsyl,0.5,0,0,0,0,0
+RAD51D,Moderate,2016-08,19,117.7,0,10,0.0,"Color Diagnostics, LLC DBA Color Health",0.4,0,0,0,0,0
+RAD51D,Moderate,2016-09,20,120.0,1,7,8.333,"Color Diagnostics, LLC DBA Color Health",0.429,0,0,0,0,0
+RAD51D,Moderate,2016-10,21,122.3,0,10,0.0,Counsyl,0.2,0,0,0,0,0
+RAD51D,Moderate,2016-11,22,124.7,1,11,8.021,Counsyl,0.455,0,0,0,0,0
+RAD51D,Moderate,2016-12,23,127.0,0,8,0.0,GeneDx,0.375,0,0,0,0,0
+RAD51D,Moderate,2017-01,24,134.7,1,12,7.426,GeneDx,0.417,0,0,0,0,0
+RAD51D,Moderate,2017-02,25,142.3,0,11,0.0,"Color Diagnostics, LLC DBA Color Health",0.727,0,0,0,0,0
+RAD51D,Moderate,2017-03,26,150.0,1,13,6.667,"Color Diagnostics, LLC DBA Color Health",0.308,0,0,0,0,0
+RAD51D,Moderate,2017-04,27,157.7,0,13,0.0,"Color Diagnostics, LLC DBA Color Health",0.308,0,0,0,0,0
+RAD51D,Moderate,2017-05,28,165.3,1,11,6.048,GeneDx,0.273,0,0,0,0,0
+RAD51D,Moderate,2017-06,29,173.0,1,7,5.78,"PreventionGenetics, part of Exact Sciences",0.429,0,0,0,0,0
+RAD51D,Moderate,2017-07,30,173.2,0,4,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.25,0,0,0,0,0
+RAD51D,Moderate,2017-08,31,173.3,0,12,0.0,GeneDx,0.333,0,0,0,0,0
+RAD51D,Moderate,2017-09,32,173.5,0,12,0.0,True Health Diagnostics,0.25,0,0,0,0,0
+RAD51D,Moderate,2017-10,33,173.7,1,14,5.758,"Color Diagnostics, LLC DBA Color Health",0.5,0,0,0,0,0
+RAD51D,Moderate,2017-11,34,173.8,0,10,0.0,"Color Diagnostics, LLC DBA Color Health",0.3,0,0,0,0,0
+RAD51D,Moderate,2017-12,35,174.0,0,14,0.0,GeneDx,0.286,0,0,0,0,0
+RAD51D,Moderate,2018-01,36,191.7,0,11,0.0,Counsyl,0.364,0,0,0,0,0
+RAD51D,Moderate,2018-02,37,209.3,0,10,0.0,Ambry Genetics,0.3,0,0,0,0,0
+RAD51D,Moderate,2018-03,38,227.0,1,12,4.405,"Color Diagnostics, LLC DBA Color Health",0.417,0,0,0,0,0
+RAD51D,Moderate,2018-04,39,244.7,0,7,0.0,"Color Diagnostics, LLC DBA Color Health",0.571,0,0,0,0,0
+RAD51D,Moderate,2018-05,40,262.3,3,16,11.436,"Color Diagnostics, LLC DBA Color Health",0.375,0,0,0,0,0
+RAD51D,Moderate,2018-06,41,280.0,0,21,0.0,GeneDx,0.857,0,0,0,0,0
+RAD51D,Moderate,2018-07,42,285.0,0,11,0.0,Ambry Genetics,0.308,0,0,0,0,0
+RAD51D,Moderate,2018-08,43,290.0,4,12,13.793,Ambry Genetics,0.5,0,0,0,0,0
+RAD51D,Moderate,2018-09,44,295.0,1,6,3.39,Ambry Genetics,0.5,0,0,0,0,0
+RAD51D,Moderate,2018-10,45,300.0,2,13,6.667,"Color Diagnostics, LLC DBA Color Health",0.385,0,0,0,0,0
+RAD51D,Moderate,2018-11,46,305.0,0,5,0.0,Ambry Genetics,0.4,0,0,0,0,0
+RAD51D,Moderate,2018-12,47,310.0,0,9,0.0,"Color Diagnostics, LLC DBA Color Health",0.444,0,0,0,0,0
+RAD51D,Moderate,2019-01,48,313.2,0,8,0.0,"Color Diagnostics, LLC DBA Color Health",0.444,0,0,0,0,0
+RAD51D,Moderate,2019-02,49,316.3,3,8,9.484,Ambry Genetics,0.5,0,0,0,0,0
+RAD51D,Moderate,2019-03,50,319.5,1,11,3.13,Ambry Genetics,0.545,0,0,0,0,0
+RAD51D,Moderate,2019-04,51,322.7,2,13,6.198,"Color Diagnostics, LLC DBA Color Health",0.308,0,0,0,0,0
+RAD51D,Moderate,2019-05,52,325.8,2,30,6.138,Mendelics,0.548,0,0,0,0,0
+RAD51D,Moderate,2019-06,53,329.0,1,18,3.04,CZECANCA consortium,0.389,0,0,0,0,0
+RAD51D,Moderate,2019-07,54,333.5,1,19,2.999,"Color Diagnostics, LLC DBA Color Health",0.35,0,0,0,0,0
+RAD51D,Moderate,2019-08,55,338.0,1,20,2.959,Ambry Genetics,0.2,0,0,0,0,0
+RAD51D,Moderate,2019-09,56,342.5,1,12,2.92,Ambry Genetics,0.333,0,0,0,0,0
+RAD51D,Moderate,2019-10,57,347.0,0,8,0.0,Ambry Genetics,0.625,0,0,0,0,0
+RAD51D,Moderate,2019-11,58,351.5,1,11,2.845,"Labcorp Genetics (formerly Invitae), Labcorp",0.364,0,0,0,0,0
+RAD51D,Moderate,2019-12,59,356.0,1,12,2.809,"Color Diagnostics, LLC DBA Color Health",0.333,0,0,0,0,0
+RAD51D,Moderate,2020-01,60,366.3,2,17,5.46,"Color Diagnostics, LLC DBA Color Health",0.412,0,0,0,0,0
+RAD51D,Moderate,2020-02,61,376.7,1,7,2.655,Ambry Genetics,0.429,0,0,0,0,0
+RAD51D,Moderate,2020-03,62,387.0,1,13,2.584,Ambry Genetics,0.308,0,0,0,0,0
+RAD51D,Moderate,2020-04,63,397.3,1,8,2.517,Ambry Genetics,0.25,0,0,0,0,0
+RAD51D,Moderate,2020-05,64,407.7,0,8,0.0,GeneDx,0.375,0,0,0,0,0
+RAD51D,Moderate,2020-06,65,418.0,0,4,0.0,GeneDx,0.25,0,0,0,0,0
+RAD51D,Moderate,2020-07,66,430.0,3,4,6.977,"Women's Health and Genetics/Laboratory Corporation of America, LabCorp",0.5,0,0,0,0,0
+RAD51D,Moderate,2020-08,67,442.0,2,11,4.525,"Color Diagnostics, LLC DBA Color Health",0.273,0,0,0,0,0
+RAD51D,Moderate,2020-09,68,454.0,1,6,2.203,GeneDx,0.333,0,0,0,0,0
+RAD51D,Moderate,2020-10,69,466.0,4,18,8.584,"Institute of Medical Genetics and Applied Genomics, University Hospital Tübingen",0.222,0,0,0,0,0
+RAD51D,Moderate,2020-11,70,478.0,1,9,2.092,GeneDx,0.444,0,0,0,0,0
+RAD51D,Moderate,2020-12,71,490.0,1,10,2.041,GeneDx,0.4,0,0,0,0,0
+RAD51D,Moderate,2021-01,72,497.2,2,13,4.023,Ambry Genetics,0.231,0,0,0,0,0
+RAD51D,Moderate,2021-02,73,504.3,2,11,3.966,"Labcorp Genetics (formerly Invitae), Labcorp",0.273,0,0,0,0,0
+RAD51D,Moderate,2021-03,74,511.5,2,18,3.91,Ambry Genetics,0.333,0,0,0,0,0
+RAD51D,Moderate,2021-04,75,518.7,1,16,1.928,"Color Diagnostics, LLC DBA Color Health",0.312,0,0,0,0,0
+RAD51D,Moderate,2021-05,76,525.8,3,34,5.705,"Hereditary Cancer Group, L’Institut d'Investigació Biomèdica de Bellvitge",0.5,0,0,0,0,0
+RAD51D,Moderate,2021-06,77,533.0,3,18,5.629,Ambry Genetics,0.222,0,0,0,0,0
+RAD51D,Moderate,2021-07,78,536.3,5,30,9.323,"Laboratory for Genotyping Development, RIKEN",0.419,0,0,0,0,0
+RAD51D,Moderate,2021-08,79,539.7,2,15,3.706,"Labcorp Genetics (formerly Invitae), Labcorp",0.312,0,0,0,0,0
+RAD51D,Moderate,2021-09,80,543.0,1,16,1.842,"Sema4, Sema4",0.25,0,0,0,0,0
+RAD51D,Moderate,2021-10,81,546.3,0,9,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.333,0,0,0,0,0
+RAD51D,Moderate,2021-11,82,549.7,3,18,5.458,"Institute for Clinical Genetics, University Hospital TU Dresden, University Hospital TU Dresden",0.278,0,0,0,0,0
+RAD51D,Moderate,2021-12,83,553.0,0,12,0.0,"Sema4, Sema4",0.25,0,0,0,0,0
+RAD51D,Moderate,2022-01,84,564.3,0,17,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.389,0,0,0,0,0
+RAD51D,Moderate,2022-02,85,575.7,2,24,3.474,"Labcorp Genetics (formerly Invitae), Labcorp",0.333,0,0,0,0,0
+RAD51D,Moderate,2022-03,86,587.0,1,20,1.704,"Labcorp Genetics (formerly Invitae), Labcorp",0.476,0,0,0,0,0
+RAD51D,Moderate,2022-04,87,598.3,0,6,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.333,0,0,0,0,0
+RAD51D,Moderate,2022-05,88,609.7,1,17,1.64,"Labcorp Genetics (formerly Invitae), Labcorp",0.353,0,0,0,0,0
+RAD51D,Moderate,2022-06,89,621.0,2,13,3.221,"Labcorp Genetics (formerly Invitae), Labcorp",0.286,0,0,0,0,0
+RAD51D,Moderate,2022-07,90,636.7,3,14,4.712,"Labcorp Genetics (formerly Invitae), Labcorp",0.286,0,0,0,0,0
+RAD51D,Moderate,2022-08,91,652.3,4,26,6.132,"Labcorp Genetics (formerly Invitae), Labcorp",0.346,0,0,0,0,0
+RAD51D,Moderate,2022-09,92,668.0,1,23,1.497,"Labcorp Genetics (formerly Invitae), Labcorp",0.391,0,0,0,0,0
+RAD51D,Moderate,2022-10,93,683.7,3,12,4.388,"Labcorp Genetics (formerly Invitae), Labcorp",0.5,0,0,0,0,0
+RAD51D,Moderate,2022-11,94,699.3,3,17,4.29,"Labcorp Genetics (formerly Invitae), Labcorp",0.294,0,0,0,0,0
+RAD51D,Moderate,2022-12,95,715.0,0,13,0.0,Baylor Genetics,0.308,0,0,0,0,0
+RAD51D,Moderate,2023-01,96,720.5,2,20,2.776,"Labcorp Genetics (formerly Invitae), Labcorp",0.35,0,0,0,0,0
+RAD51D,Moderate,2023-02,97,726.0,0,22,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.5,0,0,0,0,0
+RAD51D,Moderate,2023-03,98,731.5,2,20,2.734,"Labcorp Genetics (formerly Invitae), Labcorp",0.4,0,0,0,0,0
+RAD51D,Moderate,2023-04,99,737.0,2,35,2.714,"Myriad Genetics, Inc.",0.763,0,0,0,0,0
+RAD51D,Moderate,2023-05,100,742.5,2,31,2.694,"Labcorp Genetics (formerly Invitae), Labcorp",0.364,0,0,0,0,0
+RAD51D,Moderate,2023-06,101,748.0,5,23,6.684,"Labcorp Genetics (formerly Invitae), Labcorp",0.478,0,0,0,0,0
+RAD51D,Moderate,2023-07,102,752.5,1,14,1.329,"Labcorp Genetics (formerly Invitae), Labcorp",0.643,0,0,0,0,0
+RAD51D,Moderate,2023-08,103,757.0,5,30,6.605,"Labcorp Genetics (formerly Invitae), Labcorp",0.323,0,0,0,0,0
+RAD51D,Moderate,2023-09,104,761.5,2,24,2.626,"Labcorp Genetics (formerly Invitae), Labcorp",0.417,0,0,0,0,0
+RAD51D,Moderate,2023-10,105,766.0,1,20,1.305,"Labcorp Genetics (formerly Invitae), Labcorp",0.55,0,0,0,0,0
+RAD51D,Moderate,2023-11,106,770.5,4,27,5.191,"Myriad Genetics, Inc.",0.37,0,0,0,0,0
+RAD51D,Moderate,2023-12,107,775.0,3,34,3.871,Ambry Genetics,0.5,0,0,0,0,0
+RAD51D,Moderate,2024-01,108,782.0,9,108,11.509,"Myriad Genetics, Inc.",0.713,0,0,0,0,0
+RAD51D,Moderate,2024-02,109,789.0,30,46,38.023,Ambry Genetics,0.583,1,0,0,0,0
+RAD51D,Moderate,2024-03,110,796.0,3,33,3.769,"Labcorp Genetics (formerly Invitae), Labcorp",0.529,0,0,0,0,0
+RAD51D,Moderate,2024-04,111,803.0,4,41,4.981,"Labcorp Genetics (formerly Invitae), Labcorp",0.5,0,0,0,0,0
+RAD51D,Moderate,2024-05,112,810.0,3,27,3.704,"Labcorp Genetics (formerly Invitae), Labcorp",0.481,0,0,0,0,0
+RAD51D,Moderate,2024-06,113,817.0,7,25,8.568,"Labcorp Genetics (formerly Invitae), Labcorp",0.28,0,0,0,0,0
+RAD51D,Moderate,2024-07,114,818.7,2,25,2.443,"Labcorp Genetics (formerly Invitae), Labcorp",0.32,0,0,0,0,0
+RAD51D,Moderate,2024-08,115,820.3,3,24,3.657,"Labcorp Genetics (formerly Invitae), Labcorp",0.44,0,0,0,0,0
+RAD51D,Moderate,2024-09,116,822.0,14,31,17.032,"Color Diagnostics, LLC DBA Color Health",0.438,0,0,0,0,0
+RAD51D,Moderate,2024-10,117,823.7,4,33,4.856,"Labcorp Genetics (formerly Invitae), Labcorp",0.382,0,0,0,0,0
+RAD51D,Moderate,2024-11,118,825.3,7,48,8.481,"Labcorp Genetics (formerly Invitae), Labcorp",0.429,0,0,0,0,0
+RAD51D,Moderate,2024-12,119,827.0,18,46,21.765,"Myriad Genetics, Inc.",0.511,1,0,0,0,0
+RAD51D,Moderate,2025-01,120,834.3,0,16,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.588,0,0,0,0,0
+RAD51D,Moderate,2025-02,121,841.7,28,388,33.267,"Myriad Genetics, Inc.",0.929,1,0,0,0,0
+RAD51D,Moderate,2025-03,122,849.0,6,68,7.067,"Center for Genomic Medicine, Rigshospitalet, Copenhagen University Hospital",0.571,0,0,0,0,0
+RAD51D,Moderate,2025-04,123,856.3,4,28,4.671,"Labcorp Genetics (formerly Invitae), Labcorp",0.31,0,0,0,0,0
+RAD51D,Moderate,2025-05,124,863.7,5,40,5.789,"Labcorp Genetics (formerly Invitae), Labcorp",0.463,0,0,0,0,0
+RAD51D,Moderate,2025-06,125,871.0,2,20,2.296,"Labcorp Genetics (formerly Invitae), Labcorp",0.524,0,0,0,0,0
+RAD51D,Moderate,2025-07,126,874.0,7,36,8.009,"Labcorp Genetics (formerly Invitae), Labcorp",0.333,0,0,0,0,0
+RAD51D,Moderate,2025-08,127,877.0,1,34,1.14,"Labcorp Genetics (formerly Invitae), Labcorp",0.706,0,0,0,0,0
+RAD51D,Moderate,2025-09,128,880.0,2,30,2.273,"Labcorp Genetics (formerly Invitae), Labcorp",0.531,0,0,0,0,0
+RAD51D,Moderate,2025-10,129,883.0,4,39,4.53,"Labcorp Genetics (formerly Invitae), Labcorp",0.575,0,0,0,0,0
+RAD51D,Moderate,2025-11,130,886.0,7,45,7.901,"Labcorp Genetics (formerly Invitae), Labcorp",0.489,0,0,0,0,0
+RAD51D,Moderate,2025-12,131,889.0,7,51,7.874,"Labcorp Genetics (formerly Invitae), Labcorp",0.509,0,0,0,0,0
+RAD51D,Moderate,2026-01,132,892.2,10,69,11.209,"Labcorp Genetics (formerly Invitae), Labcorp",0.836,0,0,0,0,0
+RAD51D,Moderate,2026-02,133,895.3,8,34,8.935,"Labcorp Genetics (formerly Invitae), Labcorp",0.647,0,0,0,0,0
+RAD51D,Moderate,2026-03,134,898.5,5,16,5.565,Ambry Genetics,0.312,0,0,0,0,0
+RAD51D,Moderate,2026-04,135,901.7,0,9,0.0,Ambry Genetics,0.556,0,0,0,0,0
+RAD51D,Moderate,2026-05,136,904.8,0,9,0.0,Ambry Genetics,0.333,0,0,0,0,0
+RAD51D,Moderate,2026-06,137,908.0,4,8,4.405,"German Consortium for Hereditary Breast and Ovarian Cancer, University Hospital Cologne",0.5,0,0,0,0,0
+RAD51D,Moderate,2026-07,138,914.0,1,10,1.094,Ambry Genetics,0.4,0,0,0,0,0
+RAD51D,Moderate,2026-08,139,920.0,3,8,3.261,"Genetics Laboratory, Great Ormond Street Hospital NHS Foundation Trust, North Thames Genomic Laboratory Hub",0.222,0,0,0,0,0
+RAD51D,Moderate,2026-09,140,926.0,2,8,2.16,CeGaT Center for Human Genetics Tuebingen,0.375,0,0,0,0,0
+RAD51D,Moderate,2026-10,141,932.0,0,4,0.0,CeGaT Center for Human Genetics Tuebingen,0.5,0,0,0,0,0
+RAD51D,Moderate,2026-11,142,938.0,0,0,0.0,,0.0,0,0,0,0,0
+RAD51D,Moderate,2026-12,143,944.0,0,0,0.0,,0.0,0,0,0,0,0
+BARD1,Moderate,2015-02,1,98.0,0,8,0.0,Ambry Genetics,0.5,0,0,0,0,0
+BARD1,Moderate,2015-03,2,116.5,0,39,0.0,GeneDx,0.837,0,0,0,0,0
+BARD1,Moderate,2015-04,3,135.0,0,14,0.0,Ambry Genetics,0.5,0,0,0,0,0
+BARD1,Moderate,2015-05,4,153.5,0,13,0.0,Ambry Genetics,0.692,0,0,0,0,0
+BARD1,Moderate,2015-06,5,172.0,0,12,0.0,Ambry Genetics,0.615,0,0,0,0,0
+BARD1,Moderate,2015-07,6,173.3,0,17,0.0,Ambry Genetics,0.529,0,0,0,0,0
+BARD1,Moderate,2015-08,7,174.7,1,6,5.725,"Color Diagnostics, LLC DBA Color Health",0.5,0,0,0,0,0
+BARD1,Moderate,2015-09,8,176.0,0,8,0.0,"Color Diagnostics, LLC DBA Color Health",0.5,0,0,0,0,0
+BARD1,Moderate,2015-10,9,177.3,1,14,5.639,Ambry Genetics,0.429,0,0,0,0,0
+BARD1,Moderate,2015-11,10,178.7,0,12,0.0,Ambry Genetics,0.385,0,0,0,0,0
+BARD1,Moderate,2015-12,11,180.0,0,45,0.0,"University of Washington Department of Laboratory Medicine, University of Washington",0.667,0,0,0,0,0
+BARD1,Moderate,2016-01,12,201.3,0,12,0.0,Ambry Genetics,0.417,0,0,0,0,0
+BARD1,Moderate,2016-02,13,222.7,1,14,4.491,Ambry Genetics,0.429,0,0,0,0,0
+BARD1,Moderate,2016-03,14,244.0,0,16,0.0,Ambry Genetics,0.438,0,0,0,0,0
+BARD1,Moderate,2016-04,15,265.3,0,12,0.0,"Color Diagnostics, LLC DBA Color Health",0.5,0,0,0,0,0
+BARD1,Moderate,2016-05,16,286.7,1,17,3.488,"Color Diagnostics, LLC DBA Color Health",0.412,0,0,0,0,0
+BARD1,Moderate,2016-06,17,308.0,0,14,0.0,Ambry Genetics,0.429,0,0,0,0,0
+BARD1,Moderate,2016-07,18,314.0,0,21,0.0,GeneDx,0.5,0,0,0,0,0
+BARD1,Moderate,2016-08,19,320.0,0,21,0.0,Ambry Genetics,0.381,0,0,0,0,0
+BARD1,Moderate,2016-09,20,326.0,0,14,0.0,Ambry Genetics,0.357,0,0,0,0,0
+BARD1,Moderate,2016-10,21,332.0,1,15,3.012,"Color Diagnostics, LLC DBA Color Health",0.333,0,0,0,0,0
+BARD1,Moderate,2016-11,22,338.0,0,16,0.0,Ambry Genetics,0.312,0,0,0,0,0
+BARD1,Moderate,2016-12,23,344.0,0,14,0.0,"Color Diagnostics, LLC DBA Color Health",0.5,0,0,0,0,0
+BARD1,Moderate,2017-01,24,362.3,0,17,0.0,"Color Diagnostics, LLC DBA Color Health",0.353,0,0,0,0,0
+BARD1,Moderate,2017-02,25,380.7,1,10,2.627,"Color Diagnostics, LLC DBA Color Health",0.6,0,0,0,0,0
+BARD1,Moderate,2017-03,26,399.0,1,15,2.506,"Color Diagnostics, LLC DBA Color Health",0.333,0,0,0,0,0
+BARD1,Moderate,2017-04,27,417.3,1,19,2.396,"Color Diagnostics, LLC DBA Color Health",0.316,0,0,0,0,0
+BARD1,Moderate,2017-05,28,435.7,0,19,0.0,GeneDx,0.368,0,0,0,0,0
+BARD1,Moderate,2017-06,29,454.0,2,21,4.405,"Color Diagnostics, LLC DBA Color Health",0.524,0,0,0,0,0
+BARD1,Moderate,2017-07,30,455.3,2,15,4.392,"Color Diagnostics, LLC DBA Color Health",0.333,0,0,0,0,0
+BARD1,Moderate,2017-08,31,456.7,1,19,2.19,"Color Diagnostics, LLC DBA Color Health",0.368,0,0,0,0,0
+BARD1,Moderate,2017-09,32,458.0,0,17,0.0,"Color Diagnostics, LLC DBA Color Health",0.353,0,0,0,0,0
+BARD1,Moderate,2017-10,33,459.3,1,24,2.177,"Color Diagnostics, LLC DBA Color Health",0.5,0,0,0,0,0
+BARD1,Moderate,2017-11,34,460.7,2,20,4.342,"Color Diagnostics, LLC DBA Color Health",0.476,0,0,0,0,0
+BARD1,Moderate,2017-12,35,462.0,0,9,0.0,"Color Diagnostics, LLC DBA Color Health",0.556,0,0,0,0,0
+BARD1,Moderate,2018-01,36,514.7,3,32,5.829,"Illumina Laboratory Services, Illumina",0.438,0,0,0,0,0
+BARD1,Moderate,2018-02,37,567.3,0,12,0.0,"Color Diagnostics, LLC DBA Color Health",0.417,0,0,0,0,0
+BARD1,Moderate,2018-03,38,620.0,4,15,6.452,"Color Diagnostics, LLC DBA Color Health",0.4,0,0,0,0,0
+BARD1,Moderate,2018-04,39,672.7,1,13,1.487,"Color Diagnostics, LLC DBA Color Health",0.357,0,0,0,0,0
+BARD1,Moderate,2018-05,40,725.3,1,14,1.379,Ambry Genetics,0.286,0,0,0,0,0
+BARD1,Moderate,2018-06,41,778.0,0,64,0.0,GeneDx,0.766,0,0,0,0,0
+BARD1,Moderate,2018-07,42,787.8,2,20,2.539,Mendelics,0.3,0,0,0,0,0
+BARD1,Moderate,2018-08,43,797.7,1,16,1.254,"Color Diagnostics, LLC DBA Color Health",0.294,0,0,0,0,0
+BARD1,Moderate,2018-09,44,807.5,3,15,3.715,Ambry Genetics,0.533,0,0,0,0,0
+BARD1,Moderate,2018-10,45,817.3,1,18,1.223,Ambry Genetics,0.389,0,0,0,0,0
+BARD1,Moderate,2018-11,46,827.2,4,17,4.836,"Color Diagnostics, LLC DBA Color Health",0.471,0,0,0,0,0
+BARD1,Moderate,2018-12,47,837.0,1,24,1.195,"Color Diagnostics, LLC DBA Color Health",0.458,0,0,0,0,0
+BARD1,Moderate,2019-01,48,845.2,1,29,1.183,"Color Diagnostics, LLC DBA Color Health",0.31,0,0,0,0,0
+BARD1,Moderate,2019-02,49,853.3,2,14,2.344,Ambry Genetics,0.571,0,0,0,0,0
+BARD1,Moderate,2019-03,50,861.5,4,24,4.643,Ambry Genetics,0.36,0,0,0,0,0
+BARD1,Moderate,2019-04,51,869.7,1,19,1.15,Ambry Genetics,0.316,0,0,0,0,0
+BARD1,Moderate,2019-05,52,877.8,3,52,3.418,Mendelics,0.415,0,0,0,0,0
+BARD1,Moderate,2019-06,53,886.0,2,24,2.257,Ambry Genetics,0.333,0,0,0,0,0
+BARD1,Moderate,2019-07,54,897.7,1,22,1.114,Ambry Genetics,0.364,0,0,0,0,0
+BARD1,Moderate,2019-08,55,909.3,4,41,4.399,"Women's Health and Genetics/Laboratory Corporation of America, LabCorp",0.415,0,0,0,0,0
+BARD1,Moderate,2019-09,56,921.0,2,18,2.172,Ambry Genetics,0.474,0,0,0,0,0
+BARD1,Moderate,2019-10,57,932.7,1,25,1.072,Ambry Genetics,0.48,0,0,0,0,0
+BARD1,Moderate,2019-11,58,944.3,1,23,1.059,"Labcorp Genetics (formerly Invitae), Labcorp",0.435,0,0,0,0,0
+BARD1,Moderate,2019-12,59,956.0,0,23,0.0,Ambry Genetics,0.391,0,0,0,0,0
+BARD1,Moderate,2020-01,60,985.2,1,34,1.015,"Color Diagnostics, LLC DBA Color Health",0.618,0,0,0,0,0
+BARD1,Moderate,2020-02,61,1014.3,2,16,1.972,"Labcorp Genetics (formerly Invitae), Labcorp",0.312,0,0,0,0,0
+BARD1,Moderate,2020-03,62,1043.5,1,14,0.958,"Labcorp Genetics (formerly Invitae), Labcorp",0.429,0,0,0,0,0
+BARD1,Moderate,2020-04,63,1072.7,1,14,0.932,Ambry Genetics,0.429,0,0,0,0,0
+BARD1,Moderate,2020-05,64,1101.8,2,30,1.815,"Color Diagnostics, LLC DBA Color Health",0.6,0,0,0,0,0
+BARD1,Moderate,2020-06,65,1131.0,1,16,0.884,Ambry Genetics,0.312,0,0,0,0,0
+BARD1,Moderate,2020-07,66,1158.0,1,25,0.864,Ambry Genetics,0.28,0,0,0,0,0
+BARD1,Moderate,2020-08,67,1185.0,3,21,2.532,"Color Diagnostics, LLC DBA Color Health",0.286,0,0,0,0,0
+BARD1,Moderate,2020-09,68,1212.0,4,27,3.3,"Sema4, Sema4",0.222,0,0,0,0,0
+BARD1,Moderate,2020-10,69,1239.0,5,36,4.036,Ambry Genetics,0.278,0,0,0,0,0
+BARD1,Moderate,2020-11,70,1266.0,3,22,2.37,"Labcorp Genetics (formerly Invitae), Labcorp",0.348,0,0,0,0,0
+BARD1,Moderate,2020-12,71,1293.0,2,26,1.547,"Labcorp Genetics (formerly Invitae), Labcorp",0.346,0,0,0,0,0
+BARD1,Moderate,2021-01,72,1312.8,0,21,0.0,Ambry Genetics,0.381,0,0,0,0,0
+BARD1,Moderate,2021-02,73,1332.7,2,25,1.501,"Labcorp Genetics (formerly Invitae), Labcorp",0.28,0,0,0,0,0
+BARD1,Moderate,2021-03,74,1352.5,4,37,2.957,Ambry Genetics,0.351,0,0,0,0,0
+BARD1,Moderate,2021-04,75,1372.3,1,24,0.729,Ambry Genetics,0.292,0,0,0,0,0
+BARD1,Moderate,2021-05,76,1392.2,5,34,3.592,"Sema4, Sema4",0.257,0,0,0,0,0
+BARD1,Moderate,2021-06,77,1412.0,1,21,0.708,"Sema4, Sema4",0.238,0,0,0,0,0
+BARD1,Moderate,2021-07,78,1415.8,4,50,2.825,"Laboratory for Genotyping Development, RIKEN",0.373,0,0,0,0,0
+BARD1,Moderate,2021-08,79,1419.7,5,30,3.522,Ambry Genetics,0.333,0,0,0,0,0
+BARD1,Moderate,2021-09,80,1423.5,3,36,2.107,Ambry Genetics,0.27,0,0,0,0,0
+BARD1,Moderate,2021-10,81,1427.3,3,27,2.102,"Labcorp Genetics (formerly Invitae), Labcorp",0.259,0,0,0,0,0
+BARD1,Moderate,2021-11,82,1431.2,3,35,2.096,"Labcorp Genetics (formerly Invitae), Labcorp",0.286,0,0,0,0,0
+BARD1,Moderate,2021-12,83,1435.0,5,32,3.484,Ambry Genetics,0.312,0,0,0,0,0
+BARD1,Moderate,2022-01,84,1462.8,9,35,6.152,Ambry Genetics,0.314,0,0,0,0,0
+BARD1,Moderate,2022-02,85,1490.7,3,17,2.013,"Labcorp Genetics (formerly Invitae), Labcorp",0.294,0,0,0,0,0
+BARD1,Moderate,2022-03,86,1518.5,4,37,2.634,"Labcorp Genetics (formerly Invitae), Labcorp",0.405,0,0,0,0,0
+BARD1,Moderate,2022-04,87,1546.3,5,71,3.233,"National Health Laboratory Service, Universitas Academic Hospital and University of the Free State",0.639,0,0,0,0,0
+BARD1,Moderate,2022-05,88,1574.2,1,37,0.635,"Labcorp Genetics (formerly Invitae), Labcorp",0.342,0,0,0,0,0
+BARD1,Moderate,2022-06,89,1602.0,2,24,1.248,"Labcorp Genetics (formerly Invitae), Labcorp",0.375,0,0,0,0,0
+BARD1,Moderate,2022-07,90,1628.8,2,37,1.228,"Labcorp Genetics (formerly Invitae), Labcorp",0.351,0,0,0,0,0
+BARD1,Moderate,2022-08,91,1655.7,1,41,0.604,"Labcorp Genetics (formerly Invitae), Labcorp",0.488,0,0,0,0,0
+BARD1,Moderate,2022-09,92,1682.5,3,32,1.783,"Labcorp Genetics (formerly Invitae), Labcorp",0.441,0,0,0,0,0
+BARD1,Moderate,2022-10,93,1709.3,4,41,2.34,"Labcorp Genetics (formerly Invitae), Labcorp",0.512,0,0,0,0,0
+BARD1,Moderate,2022-11,94,1736.2,2,25,1.152,"Labcorp Genetics (formerly Invitae), Labcorp",0.36,0,0,0,0,0
+BARD1,Moderate,2022-12,95,1763.0,7,43,3.971,Ambry Genetics,0.349,0,0,0,0,0
+BARD1,Moderate,2023-01,96,1780.8,0,20,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.286,0,0,0,0,0
+BARD1,Moderate,2023-02,97,1798.7,19,83,10.563,"Myriad Genetics, Inc.",0.464,0,0,0,0,0
+BARD1,Moderate,2023-03,98,1816.5,0,39,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.25,0,0,0,0,0
+BARD1,Moderate,2023-04,99,1834.3,4,26,2.181,"Labcorp Genetics (formerly Invitae), Labcorp",0.423,0,0,0,0,0
+BARD1,Moderate,2023-05,100,1852.2,7,329,3.779,"Myriad Genetics, Inc.",0.884,0,0,0,0,0
+BARD1,Moderate,2023-06,101,1870.0,6,38,3.209,"Labcorp Genetics (formerly Invitae), Labcorp",0.342,0,0,0,0,0
+BARD1,Moderate,2023-07,102,1873.8,3,59,1.601,"KCCC/NGS Laboratory, Kuwait Cancer Control Center",0.407,0,0,0,0,0
+BARD1,Moderate,2023-08,103,1877.7,5,48,2.663,"Labcorp Genetics (formerly Invitae), Labcorp",0.367,0,0,0,0,0
+BARD1,Moderate,2023-09,104,1881.5,6,48,3.189,"Labcorp Genetics (formerly Invitae), Labcorp",0.458,0,0,0,0,0
+BARD1,Moderate,2023-10,105,1885.3,0,32,0.0,"Labcorp Genetics (formerly Invitae), Labcorp",0.625,0,0,0,0,0
+BARD1,Moderate,2023-11,106,1889.2,2,37,1.059,"Labcorp Genetics (formerly Invitae), Labcorp",0.368,0,0,0,0,0
+BARD1,Moderate,2023-12,107,1893.0,7,38,3.698,"Labcorp Genetics (formerly Invitae), Labcorp",0.421,0,0,0,0,0
+BARD1,Moderate,2024-01,108,1905.5,9,48,4.723,"Labcorp Genetics (formerly Invitae), Labcorp",0.28,0,0,0,0,0
+BARD1,Moderate,2024-02,109,1918.0,103,136,53.702,Ambry Genetics,0.725,1,0,0,0,0
+BARD1,Moderate,2024-03,110,1930.5,12,60,6.216,Ambry Genetics,0.391,0,0,0,0,0
+BARD1,Moderate,2024-04,111,1943.0,3,47,1.544,"Labcorp Genetics (formerly Invitae), Labcorp",0.583,0,0,0,0,0
+BARD1,Moderate,2024-05,112,1955.5,7,52,3.58,"Labcorp Genetics (formerly Invitae), Labcorp",0.472,0,0,0,0,0
+BARD1,Moderate,2024-06,113,1968.0,9,53,4.573,"Labcorp Genetics (formerly Invitae), Labcorp",0.4,0,0,0,0,0
+BARD1,Moderate,2024-07,114,1966.8,71,785,36.099,"Myriad Genetics, Inc.",0.944,1,0,0,0,0
+BARD1,Moderate,2024-08,115,1965.7,10,69,5.087,"Labcorp Genetics (formerly Invitae), Labcorp",0.464,0,0,0,0,0
+BARD1,Moderate,2024-09,116,1964.5,24,81,12.217,"Color Diagnostics, LLC DBA Color Health",0.282,0,0,0,0,0
+BARD1,Moderate,2024-10,117,1963.3,11,55,5.603,Ambry Genetics,0.322,0,0,0,0,0
+BARD1,Moderate,2024-11,118,1962.2,12,72,6.116,Blueprint Genetics,0.373,0,0,0,0,0
+BARD1,Moderate,2024-12,119,1961.0,8,58,4.08,"Labcorp Genetics (formerly Invitae), Labcorp",0.424,0,0,0,0,0
+BARD1,Moderate,2025-01,120,1978.0,5,48,2.528,"Labcorp Genetics (formerly Invitae), Labcorp",0.449,0,0,0,0,0
+BARD1,Moderate,2025-02,121,1995.0,7,53,3.509,"Labcorp Genetics (formerly Invitae), Labcorp",0.339,0,0,0,0,0
+BARD1,Moderate,2025-03,122,2012.0,11,126,5.467,"Center for Genomic Medicine, Rigshospitalet, Copenhagen University Hospital",0.565,0,0,0,0,0
+BARD1,Moderate,2025-04,123,2029.0,10,49,4.929,"Labcorp Genetics (formerly Invitae), Labcorp",0.469,0,0,0,0,0
+BARD1,Moderate,2025-05,124,2046.0,10,64,4.888,"Labcorp Genetics (formerly Invitae), Labcorp",0.344,0,0,0,0,0
+BARD1,Moderate,2025-06,125,2063.0,19,68,9.21,"Labcorp Genetics (formerly Invitae), Labcorp",0.412,0,0,0,0,0
+BARD1,Moderate,2025-07,126,2063.5,20,95,9.692,"Labcorp Genetics (formerly Invitae), Labcorp",0.41,0,0,0,0,0
+BARD1,Moderate,2025-08,127,2064.0,15,70,7.267,"Labcorp Genetics (formerly Invitae), Labcorp",0.5,0,0,0,0,0
+BARD1,Moderate,2025-09,128,2064.5,15,79,7.266,"Labcorp Genetics (formerly Invitae), Labcorp",0.562,0,0,0,0,0
+BARD1,Moderate,2025-10,129,2065.0,10,70,4.843,"Labcorp Genetics (formerly Invitae), Labcorp",0.611,0,0,0,0,0
+BARD1,Moderate,2025-11,130,2065.5,8,94,3.873,"Labcorp Genetics (formerly Invitae), Labcorp",0.698,0,0,0,0,0
+BARD1,Moderate,2025-12,131,2066.0,12,83,5.808,"Labcorp Genetics (formerly Invitae), Labcorp",0.628,0,0,0,0,0
+BARD1,Moderate,2026-01,132,2077.2,9,103,4.333,"Labcorp Genetics (formerly Invitae), Labcorp",0.835,0,0,0,0,0
+BARD1,Moderate,2026-02,133,2088.3,16,61,7.662,"Labcorp Genetics (formerly Invitae), Labcorp",0.705,1,0,0,0,0
+BARD1,Moderate,2026-03,134,2099.5,6,22,2.858,Ambry Genetics,0.636,0,0,0,0,0
+BARD1,Moderate,2026-04,135,2110.7,3,15,1.421,Ambry Genetics,0.533,0,0,0,0,0
+BARD1,Moderate,2026-05,136,2121.8,2,13,0.943,Ambry Genetics,0.769,0,0,0,0,0
+BARD1,Moderate,2026-06,137,2133.0,1,14,0.469,Ambry Genetics,0.6,0,0,0,0,0
+BARD1,Moderate,2026-07,138,2142.3,0,8,0.0,Ambry Genetics,0.875,0,0,0,0,0
+BARD1,Moderate,2026-08,139,2151.7,2,22,0.93,Ambry Genetics,0.609,0,0,0,0,0
+BARD1,Moderate,2026-09,140,2161.0,2,18,0.925,CeGaT Center for Human Genetics Tuebingen,0.389,0,0,0,0,0
+BARD1,Moderate,2026-10,141,2170.3,0,2,0.0,"Victorian Clinical Genetics Services, Murdoch Childrens Research Institute",0.5,0,0,0,0,0
+BARD1,Moderate,2026-11,142,2179.7,0,0,0.0,,0.0,0,0,0,0,0
+BARD1,Moderate,2026-12,143,2189.0,0,0,0.0,,0.0,0,0,0,0,0

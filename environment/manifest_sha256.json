@@ -1,0 +1,94 @@
+{
+  ".gitignore": {
+    "sha256": "4553b7c45a8645d33667d9db5d4c980c208dce51e370f862e9a3b2bea9fb714c",
+    "bytes": 59
+  },
+  "LICENSE": {
+    "sha256": "17aaa8cdbacd6fa824b47eaec5bf10b305eee48d8e9b158444809891d0075e02",
+    "bytes": 1074
+  },
+  "README.md": {
+    "sha256": "78d4a57f3fad2aac749bd4cca3a8726ebf0d79b8ee82836656071411dcc9df92",
+    "bytes": 4566
+  },
+  "code/01a_download_clinvar_longitudinal.py": {
+    "sha256": "9482f5c411706f0e8cf09d9f2f4d571acf8dafdbcfb3cda01d47f605af821322",
+    "bytes": 14962
+  },
+  "code/01b_download_gnomad_enigma_clingen_civic.py": {
+    "sha256": "e330866e3db0ec4a005f16314022126677cc812e38464faf767ca36aaec6cab4",
+    "bytes": 12241
+  },
+  "code/02_analyze_vus_trajectories.py": {
+    "sha256": "8c1ed2d3f27cff70716e5c6da836e492e056cb61a49c887bdf7e2d31acafadef",
+    "bytes": 67989
+  },
+  "code/02b_r_mstate_its.R": {
+    "sha256": "6917078f9f63cca6cd136eac338afe6dbb46ad9cdd16c96fa2faf8463457ab52",
+    "bytes": 18944
+  },
+  "code/02c_consensus_sensitivities.py": {
+    "sha256": "169812ed9fb46b9e02e9f13964ea1b3b8b517189073bc6ee8b33e9ab9866a682",
+    "bytes": 13531
+  },
+  "code/02d_temporal_benchmark_and_horizon_sensitivities.py": {
+    "sha256": "e08cf5d8929067861037cf6125b6b61125b9b946f6dedcb0ff62005ae410ae95",
+    "bytes": 20007
+  },
+  "code/02e_comprehensive_polarity_and_policy_audit.py": {
+    "sha256": "9fbfa7d5f0a938f43bce8b4a56e3628f8bb6ceae84fcd091356b314a4584d9ff",
+    "bytes": 36198
+  },
+  "code/02f_r_comprehensive_sensitivities.R": {
+    "sha256": "af54ca08cfd35c9b21e81250eafac5eeae7c1f99e619a941db88a005a323b3f5",
+    "bytes": 36848
+  },
+  "code/04_make_figures.py": {
+    "sha256": "9222020a694fb086f98cb58b01c25423bf18c258c291a784c9ee6147e4e4ef8e",
+    "bytes": 42180
+  },
+  "environment/python_environment.txt": {
+    "sha256": "44e5337fe362f677be68cb16889ae53f0c7208df88f4a04e1e125317a034e065",
+    "bytes": 7990
+  },
+  "environment/r_session_info.txt": {
+    "sha256": "27546395979fbc36f0a9ecd8e28c84789996d42d498673ac2126f19df39a175e",
+    "bytes": 734
+  },
+  "results/ba1_bs1_all399_review_catalog.csv": {
+    "sha256": "b12e958b2b193e4bfc9f389d69c2e920942e3c6b6facd3fd40067c7d59500235",
+    "bytes": 85187
+  },
+  "results/ba1_bs1_pure_vus_review_catalog.csv": {
+    "sha256": "0deced46e3348df2e6da53a1631734cc70816944377420148c5ea35b42411c6a",
+    "bytes": 3937
+  },
+  "results/comprehensive_sensitivity_and_polarity_audit.json": {
+    "sha256": "7efbbc381cb75d769a68d8bc2bb7d78a143538491172e3b08f47a048b6fe89d4",
+    "bytes": 152362
+  },
+  "results/consensus_sensitivities.json": {
+    "sha256": "29c67fb0bb96f57c4bee67ed63da4c2fd42a15f35add4210536673fccb2f8a7f",
+    "bytes": 2618
+  },
+  "results/master_results.json": {
+    "sha256": "00a5fdd6704538cf2ac2df61932418cdaa88ae2c8ae5c7dd41650b3190154020",
+    "bytes": 336762
+  },
+  "results/monthly_gene_resolution_panel.csv": {
+    "sha256": "f28788448712dc680255ade4ea21d69a582923831519c551999eae22ed124b6a",
+    "bytes": 132808
+  },
+  "results/r_mstate_its_results.json": {
+    "sha256": "45ecbb8323f93afeeb2b75a7e4a46edfbf63ee287b692d974ff8e92bd18df1f0",
+    "bytes": 252816
+  },
+  "results/raw_data_sha256.json": {
+    "sha256": "c74d60736e20440bb2f5e925205243fdddbba6286fed1dd9a9030598a6898b04",
+    "bytes": 11227
+  },
+  "results/temporal_benchmark_and_horizon_sensitivities.json": {
+    "sha256": "8fcdd73e6dbccfc14f03bef58aec74c493b7a5caf3f4dd3a19f7c4b3c99b2afc",
+    "bytes": 7377
+  }
+}
